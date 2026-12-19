@@ -1,0 +1,146 @@
+File hashes matched 25
+Running algebra.py
+ok mixed cubic endpoint
+ok L-B convexity
+ok mixed reduction
+ok H
+ok K
+ok M_k
+ok P decomposition
+ok N decomposition
+ok N projection
+ok G derivative
+ok G comparison
+ok rational constants
+Running identities.py
+ok: fixed phase, height and cleared derivative
+ok: shared endpoint decompositions
+Running audit.py
+same ODE and local root comparison, parameter enclosure passed
+input U, y and x(X) [1.5934986018461814976 +/- 4.01e-20] [0.8768369236948688158 +/- 4.94e-20] [0.3047204070019386 +/- 7.29e-17]
+profile and all same-sign comparisons passed
+gate transversality: x>.55, vertical margin>.03, truncation perturbation<.01; contraction<.06
+Hessian ([0.174 +/- 7.15e-4], [0.199 +/- 3.56e-4], [0.236 +/- 4.29e-4])
+local center [+/- 2.06e-18] [-6.569e-14 +/- 1.95e-18] [-7.841e-14 +/- 2.68e-18]
+g,b [-0.28390762454506 +/- 1.20e-15] [0.712253165885382 +/- 5.92e-16]
+final x,log r,center x,y,lengths [0.561160971073499 +/- 6.08e-16] [-0.372956430812852 +/- 8.51e-16] [0.391469131575865 +/- 4.24e-16] [-0.287166696503490 +/- 3.54e-16] [0.175975998428223 +/- 4.04e-16] [0.88120848770695 +/- 2.00e-15]
+scale, width, E, length [0.037042631667307 +/- 4.36e-16] [0.0007583879989 +/- 4.01e-14] [1.06117830016165 +/- 4.71e-15] + [-0.10598996923811 +/- 4.43e-15]j [1.690986137617102 +/- 6.82e-16]
+oriented guard edge pairs 1687 classes apart from Z 413 depth 7 ray index 55
+tilt, derivative and mixed comparison identities passed
+Running lower/fans.py
+root enclosure 180 bits
+input U, y and x(X) [1.59349860184618149760000 +/- 3e-28] [0.87683692369486881576224 +/- 8.96e-24] [0.3047204070019385513 +/- 5.10e-20]
+profile and all same-sign comparisons passed
+narrow sign [-4e-20 +/- 4.99e-21]
+input U, y and x(X) [1.59349860184618149764000 +/- 1e-28] [0.87683692369486881575320 +/- 8.35e-24] [0.3047204070019385609 +/- 5.96e-20]
+profile and all same-sign comparisons passed
+narrow sign [3e-20 +/- 4.11e-21]
+input U, y and x(X) [1.5934986018461814976 +/- 4.01e-20] [0.8768369236948688158 +/- 4.94e-20] [0.3047204070019386 +/- 7.29e-17]
+profile and all same-sign comparisons passed
+gate transversality: x>.55, vertical margin>.03, truncation perturbation<.01; contraction<.06
+Hessian ([0.174 +/- 7.15e-4], [0.199 +/- 3.56e-4], [0.236 +/- 4.29e-4])
+local center [+/- 2.06e-18] [-6.569e-14 +/- 1.95e-18] [-7.841e-14 +/- 2.68e-18]
+g,b [-0.28390762454506 +/- 1.20e-15] [0.712253165885382 +/- 5.92e-16]
+final x,log r,center x,y,lengths [0.561160971073499 +/- 6.08e-16] [-0.372956430812852 +/- 8.51e-16] [0.391469131575865 +/- 4.24e-16] [-0.287166696503490 +/- 3.54e-16] [0.175975998428223 +/- 4.04e-16] [0.88120848770695 +/- 2.00e-15]
+scale, width, E, length [0.037042631667307 +/- 4.36e-16] [0.0007583879989 +/- 4.01e-14] [1.06117830016165 +/- 4.71e-15] + [-0.10598996923811 +/- 4.43e-15]j [1.690986137617102 +/- 6.82e-16]
+direct quotient [1.59349860184618 +/- 3.93e-15]
+arc c 48 guards or hull, fans ok
+arc b0 93 guards or hull, fans ok
+arc t0 89 guards or hull, fans ok
+arc a0 103 guards or hull, fans ok
+arc b1 71 guards or hull, fans ok
+arc a1 108 guards or hull, fans ok
+arc t1 93 guards or hull, fans ok
+arc b2 91 guards or hull, fans ok
+arc a2 99 guards or hull, fans ok
+checked convex hull, finite guard edges and ray tails 486 10
+copied transitions 98
+arc evaluations 9523 intervals 1216
+PASS: numerical inequalities for the full lower-bound construction
+Running lower/fans.py --fixed
+fixed parameters 240 bits
+input U, y and x(X) [1.59349860184618150000000 +/- 3e-28] [0.87683692369486881521981 +/- 9.41e-24] [0.3047204070019391221 +/- 4.48e-20]
+profile and all same-sign comparisons passed
+final x,log r,center x,y,lengths [0.561160971073461368720 +/- 2.01e-22] [-0.372956430812891659896 +/- 9.15e-22] [0.391469131575896422878 +/- 5.73e-22] [-0.287166696503498880125 +/- 3.60e-22] [0.175975998428231833502 +/- 3.94e-22] [0.881208487707039267401 +/- 5.34e-22]
+scale, width, E, length [0.0370426316672772056682 +/- 6.86e-23] [0.00075838799893213917 +/- 6.61e-21] [1.061178300161628199316 +/- 9.56e-22] + [-0.105989969238089717834 +/- 7.74e-22]j [1.690986137617062052766 +/- 4.73e-22]
+direct quotient [1.59349860184618149762 +/- 2.27e-21]
+arc c 48 guards or hull, fans ok
+arc b0 93 guards or hull, fans ok
+arc t0 89 guards or hull, fans ok
+arc a0 103 guards or hull, fans ok
+arc b1 71 guards or hull, fans ok
+arc a1 108 guards or hull, fans ok
+arc t1 93 guards or hull, fans ok
+arc b2 91 guards or hull, fans ok
+arc a2 99 guards or hull, fans ok
+checked convex hull, finite guard edges and ray tails 486 10
+copied transitions 98
+arc evaluations 5669 intervals 1216
+PASS: numerical inequalities for the full lower-bound construction
+Running outer.py
+environment Windows-11-10.0.26300-SP0 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)] 0.9.0 2.5.4
+level 159349859/100000000 1.59349859 switch check 0x1.97ef860a45a92p+0
+pencil (9, 10, 10) -475678092508561 424831483511625
+slide (83, 42, 74) -287295728214 319106744322327
+slide (83, 42, 12) -10285391021125 316845477883054
+pencil (9, 10, 10) -304619926766430 286661502527593
+slide (83, 42, 74) -3527107995520 378182366998025
+slide (83, 42, 12) -10687072961319 377539964810252
+g++ (Rev4, Built by MSYS2 project) 16.2.0
+sheet 0: 515 boxes, depth 18
+sheet 1: 3 boxes, depth 1
+sheet 2: 187 boxes, depth 18
+sheet 3: 11589 boxes, depth 33
+sheet 4: 61 boxes, depth 10
+sheet 5: 2957 boxes, depth 27
+sinc'(1) interval [-0.30116867893975691, -0.30116867893975668]
+end -1: lower for y close to 1 2.183879267, global lower -0.000009286, opposite upper 0.183780113
+end 1: lower for y close to 1 2.162681655, global lower -0.000013939, opposite upper 0.162561429
+switch boxes 1261862 depth 85 corner boxes 8
+PASS: outer polynomial inequalities excluding central window at 159349859/100000000
+Running seam.py
+input U, y and x(X) [1.5934986018461815 +/- 5.01e-17] [0.8768369236948688 +/- 3.29e-17] [0.304720407002 +/- 1.34e-13]
+profile and all same-sign comparisons passed
+gate transversality: x>.55, vertical margin>.03, truncation perturbation<.01; contraction<.06
+Hessian ([0.174 +/- 7.15e-4], [0.199 +/- 3.56e-4], [0.236 +/- 4.29e-4])
+local center [+/- 5.13e-15] [-7e-14 +/- 7.96e-15] [-8e-14 +/- 8.06e-15]
+switch comparison [47, 8, 2031, 2085] depth 38
+backwards branch [0.998832786 +/- 6.58e-10]
+backwards clipping boxes 198
+backwards contact boxes 1778
+central disk direct/derivative and stationary boxes 201 3
+opposite signs central estimate K(-.891) [-0.0017 +/- 2.65e-5]
+central projection bounds passed
+sinc'(1) interval [-0.30116867893975691, -0.30116867893975668]
+interface 0 boxes 100160
+interface 1 boxes 512
+interface 2 boxes 928
+interface 3 boxes 1936
+interface 4 boxes 246924
+PASS: sharp comparison, interfaces and mixed cases
+Running replay_alt.py
+sinc'(1) interval [-0.30116867893975691, -0.30116867893975668]
+end -1: lower for y close to 1 2.183879267, global lower -0.000001347, opposite upper 0.183713123
+end 1: lower for y close to 1 2.162681655, global lower -0.000003460, opposite upper 0.162470686
+switch boxes 1281376 depth 84 corner boxes 32
+Running seam.py --alternate
+input U, y and x(X) [1.5934986018461815 +/- 5.01e-17] [0.8768369236948688 +/- 3.29e-17] [0.304720407002 +/- 1.34e-13]
+profile and all same-sign comparisons passed
+gate transversality: x>.55, vertical margin>.03, truncation perturbation<.01; contraction<.06
+Hessian ([0.174 +/- 7.15e-4], [0.199 +/- 3.56e-4], [0.236 +/- 4.29e-4])
+local center [+/- 5.13e-15] [-7e-14 +/- 7.96e-15] [-8e-14 +/- 8.06e-15]
+switch comparison [47, 8, 2031, 2085] depth 38
+backwards branch [0.998832786 +/- 6.58e-10]
+backwards clipping boxes 198
+backwards contact boxes 1778
+central disk direct/derivative and stationary boxes 201 3
+opposite signs central estimate K(-.891) [-0.0017 +/- 2.65e-5]
+central projection bounds passed
+sinc'(1) interval [-0.30116867893975691, -0.30116867893975668]
+interface 0 boxes 130638
+interface 1 boxes 512
+interface 2 boxes 880
+interface 3 boxes 2416
+interface 4 boxes 987614
+PASS: sharp comparison, interfaces and mixed cases
+All local numerical and symbolic checks passed. Review the geometric proofs separately.

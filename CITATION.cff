@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the v1 research preprint and identify the certificate version used."
+type: software
+title: "A candidate exact stretch factor for planar Delaunay triangulations: verification materials"
+authors:
+  - name: "MercuryOM"
+version: "1.0.0"
+keywords:
+  - computational geometry
+  - Delaunay triangulation
+  - stretch factor
+  - Lean

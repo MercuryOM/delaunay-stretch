@@ -1,0 +1,576 @@
+\documentclass[11pt]{article}
+\usepackage[margin=28mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,graphicx}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\newtheorem{prop}{Proposition}[section]
+\newtheorem{lemma}[prop]{Lemma}
+\newtheorem{claim}[prop]{Candidate theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\K}{\mathcal K}
+\newcommand{\dc}{\mathcal D}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+\setlength{\emergencystretch}{3em}
+\pagestyle{myheadings}
+\markright{MercuryOM \quad Delaunay stretch \hfill Research preprint v1\quad}
+\title{A candidate exact stretch factor for planar Delaunay triangulations}
+\author{MercuryOM}
+\date{19 December 2026 \quad v1}
+\begin{document}
+\maketitle
+\begin{abstract}
+We propose $1.5934986018461814976\ldots$ as the worst-case stretch factor of planar Euclidean Delaunay triangulations. A disk-chain upper argument and a self-similar lower construction use the same differential equation. The proposed equality remains open in this work. We isolate two reductions in the companion supplement and provide partial Lean proofs and interval checks. Separately, a finite integer-coordinate example yields a stretch factor greater than $1.59332868$. This last comparison can be checked with standard Python alone.
+\end{abstract}
+\noindent\textbf{Evidence and scope.}
+Section~\ref{integer} stands independently of the proposed equality. Sections 2--10 present a candidate argument for scrutiny. The geometric reductions and the correspondence between computational tests and their mathematical domains require further verification. Read the propositions in those sections in that context. Section 12 and the companion supplement identify outstanding obligations. The earlier internal implementation of the derivative of sinc had a sign error. This release uses the corrected code.
+\par\smallskip
+\noindent\textbf{Disclosure.} OpenAI Codex and Google Gemini contributed substantially to the mathematical exploration, proofs, software and drafting. This version has not undergone external peer review.
+
+\tableofcontents
+
+\section{Problem and strategy}
+Let $S\subset\R^2$ be finite. A triangulation is a maximal noncrossing straight-line graph on $S$ with no vertex inside an edge. For collinear sets we take the consecutive path. We allow every Delaunay choice on a cocircular face. Equivalently each edge admits an open disk disjoint from $S$ with both ends on its boundary. All edge costs are Euclidean lengths. Write
+\[
+ \tau=\sup_{S,\mathcal T}\ \max_{a\ne b\in S}
+       d_{\mathcal T}(a,b)/|a-b|,\qquad |S|\ge2,
+\]
+where $\mathcal T$ ranges over Delaunay triangulations. Mo, Cheng and Ding \cite{mcd} give the bound $1.5949$ and report a lower bound of $1.5932$. They ask whether the disk-chain relaxation loses anything in the worst case. The earlier study by Xia and Zhang \cite{xz} motivates the extremal conditions below. We use the precise chain conventions of \cite{mcd}, including distinct labels at coincident gate endpoints.
+
+\begin{claim}\label{thm}
+Let $U$ be selected by the zero-minimum condition of Section~\ref{root}. The proposed value is
+\[
+ \tau=\sup_{\text{strict disk chains}}P_{\rm ch}/D=U,\qquad
+ 1.59349860184618149760<U<1.59349860184618149764.
+\]
+The claim concerns suprema. It does not require a finite maximizer.
+\end{claim}
+Two separate arguments are necessary. An upper bound on paths built from arcs gives no lower bound in the triangulation. Conversely, a sequence of finite examples does not restrict arbitrary chains. Our link is an exact conservation identity at the parameter chosen below. Decimals in inequalities are rational constants.
+
+\paragraph{A dual test.}
+For a graph with labels $h$, the edge tests $h(y)-h(x)\le |x-y|$ in both orientations imply the same inequality with graph distance on the right for any two vertices. Conversely, if no path has cost at most $v|a-b|$, assign to each vertex the infimum of path costs from $a$ capped at $\max(0,v|a-b|)$. Including this cap as an extra candidate handles unreachable vertices. Appending an edge proves the label tests. For $u<v$ the endpoint difference exceeds $u|a-b|$. Hence to prove sharpness at a universal bound $U$ it suffices and is necessary to construct such witnesses for every $u<U$, choosing $v$ strictly between them when proving necessity.
+
+\section{The contact parameter}\label{root}
+Put $L=\pi/2$, let $X=\cos X$ in $(0,1)$, and put $A=L-X$. Use $e(g)=(\cos g,\sin g)$, also viewed as a complex number. Initially allow $U$ in the closed interval of Candidate theorem~\ref{thm}. With $x=\xi(g)$ and $c=\sqrt{1-x^2}$ set
+\begin{align*}
+ x'&=\frac{c^2[1-U(x\cos g+\sin g)]}{1+2x^2-U(3x\cos g+c^2\sin g)},\\
+ K_0(g)&=\frac{1-2x^2+U(x^3\cos g+c^2\sin g)}{c^3},\\
+ F_0(a,g)&=-a-U\cos a\cos g+\sin a\,K_0(g).
+\end{align*}
+At $-X$ choose the root near $0.87683692369487$ of $K_0(-X)=U\sin X-1$ as the initial $x$. The numerical certificate isolates that root and continues the solution over $[-.891,X]$. Differentiation gives
+\begin{align*}
+ K_0'&=[U(\cos g+xc^2\sin g)-x]/c^3,\quad
+ K_0''=[(2-x^2)Ux\cos g-1]/c^3,\\
+ K_0-xK_0'&=(1-Ux\cos g)/c+Uc\sin g.
+\end{align*}
+For $b\in[0,\pi]$, solve $\alpha+\sin\alpha=b-\sin b$ on $[0,\pi]$, put $h=-g-b+\alpha$, and define $M_U(g,b)=F_0(b,g)-F_0(\alpha,h)$. Let $Q$ be the closed square of half-width $.00002$ centered at $(-.283907624545,.712253165885)$.
+
+\begin{lemma}\label{choice}
+Subject to the enclosures in Section~\ref{cert}, some interior $U$ satisfies $\min_Q M_U=0$ at a unique interior point $(G,D_*)$.
+\end{lemma}
+\begin{proof}
+The Hessian exceeds $.0005 I$. If $p$ and $(y,z)$ are the center value and gradient, Taylor's lower bound at displacement $v$ is $p+(y,z)\cdot v+.00025|v|^2$. The certified boundary lower bound is positive. At the left parameter endpoint $p<0$, and at the right $p>(y^2+z^2)/.001$. Completing the square gives a positive minimum there. The minimum is continuous in the parameter by compactness and continuous dependence of the nonsingular solution. Strict convexity gives uniqueness of the minimizing point for the selected parameter.
+\end{proof}
+Fix any such parameter. Write $\alpha_*,H$ for the corresponding $\alpha,h$. If both bounds hold they force uniqueness of the value even without a separate monotonicity argument in $U$.
+
+\section{From triangulations to balanced chains}
+Normalize a query to run from $(0,0)$ to $(D,0)$. Consecutive disk boundaries intersect above and below the axis. Their common chord is a gate. Centers increase strictly in horizontal coordinate, gate crossings increase strictly between the terminals, and on each of the two arcs from the left to the right axial intersection the gate endpoints occur in order, allowing ties. The terminals are the extreme axial intersections of the first and last disk respectively. The ladder uses arc lengths along each rail and chord lengths across gates. Let $P_{\rm ch}$ be its shortest terminal distance. We invoke Theorem 2.4 of \cite{mcd} for the reduction to these chains, including the cases of intermediate query vertices and cocircular faces.
+
+Here are useful checks on that reduction. A shortest Euclidean violating pair cannot have an intervening site, by concatenation. At a crossing of an edge, the power of an empty disk through that edge is no greater than the power of any other empty disk. The difference is affine and the claim holds at both endpoints. Along the query $x+t(y-x)$, the slope of the power of disk $C$ minus that of disk $D'$ is $2\langle O_{D'}-O_C,y-x\rangle$. Thus centers project in order. Equality at two distinct crossing parameters forces equality at both ends of each chord by strict interior interpolation. A disk through two crossed edges supports every intervening crossed edge by the same ordering argument. These facts address the grouping of ties.
+
+\subsection{Labels and the extremal reduction}
+Write $\varphi$ for the angle of the forward center displacement. Use virtual gates of half-angle $\pi$ and 0 with directions from the start to the first center and from the last center to the finish. In one disk of radius $r$ let the entering and leaving half-angles be $b,a$ and put
+\[
+ m=b-a,\qquad d=\varphi_{\rm out}-\varphi_{\rm in},\qquad M=rm.
+\]
+Rail costs are $M-rd,M+rd$, so $|d|\le m$. If gate $j$ has half-length $h_j$, choose upper-minus-lower half-labels $|\ell_j|\le h_j$ with zero terminal values. Then
+\[
+ P_{\rm ch}\ge W=\sum_i(M_i-|r_i d_i+\ell_i-\ell_{i-1}|).
+\]
+Indeed, give the mean labels these increments. A simple terminal path crosses each two-edge rail cut an odd number of times, hence exactly once forward. The gate constraints control every transverse step. Equality follows by propagating shortest prefixes, clipping $\ell_{i-1}-r_i d_i$ into $[-h_i,h_i]$. If every residual vanishes the chain is balanced and both rails have length $S=\sum M_i=P_{\rm ch}$. A gate then belongs to a shortest route exactly when $|\ell_j|=h_j$, since each rail is tight and the transverse step must preserve equality. Call this saturation.
+
+\begin{prop}\label{sat}
+For $U\ge L$, if a strict chain violates $P_{\rm ch}\le UD$, a violating chain exists which is balanced and saturated at every gate.
+\end{prop}
+We give the proposed extremal proof here and in Section~\ref{contacts}. The compactness and deformation steps warrant particular review.
+
+Choose the least violating disk count $N$. One disk is excluded by $\sin t\ge 2t/\pi$ on $[0,L]$. On an ordinary disk (both rails positive) with nonzero residual rotate the suffix about its center, keeping labels fixed. Up to the first change of sign $W$ is affine. At every current orientation $D''=-x(D-x)/D<0$ with $x$ the axial projection of that center measured from the start. Indeed the center lies strictly between the terminals in projection, by ordering of centers and the terminal conditions. Choose the direction of nonnegative derivative of $W-\lambda D$ for the current $\lambda=W/D>U$. Continue until a residual vanishes, a rail closes or a geometric boundary is met. Recompute prefix labels at a newly closed rail. Previously closed rails remain closed. Between restarts each ordinary step removes one residual.
+
+If the upper rail has zero length, $d=m$ and the two gates share their upper end. At fixed half-lengths $h,k$,
+\[
+ M(h,k,m)=\frac{m}{\sin m}\sqrt{(h-k)^2+4hk\sin^2(m/2)} .
+\]
+This follows from the opposite chord. It is increasing and strictly convex on $(0,\pi)$ by taking the norm of the two nonnegative convex coordinates $|h-k|m/\sin m$ and $\sqrt{hk}\,m/\cos(m/2)$. For the first use $m(1+\cos^2m)>2\sin m\cos m$. Since $M\ge|h-k|$, the clipped residual $M+\ell_{\rm out}-\ell_{\rm in}$ is nonnegative. For a positive residual decrease $m$ about the shared point, reconstructing the circle. The summand of $W$ stays constant and $D$ decreases since its derivative in $m$ is the positive height of that point. Reflect for the other sign. These adjustments follow the ordinary steps. They preserve the other relative angles and residuals. The boundary analysis below excludes premature termination.
+
+\subsection{Taking limits without losing a strict violation}
+The axial sections $[L_i,R_i]$ have both ends nondecreasing, by the sign of the difference of neighboring powers on the axis. Walk on the side opposite each center. The arc costs at most $\pi D/2$ per disk. When changing sides, each gate endpoint lies on a short arc of one of the two disks, within $[0,D]$ horizontally and within $D/2$ of the axis. Thus $P_{\rm ch}/D\le N\pi/2+(N-1)\sqrt2$. During a single adjustment $W-UD$ stays bounded away from zero near a limiting boundary by strict convexity or the strict decrease of $D$. Hence $D$ stays positive. The sum of rail lengths does not increase during that step. For a balanced maximizing sequence set $D=1$ and use the same coarse bound on $S$.
+
+\begin{lemma}
+If all half-gates are bounded by $H_0$ and all mean rail costs by $M_0$, every radius satisfies $2r\le4D+6H_0+M_0$.
+\end{lemma}
+\begin{proof}
+Choose a center of maximal absolute height and reflect it upwards if necessary. Write $p$ for its radius. For either incident gate let $w$ be its distance from the center to the midpoint, $h$ the half-chord and $x,y$ the absolute components of the unit normal. Since the midpoint is within $h$ of the axial crossing, $wx\le D+h$. Thus $px\le D+2h$ and $p\le D+2H_0+py$. At this peak the incoming and outgoing normals have opposite weak vertical signs, including the virtual neighbors. The sum of the two $y$'s is at most the absolute angle change, so $2p\le2D+4H_0+M_0$. Every center height is at most $p$ in magnitude. At an axial crossing of any gate the power identity gives $r^2=d_x^2+v^2+ab$ with horizontal displacement $d_x\le D$, absolute height $v\le p$, and split chord lengths $a+b\le2H_0$. This proves the bound.
+\end{proof}
+Here is the local order argument behind the cuts used below. In a positive-radius disk with two distinct axial intersections, code each gate endpoint by 0, 1 or 2 according as it is the left intersection, an interior point of its rail, or the right intersection. Each coordinate is nondecreasing along the disk. A strict gate has code $(1,1)$, a horizontal gate $(0,2)$ or $(2,0)$. Before a strict gate a non-strict gate must contain 0, after it a non-strict gate must contain 2. Equal-side cuts have a common zero-cost rail by coordinate order. Consecutive horizontal codes are identical. In a tangent limit keep the two parameters of the long arc distinct and use the short arc, whose length tends to zero. A point gate at such a cut permits either rail.
+
+Both hypotheses follow from bounded total rail length, using the two prefixes to bound a chord. Extract limits of all gate ends, crossings, centers, radii, angles and arc costs. The shortest labeled distance varies continuously as the minimum of finitely many simple path costs. Retain the ordered arc coordinates even at a tangency where one arc can become a full circle.
+
+Cut at collapsed gates and nonhorizontal gates touching the axis, using their axial endpoints. A zero-radius disk contributes no cost. A positive horizontal gate has ends $L,R$ of both neighboring sections. Along a maximal run of these gates, the labels cannot reverse since the normal change would approach $\pi$ whereas both half-angles stay away from 0 and $\pi$. The preceding gate must touch $L$ on the same rail by order, and the following one must touch $R$, with the analogous terminal convention. Traverse the entire run once at cost $R-L$.
+
+Between consecutive cuts with a strict crossing inside, the left cut must be the first left section endpoint and the right cut the last right endpoint. To depart on the opposite rail use the cut chord instead of the missing arc, at no extra cost. Do the same at arrival. For a single intervening disk use the shorter arc with these chord substitutions. If cuts coincide at a left or right endpoint, order gives a zero-cost common rail. At a tangent use the collapsed short arc, allowing free changes at point gates. Repeated chords are permitted in a comparison walk. Among remaining strict crossings, adjacent centers with equal projection coincide since the gate normal has positive horizontal component. Delete their common gate, which can only increase the comparison distance. Gates with the same strict crossing in one disk coincide by noninterlacing of their ends. Delete the intervening zero-rail disk, preserving center order along the common normal.
+
+The rules can be applied in this order. Mark point and single-touch cuts, compress maximal horizontal runs, then process each remaining strict block. Within a block deleting a coincident-center gate joins arcs in their existing order. Deleting a zero-rail disk between coincident gates preserves the directed common normal since both gates cross strictly. At each deletion the disk count falls. A segment with coincident cuts of zero horizontal length uses the zero-cost choices above. A positive piece with a genuine internal cut uses a proper sublist of disks. These comparisons only require a walk, so using the same cut chord twice is harmless.
+
+Every cut partitions horizontal distance additively. Every genuine boundary thus either reduces the disk count or yields shorter chains and straight segments whose costs bound the limiting distance from above. A strict violation would survive in a smaller chain, contrary to minimality. This argument applies to one adjustment before using it for a maximizing sequence. Balance passes to the limit. We therefore work at a balanced maximizer of ratio $\rho>U$, where $\Phi=S-\rho D$ has a local maximum zero under balanced variations.
+
+\section{Excluding a slack gate}\label{contacts}
+Vary the half-label $\ell$ of a slack gate. For two ordinary neighbors keep their centers and the gate fixed and rotate the two exterior pieces by $\epsilon/r,\epsilon/R$. Then $S$ is constant and
+\[
+ D''=(x/r+z/R)^2/D-x/r^2-z/R^2<0
+\]
+by Cauchy, where $x,z>0$ are the external projections and $x+z<D$. For two contacts on the same side the shared endpoint is common. One mean cost increases by the amount the other decreases. Their sum of angles is strictly concave by inversion of the strictly convex cost functions. Relative rotation depends only on this sum and the derivative of $D$ in the sum is the positive absolute height of the common point. Some perturbation therefore decreases $D$.
+
+\subsection{One contact}
+By reversal and reflection let the left disk share its upper point of height $\alpha$. Its exit angle is $a$, entry angle $u=a+m$, radius $r$, entry half-length $h=r\sin u$. The middle half-length is $k=r\sin a=R\sin b$, and $\Delta=r\cos a-R\cos b>0$. Write $H=M_m>0$ at fixed lengths. With $Y$ the right center height divided by $R$, increasing $\ell$ gives $S'=-1$, $D'=-\alpha/H+Y$, hence $1+\rho Y=\rho\alpha/H>0$.
+
+Now vary $m$ with $\theta=m+b$ fixed, holding the left entry, shared point, right radius and right exit half-angle fixed. The right center stays fixed. Set the middle label to the left label minus $M$. The right suffix rotates at rate $1-M'/R$. Thus $\Phi'=(1+\rho Y)(M'-R)$, giving $M'=R$ and $M''\le0$ at stationarity. Put $s=\sin m$, $B=1-m\cot m$. Differentiating
+$r^2=h^2+[(h-R\sin\theta)\cot m+R\cos\theta]^2$
+using $h-R\sin\theta=\Delta s$ gives
+\[
+ M'=r-m\Delta\cos u/s,\quad
+ M''=\frac{m\Delta^2\sin^2u}{rs^2}-\frac{2B\Delta\cos u}{s}.
+\]
+For $\cos u\le0$ this is positive. Otherwise put $f=m\cos u/s\in(0,1)$, $q=\cot u$, $J=m^2/s^2-1$. From $r-R=\Delta f$ and $r^2-R^2=\Delta(2r\cos a-\Delta)$ obtain
+\[
+ M''=\frac{2\Delta\sin^3u}{s(1-f^2)}[m-q(J+2B)+q^3BJ].
+\]
+Here $\cot^2m\,J<1$ and $J>B$ by $m^2+m\sin m\cos m-2\sin^2m>0$, whose second derivative is $4\sin m(\sin m-m\cos m)>0$ with zero initial data. The bracket decreases up to $\cot m$, where it equals $B[m\sin m-\cos m(1-m^2\cot^2m)]/\sin^3m>0$ since $1-m^2\cot^2m<\sin^2m<m\tan m$. This contradicts stationarity.
+
+\subsection{Opposite contacts}
+Normalize $k=1$. Rotate the right side by $\pi$ and reverse traversal. In both views the local contact is upper and the half-label is unchanged by balance. Use the following notation separately on the two sides, with $a$ equal to the left exit angle or $\pi-b$ respectively.
+\begin{align*}
+ s&=\sin a,\quad c=\cos a,\quad r=1/s,\quad f=m\cos(a+m)/\sin m,\\
+ H&=(1-cf)/s,\quad W=\alpha/H,\quad p=1/H,\\
+ K&=m/s+cf\left[\frac{\sin(a+m)}{\sin m}-\frac{2(1-m\cot m)}{ms}\right].
+\end{align*}
+Here $H=M_m,K=M_{mm}>0,M_k=-f$ by differentiation before normalization. Write $X_i$ for the signed horizontal distance from the local start to the shared point, $Y$ for normalized center height, $\theta=\varphi+a$, $d=-2\sin\varphi$. Section endpoints and the gate vector give
+\[
+ X_1+X_2=D+d,\quad \alpha_1+\alpha_2=2\cos\varphi,\quad
+ \alpha s=Y+\sin\theta,\quad X_i\ge(\cos\theta+\sqrt{1-Y^2})/s .
+\]
+Increasing $\ell$ decreases both $M$'s at unit speed, with $D'=-W_1-W_2$. Increasing $k$ at fixed labels gives $dm/dk=f/H$ and changes the gate projection by $2\sin\varphi$. Stationarity yields
+\[
+ W_1+W_2=2/\rho,\qquad d=W_1 f_1+W_2 f_2.
+\]
+Opening either zero rail at fixed radius instead during the first variation increases $S'$ by 1 and $D'$ by $W-Y$. Thus $W-Y\ge1/\rho$, $Y<1/\rho<.637$, $0<W<1.274$. With both contacts preserved the mean sum is affine. Inverting $M$ gives angular increments $p_i\epsilon+K_i p_i^3\epsilon^2/2+o(\epsilon^2)$ of the exterior vectors $(X_i,\alpha_i)$. Consequently
+\begin{align*}
+ D''&=(X_1p_1+X_2p_2)^2/D-\sum_i(X_i+W_iK_i)p_i^2\\
+ &=\max_{t\in\R}\left[d t^2-\sum_i\{X_i(t-p_i)^2+W_iK_i p_i^2\}\right].
+\end{align*}
+We show strict negativity. Each contact satisfies $m\le\sin a+\sin(a+m)\le2\cos(m/2)$ by the label bounds, so $m<L$ and $|f|\le L$.
+
+If $X_i<0$, then $\cos\theta<0$, $Y>|\sin\theta|$, and
+$0<Y-\sin\theta=2Y-W(1-cf)<Wcf$.
+In particular $W>1/\rho$. If $c>0$, then $f>0$ and $\theta>L$ with $\sin\theta<.637$, forcing $\sin\varphi>.77$. The other $W$ is below $1/\rho$, so the equation for $d$ gives $2\sin\varphi<L/\rho<1$, impossible. Hence write $a=\pi-z$, $0<m<z<L$, $C=\cos z$, $g=-f\ge C$. Then $H\le s$ and $2\sin\theta<W(1-Cg)$ implies
+\[
+ \sin(z-\varphi)<.637s^2,\quad
+ \sin\varphi>sQ,\quad Q=\sqrt{1-.637^2s^4}-.637sC>0 .
+\]
+Since $|z-\varphi|<L$, these comparisons follow by monotonicity of sine and the angle subtraction formula. Rationalizing the difference of square roots gives
+\[
+ -X_i\le\frac{(Y-\sin\theta)\alpha}{\sqrt{1-\sin^2\theta}+\sqrt{1-Y^2}}
+ <.83 WHCg .
+\]
+Both radicals exceed $.77$. Inequality (N) below gives $(-X_i)(1/(WK)+1/(-d))<1$. The other signed distance is positive by the axial crossing and $d<0$. Weighted Cauchy gives $(-X_i)(t-p)^2<(-d)t^2+WKp^2$ as required.
+
+If both $X_i\ge0$, only $d>0$ needs discussion. Terms with $f\le0$ cost strictly more than $Wft^2$. For $f>0$ we have $a+m<L$ and $f<c$. Stationarity gives $-.637<\sin\varphi<0$, so $\cos\theta\ge\min(c,.77)$. For $Y<0$, $|Y|<\sin\theta$ and the radical exceeds $\cos\theta$. Otherwise it exceeds $.77$. Thus $X_i\ge2\min(c,.77)/s$ and $Wf/X_i\le .64s\max(1,c/.77)$. By (P), $Wf/X_i+f/K<1$. Weighted Cauchy now gives $Wft^2<X_i(t-p)^2+WKp^2$. Sum over the two sides. This completes the exclusion of a slack gate and the proposed proof of Proposition~\ref{sat}.
+
+\subsection{The two scalar estimates}
+Reset $A_m=m\cot m$, $B_m=(1-A_m)/m^2$. For $0<m<L$,
+\[
+ 3mB_m\le\tan m,\qquad 1-3A_mB_m\ge m^2/4 .
+\]
+Indeed $G=m(1+2\cos^2m)-3\sin m\cos m$ has derivative $4\sin m(\sin m-m\cos m)$, at least $4m^2\sin^2m/3$ by concavity of sine and integration. This exceeds the derivative of $m^3\sin^2m/4$. The two estimates follow by clearing denominators.
+
+For $a+m<L$, set $v=\tan a\tan m$, $w=s^2$. Substitution and the first estimate give
+\begin{align*}
+ K/f&=\frac{\tan m}{sc(1-v)}-2cmB_m/s+c^2+sc\cot m\\
+ &\ge \frac{v}{w(1-v)}-\frac{2(1-w)v}{3w}+1-w+w/v\\
+ &\ge1+\frac{w(1-v)}v+\frac{(1+2w)v}{3w(1-v)}
+ \ge1+2\sqrt{(1+2w)/3}.
+\end{align*}
+Split at $s=.83$. Below it use $s\max(1,c/.77)\le.83$, above it use the displayed lower bound with $w\ge.83^2$ and $\max(1,c/.77)=1$. Thus
+\begin{equation}K[1-.64s\max(1,c/.77)]>f.\tag{P}\end{equation}
+For $a=\pi-z$, let $p=Cg$, $J=(1-p)/s^2$, $q=.637$. Here $C^2\le p\le A_m$ and $Q\ge\sqrt{1-q}$ by squaring, so $q/Q<1.06$. We have
+\begin{align*}
+ msK&=p(1-p)+m^2(1-3pB_m),\\
+ T=Hp/K&\le m/(1+m^4)<.57,\qquad
+ J=1-m\cot z(1-mB_m\cot z)\le1-\tfrac23m\cot z.
+\end{align*}
+Use $p(1-p)\le1/4$, $A_mB_m\le1/3$ and maximize $m/(1+m^4)$ by differentiation. The desired estimate is
+\begin{equation}.83HCg[1/K+.637/(sQ)]<1.\tag{N}\end{equation}
+Without $.83$ the expression is bounded by $T+1.06Jp$. If $\cot z\ge23/20$, then $m<.75$ by $\tan t\ge t+t^3/3$, so the bound is at most $1.06+[1-1.06(2/3)(23/20)] .75<1/.83$. Otherwise use $.57+1.06[1+(23/20)^2]/4<1/.83$.
+
+\section{A potential on saturated gates}\label{upper}
+At a saturated gate write $\ell=\sigma r\sin a$, $\sigma=\pm1$. For midpoint $M$, query height $Y$ and disk center $O$, put
+\[
+ g=\sigma\varphi,\quad x=\sin a,\ c=\cos a,\ C=\cos g,\ S=\sin g,\quad
+ y=\frac{\sigma(Y-M_y)}{rxC}.
+\]
+Strict crossing gives $|y|<1$. During same-sign motion in a disk, balance and fixed query height preserve
+$\theta=g+x$ and $Z=\sigma(Y-O_y)/r=cS+xCy$.
+A disk change at a fixed gate preserves $g,y$ and increases $a$. Define
+\[
+ F_K(a,g,y)=-a-UcC+xK(a,g,y).
+\]
+We require (i) $K$ nonincreasing in $a$ for fixed $g,y$, (ii) $F_K$ nondecreasing in $a$ for fixed $\theta,Z$ and (iii) entering $F_K$ at least leaving $F_K$ at a sign change. The actual within-disk motion decreases the half-angle. Interpolation at fixed phase keeps the two endpoint angles ordered because the derivatives of $-\sigma\sin a\pm a$ have opposite weak signs. Hence the endpoints stay on their respective arcs. At virtual gates use one-sided limits and the adjacent sign.
+
+\begin{lemma}
+These tests for a bounded $K$ imply $P_{\rm ch}\le UD$ on every balanced saturated chain.
+\end{lemma}
+\begin{proof}
+Use charge $r(a+F_K)$. The charge drop within a disk pays its mean rail cost by (ii) or (iii). At a gate with old and new radii $r,R$ and angles $a,b$ the increase equals
+\[
+ U(r\cos a-R\cos b)C+r\sin a\,[K(b,g,y)-K(a,g,y)] .
+\]
+By (i) this is at most $U$ times the horizontal center displacement. The initial and final charges are $Ur_{\rm first}\cos\varphi_0$ and $-Ur_{\rm last}\cos\varphi_N$. All horizontal increments sum to $D$. A single disk uses the short-arc bound.
+\end{proof}
+
+\subsection{Two potential formulas}
+Let $P(a,g,y)$ be the tensor Chebyshev polynomial in \file{profile.json}, coefficients divided by $2^{44}$, coordinates $(1-a/L,g/L,y)$ and degree at most nine in each. Set
+\begin{align*}
+ B(a,g,y)&=y(1+U\sin g)+(1-y^2)P(a,g,y),\\
+ \overline K(z)&=K_0(z)+3.8\pos{-.763-z},\\
+ D_q(g,y)&=\overline K(g-q)+U\cos g\,y\sin q+1-\cos q,\qquad |q|\le.042.
+\end{align*}
+On $0\le a\le L$ take $K=\min(B,\min_q D_q)$ precisely when
+\begin{equation}\label{enable}
+ -.837\le g\le.55,\qquad y\ge.24,\qquad g+\sin a\ge-.46.
+\end{equation}
+Else use $B$. Extend by $K(\pi-a,g,-y)=-K(a,g,y)$. The parity of the nonzero coefficients gives this symmetry for $B$. The seam tests require $B\le D_q$ at $a=L$, at the two extreme $g$ values with $a=0$, and at $y=.24$ with $a=\max(0,-.46-g)$, using the full relevant ranges of the other variables. Monotonicity of $B$ and $\sin a\le a$ extend the latter tests to the needed seams. Thus
+\[
+ F_K(\pi-a,g,-y)=-\pi-F_K(a,g,y).
+\]
+At fixed $g,y$ the phase threshold can only enable additional choices as $a$ increases on the acute half. Each $D_q$ is independent of $a$, which proves (i) by reflection. At fixed phase the discontinuous threshold cannot be crossed.
+
+For (ii), write $z=g-q$. Direct expansion gives
+\begin{align*}
+ F_{D_q}&= F_0(a,z)+UZ\sin q+(x-UcC)(1-\cos q)
+       +3.8x\pos{-.763-z}.
+\end{align*}
+Along fixed $z+\sin a$, the derivative of $F_0$ is
+\[
+ c[K_0(z)-xK'_0(z)-b_0(x,z)],\quad
+ b_0=\frac{1-Ux\cos z}{\sqrt{1-x^2}}+U\sqrt{1-x^2}\sin z .
+\]
+The affine expression is tangent to $b_0$ at $\xi(z)$. The second derivative in $x$ has numerator $1+2x^2-U(3x\cos z+(1-x^2)\sin z)$ and denominator $(1-x^2)^{5/2}$. The numerator is convex quadratic, negative at $\xi$ by enclosure and at 1 since $U\cos(.891)>1$. The tangent dominates on the concave part. On any initial convex part compare at its ends, using $K_0(z)>1+U\sin z+.004$ at zero. Pass to $a=L$ by continuity. The correction has derivative $(c+UxC-Uc^2\sin g)(1-\cos q)\ge0$ since $U\sin(.55)<1$. Both factors of the last term are nondecreasing. Minima preserve the common monotonicity. On compact interior subintervals the analytic seam equations have finitely many zeros unless identically zero. Glue at equal values and reflect, which changes $Z$ to $-Z$. The required outer tests are specified in Section~\ref{cert}.
+
+\subsection{Switching signs}
+Reflect to a positive-to-negative switch. For entering half-angle $b$, enlarge the exit at fixed phase to contact, where
+\[
+ \alpha+\sin\alpha=b-\sin b,\quad w=\sin b,\quad x=\sin\alpha,\quad
+ \Delta=b-\alpha=w+x,\qquad h=-g-\Delta .
+\]
+Rail order gives the inequality in the required direction before enlargement. The endpoint angle monotonicities used above keep the enlarged gate between the original gates until contact. Returning to the original exit uses (ii). With $H_c=\cos h$, the signed heights $y,v$ satisfy
+\[
+ \lambda=wC(1-y)=xH_c(1+v)>0.
+\]
+Reflection $(b,\alpha,g,h,y,v)\mapsto(\pi-\alpha,\pi-b,h,g,-v,-y)$ preserves the difference. Thus $0<b\le L+X$, $\alpha\le A$, $w\ge x$. We must prove $F_K(b,g,y)\ge F_K(\alpha,h,v)$.
+
+For $b\le L$ the outer choice at entry passes by the outer certificate since the exit minimum can only help. For each enabled $q$ at entry consider first
+\[
+ \theta=g+w\le.46,\qquad h\ge-.72,\qquad v\ge.24 .
+\]
+The exit is enabled since $h+x=-\theta$ and $h\le.46$. Choose $-q$ there. For $z=g-q$, $z'=h+q$, the contact certificate is
+\begin{equation}\label{contact}
+ F_0(b,z)+3.8w\pos{-.763-z}\ge F_0(\alpha,z')
+\end{equation}
+for $z+z'=-\Delta$, $z\in[-.879,.592]$, $z'\in[-.762,.502]$. The exit correction vanishes. The signed $Z$ values are opposite. Since $\cos(g+b)=\cos(h-\alpha)$ the remaining difference is
+\[
+ [w-x-U(w\sin g+x\sin h)](1-\cos q)\ge0
+\]
+by $h\le-g$ and $U\sin g\le1$. In all other enabled acute cases compare with $B$ at exit. Eliminating $y$ and dividing by $w$ leaves the certified inequality
+\begin{align*}
+ \overline K(g-q)-\cos q+U(C\sin q-\sin g)
+ \ \ge\ \frac{x}{w}(1+v)
+ [1+U(\sin h+H_c\sin q)+(1-v)P(\alpha,h,v)] .
+\end{align*}
+At $b=0$ take the continuous limit $x/w=0$.
+
+For $L\le b\le L+X$ put
+\[
+ d=L+X-b,\quad r_0=\tfrac12+(g+\Delta/2)/(\pi-\Delta),\quad
+ p_0=\lambda/[2\min(wC,xH_c)] .
+\]
+Outside $d\le.037$, $|r_0-.5|\le.0125$, $p_0\ge.745$ the outer comparison suffices because reflection increases the entering value and minimization decreases the exit. Inside this window set $a=\pi-b=A+d$, $t=.16d$, $q=g+w-t$. Both reflected entry and exit are enabled and $|q|\le.042$ by the small-window certificate. The shifted arguments $g-q=t-\sin a$, $h+q=-t-\sin\alpha$ are at least $-.763$. Use
+\begin{equation}\label{central}
+ \pi+F_0(a,t-\sin a)+F_0(\alpha,-t-\sin\alpha)\le0 .
+\end{equation}
+The two $Z$ values now agree, so the lower bound $-\pi-F_{D_q}(a,g,-y)-F_{D_{-q}}(\alpha,h,v)$ after cancellation is at least
+\[
+ [-w(1+U\sin g)-x(1+U\sin h)](1-\cos q)\ge0
+\]
+by the two certified strict slope inequalities $-U\sin g,-U\sin h>1$. This finishes (iii). Subject to the certificates and Proposition~\ref{sat}, the disk-chain upper bound follows, hence also the graph upper bound.
+
+\section{A limiting example with the same parameter}\label{construction}
+We now leave the relaxation. Construct a compact set $\K$ in the complex plane with a continuous real label $h$. We specify its right arm. Reflect in the vertical axis and negate labels for the left. The upper central arc from $i$ clockwise through angle $2X$ has label equal to arclength, and $-i$ has label zero. The central cell is the convex hull of the full mirrored arc and $-i$.
+
+\subsection{Strips and switches}
+On $[-X,G]$ let $x=\xi(g)$, $c=\sqrt{1-x^2}$, $a=\arcsin x$. Solve
+\[
+ (\log r)'=-(1+x')/x,\quad O'=r(1+x')e(g)/(xc),\quad
+ u'=r(1/c-1),\quad v'=r(1/c+1).
+\]
+Start at $-X$ with $r=X/x$, $O=(\cos A-rc)e(-X)$ and $u=v=0$. The upper and lower tracks $p_t=O+re(g+a)$, $p_b=O+re(g-a)$ start at $e(L-2X),-i$. Give them labels $2X+u,v$. Their unit tangents are $-i e(g+a),i e(g-a)$ and speeds $u',v'$, by differentiation. Each tangent projects to $x>0$ along $e(g)$. A joining gate has length $2rx$, equal to the label difference since both start at $2X$ and have derivative $-2r$. The interpolated strip has Jacobian of constant strict sign in its interior.
+
+Write $T=p_t(G)$, $B=p_b(G)$ and
+\[
+ r_*=\frac{r(G)\xi(G)}{\sin D_*},\quad O_*=T-r_*e(G+D_*),\quad
+ W=O_*+r_*e(-H-\alpha_*).
+\]
+Join $B=O_*+r_*e(G-D_*)$ to $W$ by the positive arc of angular length $2(D_*-\alpha_*)$ with label increasing at unit speed from $v(G)$. Its hull with $T$ is the switch cell. The two straight sides have lengths $h_T-v(G)=2r_*\sin D_*$ and $h_W-h_T=2r_*\sin\alpha_*$ by the contact equation.
+
+\subsection{Repetition and calibration}
+Define a contracting similarity and its label map by
+\[
+ k=\frac{r_*\sin\alpha_*}{r(H)\xi(H)},\quad
+ S(z)=T+k\overline{z-p_b(H)},\qquad V(l)=h_T+k(l-v(H)).
+\]
+The enclosures give $.036<k<.038$. Since $W-T=-2i r_*\sin\alpha_* e(-H)$, $S(p_t(H))=W$. For $j\ge1$ apply $(S^j,V^j)$ to the strip from $H$ to $G$ and its switch. Both labels match on the common gate. Write $E=S(E)$ and $P_*=V(P_*)=(h_T-kv(H))/(1-k)$. Include the two limiting endpoints in $\K$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.98\linewidth]{tracks.pdf}
+\caption{Left, the central fan, the two strips and first switches. The dashed line joins the query endpoints $E',E$. Right, detail at $T$ showing the next strip attached along $TW$. Selected generators are shown. The exterior guards are omitted. The drawing uses approximate parameters only.}
+\end{figure}
+\begin{lemma}\label{cal}
+$P_*=U\Rea E$.
+\end{lemma}
+\begin{proof}
+For mean gate label $\mu$ consider
+\[
+ I=\mu+r(a+F_0(a,g))-U\Rea O
+  =\mu-U\Rea(O+r\cos a\,e(g))+r\sin a\,K_0(g).
+\]
+The second expression is unchanged at a fixed physical gate. Use local angles before each horizontal reflection of the tracks. On a strip $\mu'=r/c$ and the midpoint derivative is $r(x/c+i)e(g)$. The identity for $K_0-xK'_0$ gives $I'=0$. Across a switch the increase in mean label is $r_*(D_*-\alpha_*)$ and the two $F_0$ values coincide by the zero minimum. The same difference calculation scales on every copy. At the first gate use the central circle, $a=A$, $\mu=X$, and $K_0(-X)=U\sin X-1$, giving $I=0$. The radii tend to zero, so $I$ tends to $P_*-U\Rea E$.
+\end{proof}
+
+\section{Guarding the exterior}\label{guards}
+The set $\K$ contains the tracks and circular arcs, their endpoints and the guards below. The interiors of the filling cells do not contribute sites. Let $n$ point from the local circle center to a track point $p$. Write $\tau_0$ for the outward-travel unit tangent and $\tau_0'=\kappa n$ in arclength. Set $m=|S(T)-W|$ and $\rho=1.18$. We specify finite data by the accompanying files \file{lower/skeleton.py} and \file{lower/cuts.json}. The files are part of the construction.
+
+For a base $q$, direction $\theta$ and initial distance $w$, guard number $l\ge0$ has position $q+w\rho^{-l}e(\theta)$ and label $h(q)+w\rho^{-l}\sigma_l$. Use the second table in \file{cuts.json} with the rational decimal represented by the shortest Python round-trip string. Keep $\sigma_{45}$ thereafter. The axial column Z has zero slopes.
+\begin{center}
+\begin{tabular}{ccll}
+column & base & direction & distance\\ \hline
+Z & $-i$ & $-L$ & $.18$\\
+C & $e(L-2X)$ & $.21$ & $.04$\\
+B & $B$ & $-.938$ & $.04$\\
+T & $T$ & $.688$ & $.18$\\
+U & $S(B)$ & $.938$ & $.02m/k$\\
+W0 & $W$ & $-.054$ & $.381308m$\\
+P0 & $S(T)$ & $-.971$ & $.329266m$\\
+R0 & $S^2(B)$ & $-.938$ & $.02m$
+\end{tabular}
+\end{center}
+Copy the last three columns by $(S^j,V^j)$. Six extra sites in each layer come from $W+m z_i$ with label $h_W+m\sigma_{\mathrm{D0}i}$ using \file{extra} in the template, $0\le i\le5$. Mirror the right arm without duplicating Z.
+
+\subsection{Incidence and local checks}
+Use the ordered rows of \file{cells(45)}. Row c denotes the central right arc, rows tj and bj the local upper and lower tracks, and aj the switch arc of layer $j$. Parameterize linearly in angle or in $g$ on $[0,1]$. Extend a column ending at 45 indefinitely toward its base. The symbol $*$ denotes an exposed arc. Repeat t1 for higher upper rows and b2,a2 for higher lower and switch rows, copying the geometry, labels and transition parameters. For consecutive symbols $A,B$ choose a transition at
+\[
+ f_A(p)=f_B(p),\qquad f_Q(p)=\frac{(Q-p)\cdot n(p)}{|Q-p|^2},\qquad f_*=0 .
+\]
+The first table of \file{cuts.json} supplies seeds only. Require opposite signs in disjoint ordered brackets and reuse identical choices for copied transitions. Between transitions connect each point to its guard $Q$ to form a fan. At a change of guards fill the triangle on the two guards and the transition point. Beside $*$ the connecting segment lies on the boundary. Include the pure guard triangles of \file{triples()}, using the three groups involving column T once and repeating the others by similarity.
+
+For each nonexposed interval verify
+\begin{equation}\label{fan}
+ d_Q=(Q-p)\cdot n>0,\qquad 2d_Q>\kappa |Q-p|^2 .
+\end{equation}
+At a tangent to an exposed arc the first inequality becomes equality. Check $\kappa<0$ and use $d'_Q=-\kappa(Q-p)\cdot\tau_0$ toward the interior. The two unscaled strip curvatures are $(c+x')/[r(1-c)]$ and $-(c-x')/[r(1+c)]$ and scale by $k^{-j}$. At a change $A,B$ require $\det(A-p,B-p)$ positive on the physical lower side and negative on the upper side of the right arm. For each guard edge $ab$, its two opposite vertices $u,v$ must lie strictly on opposite sides with
+\begin{equation}\label{fold}
+ \sum_{z\in\{u,v\}}\frac{(z-a)\cdot(z-b)}{|\det(b-a,z-a)|}>0 .
+\end{equation}
+This is the strict local Delaunay condition. Check all guard edge label differences against their lengths. For fan generators the required condition is
+\begin{equation}\label{label}
+ |h(Q)-h(p)|\le |Q-p| .
+\end{equation}
+Only interval ends need checking, since the label advances at speed one while distance to the guard is 1-Lipschitz. Apply the forward comparison to one sign of the difference and the backward comparison to the other.
+
+The incidence audit merges unoriented names. Reflection supplies the second side at Z. Reduce edges with positive copy indices to their earliest representative. The end of aj from extra site 5 through 3 and 1 into Wj comes from a0. The two transitions from the preceding 5 through the current 2 to the current 5 come from a1. The start of a2 through D00, D02 and D15 supplies the remaining types. In particular the two sides of D02--D15 come from a1 and a2. The test is that each representative has two incident faces and each copied one-sided entry has a source.
+
+\subsection{Infinitely many near-corner sites}
+Scale the farther of two successive column points to unit distance from its base. Denote them $v,qv$ with $|v|=1$, $q=1/\rho$. Use outgoing arclength $z$ from this base and write $p(0)=0$, initial tangent $t_0$, initial normal $n_0$, label sign $b=\pm1$. The certificate bounds dimensionless absolute curvature by $\epsilon<.006$ from index 45 on, with $n_0\cdot v>.7$, $|t_0\cdot v|<.65$. The transition from 44 lies at scaled arclength in $(1.05,1.11)$. Integration gives
+\begin{align*}
+ |p-zt_0|&\le\epsilon z^2/2,\quad |n-n_0|\le\epsilon z,\quad
+ |n\cdot p|\le\epsilon z^2/2,\\
+ z^2-\epsilon z^3&\le |p|^2\le z^2 .
+\end{align*}
+For the normal estimate integrate against the tangent at earlier parameters. The sign of $f_v-f_{qv}$ is the sign of
+\[
+ (n\cdot v)(|p|^2-q)+(n\cdot p)(1+q-2p\cdot v).
+\]
+The coarse lower estimate for $|p|^2$ is insufficient if the displayed scalar errors are taken independently at their worst values. Use instead the unit tangent $u$ and the identity
+\[
+ |p(z)|^2=z^2-\tfrac12\int_0^z\!\int_0^z |u(s)-u(t)|^2\,ds\,dt
+ \ \ge\ z^2-\epsilon^2 z^4/12.
+\]
+Indeed the tangent difference is at most $\epsilon|s-t|$. Substitution using $n\cdot v\ge .7-\epsilon z$, $|p\cdot v|\le .65z+\epsilon z^2/2$ and $|n\cdot p|\le\epsilon z^2/2$ gives a value below $-.00204$ at $.913$ and above $.00162$ at $.928$. These bounds use the full stated curvature allowance, independently of the sharper individual column data. Select a root in each scaled interval. They are ordered since $.928<\min(1.05,1.18\cdot.913)$. In each guard's scale $z\le1.11$, $n\cdot(v-p)>.68$, $|v-p|\le2.11$, proving \eqref{fan}. The determinant sign follows from the initial tangent and the displacement error. The two transitions lie on opposite sides and $p\cdot v<.61<q$, yielding \eqref{fold}. The common slope has absolute value below one. At both ends of $[.913,.928]$ and $\rho[.913,.928]$ test
+$|v-zt_0|>|\sigma_{45}-bz|+\epsilon z^2/2$.
+The same Lipschitz comparison gives \eqref{label} throughout. The outermost join was checked separately.
+
+\section{Coverage and the convex lift}\label{lift}
+\subsection{Multiplicity}
+Starting at Z:0, traverse the tangent to the exposed part of b0, that arc, its tangent to B:0, the tangent to a0, its exposed arc, the tangent to T:0 and the tangent to the exposed central arc. Traverse c backwards to the top and reflect. The tangent checks put the two lower exposed arcs in the first quadrant of directions with increasing angle, and the reversed central arc starts in the second quadrant. The turns at B:0 and T:0 are positive, with the turn at Z:0 fixed by symmetry. At the top the direction is leftward. Thus total turning is $2\pi$ with nondecreasing direction. Each directional projection increases on a single interval and decreases on its complement, giving the boundary of a convex region $\Omega$.
+
+Orient each cell positively. Strip generators advance strictly at both ends, so the strip parametrization is locally orientation preserving after choice of orientation. For a fan $(s,\lambda)\mapsto(1-\lambda)p(s)+\lambda Q$ the determinant is nonzero in the interior by \eqref{fan}. The switch and central cells are convex. At each shared gate, the two incidences run oppositely, including the interchange under reflection. Track flanks meet a fan or the exterior. Transition triangles have the orientation checked above. Pair the remaining guard edges by \eqref{fold}.
+
+Let $A_0$ be the column bases and the two terminal limits. This countable compact set contains every accumulation of distinct shrinking cells. On the right, apart from the central arc end and the axial base, these are $S^j(B),S^j(T),S^j(W)$. Distances to $E$ obey
+$d_B>d_T>k d_B>d_W>k d_T$.
+The central arc end lies between $d_B$ and $d_T$ in distance, and $-i$ is farther than $d_B$. Positive abscissae separate reflected bases. The perimeters are summable by the nested geometric factors $k^j,\rho^{-l}$, since each tail cell has perimeter bounded by a constant times its column scale.
+
+For a test point off the boundaries and $A_0$ there is positive distance from the union of boundaries. The winding integrals converge absolutely by the perimeter bound. Cancellation gives the winding number of $\partial\Omega$. By planar degree each cell contributes its interior multiplicity with positive sign. Thus the total is one inside and zero outside. The open mapping property excludes overlaps of interiors, including self-overlap. At an ordinary seam the two cells fill opposite sides. At a finite vertex the oriented sectors on a small circle have paired ends, hence constant positive multiplicity in the interior and multiplicity one by the preceding count. On the outer boundary use the interior sector. At a tangency use the strip between the convex boundary arc and tangent segment, with positive interior Jacobian even when the limiting angle vanishes.
+
+A useful way to avoid assuming that the lift is already single-valued at a limiting vertex is to work first on open cells. Fix a tangent plane in an open cell and compare it to the interpolation at a generic point of another open cell. The segment can be chosen to avoid the countable closed exceptional set and all vertices, and to cross seams transversely. The finite slope argument below bounds the interpolation at the second point from below by the first plane. Approximation by such segments gives the same bound between arbitrary interior points. Every site is a limit of open-cell points whose heights tend to its squared norm, including the two terminal limits by shrinkage. Thus each interior tangent plane lies below all lifted sites. Conversely the cell interpolation is a convex combination of lifted sites. It follows that it equals the lower convex envelope on open cells. Inside $\Omega$ the finite convex envelope is continuous, so equality extends to incident seams by limits. At the outer boundary every representing convex combination must lie on a supporting line. On strictly curved exposed arcs this leaves just the incident point. On tangent segments one must exclude sites in the relative interior. The interior-side neighborhood argument below excludes any additional incident sites, leaving the prescribed chord interpolation. This argument concerns heights. Distinct sites with conflicting labels still have to be excluded by the local sector argument.
+
+In particular a finite neighborhood already filled in this way cannot receive additional open pieces. At a base one must also account for the attached limiting strip or circular sector. The column tails approach their prescribed common vertex and the only further accumulation is at the terminal limits. This is the point of the proof where the incidence list and the absence of unintended boundary identifications are essential. The argument uses the full infinite pattern, not a finite plot.
+
+\subsection{Interpolation}
+Assign $J(p)=|p|^2$ on $\K$. Interpolate linearly along each strip or fan generator and affinely on triangles. On a circular cell with center $O$ and radius $r$ use the plane
+\[
+ J(z)=2O\cdot z+r^2-|O|^2 .
+\]
+The values agree along seams. At accumulations the interpolation is squeezed between the extreme heights on shrinking pieces, giving continuity. Every point is a convex combination of sites, so $\Omega=\operatorname{conv}\K$ and $J>|z|^2$ off $\K$.
+
+On a strip the circle plane has zero parameter derivative along its gate because $O'$ points along the forward normal and $r'=-c|O'|$. Thus $\nabla J=2O$ there. Its transverse form is positive by $-1<x'<0$ and positive forward motion. At a fixed gate the signed center offset is minus the half-chord times the cotangent of the half-angle. The three changes increase half-angle by $\xi(-X)>X$, $\xi(G)<\sin D_*$ and $\xi(H)>\sin\alpha_*$. Thus the folds are strictly upward.
+
+On a fan the tangent plane is that of the circle centered at $C=p+Rn$ with $R=|Q-p|^2/(2d_Q)$. Its transverse form is
+$2(1-\lambda)C'\cdot\tau_0=2(1-\lambda)(1-\kappa R)>0$.
+The inner and outer centers lie on opposite sides along the track normal, giving another upward fold. Equality of transition functions gives a common tangent circle through both guards and the transition site, so the adjoining triangle matches the fan plane along that generator. Guard edges fold upwards by \eqref{fold}. A generic segment avoiding $A_0$ and vertices encounters finitely many cells, with finitely many transverse intersections by piecewise analyticity. Its slopes never decrease. Approximate arbitrary segments and use continuity to conclude convexity. By interpolation this is the lower convex hull surface.
+
+\section{Returning to finite triangulations}\label{finite}
+\subsection{Classifying limiting edges}
+An empty disk through distinct sites gives an affine plane below the lifted data, hence below $J$ by interpolation. Convexity forces equality along the joining segment. No third site lies in its relative interior by strict convexity of squared norm. A line supporting $\K$ can contain a nontrivial segment only on the tangent portions of the outer boundary, which pass \eqref{label}.
+
+Inside a strip or fan a straight affine segment must follow a generator by strict transverse curvature. Its two site endpoints forbid extending it. A segment meeting an open triangle cannot continue across a strict fold. At a tangency to a neighboring fan it would have to follow a generator, which meets the neighboring cell only at its end or along the common seam. Triangles contain sites only at vertices. A straight segment wholly on seams ends at sites and can use only the corresponding edge. Accumulations create no extra case since $A_0\subset\K$ and any compact subsegment avoiding $A_0$ meets only finitely many cells. All these possibilities obey the label bound. It remains to control diagonals internal to circular cells.
+
+Choose increasing finite samples with dense union containing the two terminals. Include the apex and straight-side endpoints of each circular cell sampled beyond shared vertices. Exhaust the layers and columns, refining every arc. The plane of a circular cell touches no additional site outside it. Otherwise a segment from a generic interior point to such a site would cross a strict fold or continue transversely into a curved patch while affine. Hence each selected polygon is an empty cocircular face. Choose its triangulation as follows and complete the rest by any Delaunay choices.
+
+For the central polygon take apex $-i$. At arc label of magnitude $s\le2X$ the chord is $2\cos(s/2)\ge s$. For a switch use $T$ or its image. The signed label difference along the arc decreases at unit speed from the first gate length to minus the last. Apply the two-end comparison of \eqref{label}. Neighboring arc samples produce only vanishing chords.
+
+Take any sequence of edges with distinct limiting endpoints. Bounded empty-circle centers yield, after extraction, an empty disk for $\K$ by density. For unbounded centers divide the power comparison by the center norm and extract a limiting direction, obtaining a supporting line. If the limiting segment enters a circular cell, a small ball about an interior point of the segment eventually lies in its sampled polygon by density and convexity. Planarity forces the edge to be in the chosen fan. Thus every distinct-limit pair satisfies the label test in the limit.
+
+\subsection{Uniform control of short edges}
+Let the terminal distance be $D_0=2\Rea E$. Given $\epsilon>0$, cover the compact countable set $h(A_0)$ by open intervals of total length at most $\epsilon D_0$ by enumerating it and allocating a geometric series of lengths. Take a finite subcover and close the intervals. To collapse $[l,r]$ use
+\[
+ C_{l,r}(t)=\begin{cases}t&t\le l,\\ l&l\le t\le r,\\ t-(r-l)&t\ge r.\end{cases}
+\]
+At each step use the images of the next two endpoints under the preceding composition. The result $\psi$ is nondecreasing and 1-Lipschitz, constant on every chosen interval. For $a\le b$,
+\[
+ b-a-\epsilon D_0\le\psi(b)-\psi(a)\le b-a .
+\]
+This remains true for overlapping intervals since every image length is at most the original length.
+
+If the transformed labels violate the edge bound with factor $1+\epsilon$ along arbitrarily late samples, extract converging endpoints. Distinct limits were handled above. At a common limit in $A_0$ both labels eventually lie inside one collapsed interval by continuity. Else the site is isolated or locally on a single regular smooth arc. The former is impossible for distinct endpoints and in the latter case arclength divided by chord tends to one. Thus the test holds uniformly. Dividing the transformed labels by $1+\epsilon$ gives a witness of ratio at least $(U-\epsilon)/(1+\epsilon)$ by Lemma~\ref{cal}. Letting $\epsilon$ tend to zero proves the proposed lower bound. Combined with the upper argument this gives the equality in Candidate theorem~\ref{thm}, conditional on the geometric and interval checks described here.
+
+\paragraph{Optional general-position refinement.}
+For a fixed sample, at each fan fix the first triangle. Successively give each new vertex enough outward radial velocity that its power relative to the preceding moving triangle has positive derivative. The previously assigned velocities determine the derivative of that circle. The designated polygons are disjoint or share only an already fixed initial vertex, so this procedure can proceed outward. Strict local legality implies strict emptiness within each polygon by convex interpolation. External points have positive slack. Follow by a generic perturbation of size below the minimum sample separation divided by the sample index. Relative short-edge distortions vanish uniformly and the long-edge subsequence argument remains applicable. This refinement is unnecessary for the stated supremum.
+
+\section{Numerical obligations and reproducibility}\label{cert}
+The following describes the inputs to the proof. The accompanying verification programs implement the tests. We replayed all nine jobs in an isolated Python environment on the original archive. All reported success even though the two implementations shared a defect. We then reran all four affected jobs after correction. The other five jobs do not depend on the modified C++ sources. The sign of a quantity at an exact zero is supplied by an analytic argument or by the defining minimum.
+
+\subsection{Curve enclosures and zero contacts}
+The Arb table isolates $X$ by signs and the initial $x$ by interval Newton. On steps of size $X/512$ enclose the initial value plus the time interval times the vector field on a trial tube strictly inside that tube. Exclude zeros of the denominator. The first-exit argument gives existence throughout. Substitute series through order 18 with order 19 bounded over the tube. Combine the initial constant and linear term by an interval derivative in the starting value to avoid magnifying wrapping error. The forward integration uses 1024 steps at 180-bit precision. The backward table uses 2048 steps to $-.891$. For the outer extension of the curve tests use $U\in[1.59349860184618145,1.59349860184618155]$. Required outputs include $0<\xi<1$, $1+U\sin z+.004<K_0<3$, $0<K'_0<2$, $|K''_0|<40$ and the concavity test at $\xi$. On $[-X,X]$ the second derivative bound improves to 8.
+
+For Lemma~\ref{choice} verify
+$p-.00003(|y|+|z|)+.00025(.00002)^2>0$
+on the boundary test, the Hessian bound, and both endpoint signs. Enclose the stationary point by applying an interval inverse of the averaged Hessian along the segment from the box center, using a positive determinant bound. For coordinates in Section~\ref{construction} use derivative coefficients through order 13, recompute order 14 over the entire tube, and integrate with order 15 remainder. Intersect queries with all relevant cells, guarding index selection with interval coverage checks.
+
+For \eqref{contact} at $b\le.02$ the uncorrected difference is
+\[
+ w[K_0(z)-1-U\sin z]-x[K_0(z')+1+U\sin z'] .
+\]
+It exceeds $.004\cdot.99b-b^3$ for $b>0$ since $\alpha\le b^3/6$. For larger $b$ and both arguments in $[-X,X]$, subdivide $(z,b)$ recovering $z'$ by contact. On $Q$ use the exact minimum zero. Else use center values with first derivative bounds or a second order estimate with a Hessian bound. The backward comparison outside this square uses the smaller correction $.016\pos{-.81-z}$, zero on the exit side. A tangent extension used for enclosures beyond $X$ is immaterial to the required arguments. At kinks bound both one-sided slopes.
+
+For \eqref{central} equality holds at $a=A$ because each $F_0=-L$ and the first variations cancel. Use
+\[
+ \alpha'=-(1+\cos a)/(1+\cos\alpha),\qquad
+ \alpha''=(\sin a+\sin\alpha\,(\alpha')^2)/(1+\cos\alpha).
+\]
+Verify strict negativity of the second derivative of the left side near $A$, then enclose values or first order errors away from it. The extended program uses $\max(.16(a-A),\sin a-.891)$, whose first branch suffices in the required interval.
+
+\subsection{Outer polynomial and seam tests}
+The outer polynomial is tested at $U_-=1.59349859$. Its gate derivative is independent of $U$. In the same-sign derivative after clearing the positive factor the coefficient of $U$ is $x(1-cy)$, and in the contact comparison it is $\sin\Delta$. They are nonnegative, so the tests transfer upwards. This inference concerns the outer tests only.
+
+Use coordinates $a/L,1-|g|/L,(1-y)/2$ with the two signs of $g$ separate. Convert Chebyshev polynomials to powers, differentiating before interval substitution. Enclose the sine and cosine values by Taylor polynomials of degree 31 with error coefficient bounded by $L^{32}/32!$. For the same-sign polynomial at the singular corner the terms of total degree below two in $a/L,(1-y)/2$ vanish. Substitute $(st,s)$ or $(s,st)$ and remove $s^2$ after treating the zero face. Convert each monomial of degree $i$ to the degree-$n$ Bernstein basis with coefficients $\binom ji/\binom ni$ for $j\ge i$ and zero otherwise. Use 220-bit coefficient enclosures, integer lower bounds and downward-rounded de Casteljau subdivision. Nonnegative coefficients suffice on a box. Unresolved boxes at depth limits must fail.
+
+\paragraph{Correction and regression check.}
+The original Horner loop for $\operatorname{sinc}'(m)$ stopped at index 1 and multiplied by $m$. It must multiply by $-m$, since
+\[
+ \operatorname{sinc}'(m)=-m\sum_{j\ge1}(-1)^{j-1}
+                 \frac{2j\,m^{2j-2}}{(2j+1)!}.
+\]
+Each of the four implementations now checks the sign and magnitude at 1. A separate 220-bit ball calculation at 1,183 dyadic arguments compared the center, range and derivative for sine, sinc and the contact angle. This is a regression test, not a proof over an interval. The derivative mistake could invalidate center-to-box bounds regardless of small function-value errors. Revised switch traversals visited 1,261,862 and 1,281,376 nodes. The two mixed comparisons visited 246,924 and 987,614 nodes.
+
+\paragraph{Small corners omitted by the outer switch recursion.}
+Put $H_c=\cos h$, $C=\cos g$, $D_1=(1+y)P(b,g,y)$ and $D_2=(1-v)P(\alpha,h,v)$. After extracting $\lambda/(CH_c)>0$ from the outer difference the test is
+\[
+ M=H_c D_1-C D_2-C-H_c+U\sin\Delta\ge0 .
+\]
+Write $\eta=2^{-19}$. At $b/(L+X)\le\eta$ and $\min(r_0,1-r_0)\le\eta$ the first Chebyshev coordinates lie in $[1-2\eta,1]$ and the angular coordinates lie within $4\eta$ of opposite endpoints. The separate end tests give $D_1>-.05$, $D_2<.25$ and $D_1-D_2>2$ whenever $y\ge1-10^{-7}$. Because $g+h=-\Delta$ and $g,h\in[-L,L]$, $\sin\Delta\ge|H_c-C|$. If $H_c\ge C$, use
+\[
+ M\ge C(D_1-D_2-2)+(H_c-C)(D_1-1+U).
+\]
+For $H_c\ge8C$ the coarse bounds suffice. Otherwise $1-y\le16\sin\alpha/\sin b\le16b^2<10^{-7}$. This proves the remaining case with $H_c\ge C$. For $H_c<C$ use $M\ge H_c(D_1-D_2-2)+(C-H_c)(U-1-D_2)$. Here $r_0$ is the normalized angle coordinate of Section~\ref{upper}, extended by its formula to acute entries.
+
+For contact tests subdivide angle and normalized height coordinates, checking both choices of the smaller projected half-gate. Exempt only the central window covered separately. For the seam computation export outer enclosures of $K_0,K'_0$ at $j/2048$, $-1802\le j\le1220$, removing the auxiliary backward correction. Validate rounding against Arb balls. Bound center values by second-order Taylor estimates and box derivatives by the second derivative bound. For the mixed comparison in Section~\ref{upper} use the full box in $(g,q,v,b)$ and discard a box only if the paired case covers it or it is infeasible by $\theta<-.46$, $h<-L$, or $(x/w)(1+v)H_c>.76C$. Verify the central window separately using $d$ subdivisions. Common phase must be represented consistently at the discontinuous threshold.
+
+\subsection{Replay map}
+Run from the supplied \file{paste} directory with Python assertions enabled. The original environment used Python 3.13, python-flint 0.9.0, NumPy, SymPy and GCC 16.2 with C++20, OpenMP and AVX2. Respect the directed rounding and contraction flags of the drivers. Do not use fast math.
+\begin{center}\small
+\begin{tabular}{ll}
+Program after \file{python -B} & Obligation\\ \hline
+\file{check_all.py} & Manifest and combined replay\\
+\file{lower/fans.py} & Root, tracks, guards, tails and incidence\\
+\file{lower/fans.py --fixed} & Alternative fixed-parameter experiment\\
+\file{outer.py} & Bernstein and outer contact checks\\
+\file{seam.py} & Exact curve, seams, mixed and central tests\\
+\file{replay_alt.py} & Alternative outer subdivision\\
+\file{seam.py --alternate} & Alternative seam enclosures\\
+\file{algebra.py}, \file{identities.py}, \file{audit.py} & Algebra and consistency checks
+\end{tabular}
+\end{center}
+The fixed-parameter computation uses 240 bits and direct length integration. It shares code and geometry with the root-based version. Its decimal agreement cannot establish equality of the two exact bounds. Similarly, changing subdivisions does not rule out a common error in the predicates.
+
+\section{A separately checkable finite lower bound}\label{integer}
+\begin{prop}
+The integer data in \file{finite.json.gz} certify $\tau>1.59332868$ under the triangulation convention of Section 1.
+\end{prop}
+\begin{proof}
+The supplied \file{finite.py} checks the following facts using integer operations. There are 58,774 distinct sites and 107,240 positively oriented triangles. Directed edges occur at most once, reverse pairs cancel and the remaining edges form the convex hull in order, retaining collinear boundary vertices. All sites occur. Off the edges the winding number of the sum of triangles is the indicator of the hull interior. Hence there are no interior overlaps or holes. Each paired edge has its two sides filled locally, excluding extra vertices or crossings in its relative interior. The hull edges are consecutive. All internal incircle determinants have the legal sign with 71 ties. Convexity of the piecewise linear paraboloid lift along generic lines implies global emptiness.
+
+The checker uses integer square roots rounded down to produce candidate labels by shortest paths. It then independently checks the square of each label difference against squared edge length. The terminal label difference is $3381611656054732$, whereas terminal distance is strictly below $2122356600323261$. Consequently
+\[
+ \tau>\frac{3381611656054732}{2122356600323261}>1.59332868 .
+\]
+\end{proof}
+The integer mesh is a rounded experiment with some intended fan spokes absent. Only its actual edges enter this proof. In a separate stress test we grouped triangles by their exact primitive integer lifting plane and added all missing diagonals of every tied face simultaneously. The 71 additional edges left the certified integer lower bound unchanged. This larger graph need not be planar. This example does not require the limiting argument.
+
+\section{Formal scope and remaining review}
+The main Lean modules use Lean 4.38.0-rc1 with Mathlib. \file{Main.lean} defines the graph and universal bound through the existence of paths. \file{Dual.lean} proves the label equivalence and the reduction to clear crossed pairs. \file{Power.lean} proves the power comparison, projection ordering and common-circle block property. \file{Bridge.lean} implements finite-window compression on actual Euclidean meshes and derives lower witnesses from a calibrated sequence with local edge control. Its quantified condition requires that every sequence selecting one edge from every mesh has at least one acceptable member for the same windows. \file{Compact.lean} derives this selection property by subsequence extraction on the product of the compact set with itself. \file{Conclusion.lean} proves finite coverage of the countable compact exceptional image using geometric budgets. Its theorem \file{sharp_from_geometry} combines these facts with a conditional upper bound. The hypotheses remaining are the upper estimate on clear crossed pairs, a sequence of actual meshes on a compact set with fixed endpoints, continuous calibrated labels, a compact countable exceptional subset, local near-unit Lipschitz control elsewhere and the distinct-limit edge inequality. Constructing these objects and proving those hypotheses remain separate obligations.
+
+The accompanying analytic modules verify selected scalar inequalities and switching identities. The supplementary \file{Curvature.lean} verifies the signed weighted inequalities and final negative-curvature deduction in Section~\ref{contacts}, conditional on the projected geometric bounds and stationarity equations. Earlier standard-library modules handle additional conditional steps. The final Lean target locates a least universal bound in the narrow interval. It does not encode the ODE characterization of that value. The equivalence of that target to two obligations does not discharge them.
+
+\paragraph{Priorities for independent review.}
+First check simultaneous degenerations and admissibility of the stationary variations in Proposition~\ref{sat}. Next verify the incidence reduction, local neighborhoods at accumulation sites and exhaustive affine-segment classification. Finally compare the domain and rounding of each computational predicate with the inequalities it is intended to certify. Any failure of the saturation argument restricts the present potential bound to balanced saturated chains. Any failure of the limiting construction leaves the finite example available for separate review.
+
+\paragraph{Supplementary reductions.}
+In \file{Lean05/Lean/Strict.lean}, \file{reduce_strict} reduces violations in an ordered angular model to violations with strictly ordered centers and crossings. The passage to that model and the admissibility of the extremal variations remain essential. On the lower side, \file{Combined.lean} gives a conditional route through four continuous layer tests per arm. The two additional separation-two tests use external interval calculations and require the correspondence of the checked templates and the actual sampled fan edges. The supplement details these dependencies. The finite note also treats general-position perturbations.
+\begin{thebibliography}{9}
+\bibitem{mcd} G. Mo, K. Cheng and H. Ding.
+The stretch factor of planar Delaunay triangulations is nearly determined.
+\href{https://arxiv.org/abs/2609.07979v6}{arXiv:2609.07979v6}, 2026.
+\bibitem{xz} G. Xia and L. Zhang.
+Toward the tight bound of the stretch factor of Delaunay triangulations.
+\href{https://cccg.ca/proceedings/2011/papers/paper57.pdf}{Proceedings of the 23rd Canadian Conference on Computational Geometry}, 2011.
+\end{thebibliography}
+\end{document}

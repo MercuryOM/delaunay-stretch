@@ -1,0 +1,19 @@
+input U, y and x(X) [1.5934986018461814976 +/- 4.01e-20] [0.8768369236948688158 +/- 4.94e-20] [0.3047204070019386 +/- 7.29e-17]
+profile and all same-sign comparisons passed
+gate transversality: x>.55, vertical margin>.03, truncation perturbation<.01; contraction<.06
+Hessian ([0.174 +/- 7.15e-4], [0.199 +/- 3.56e-4], [0.236 +/- 4.29e-4])
+local center [+/- 2.06e-18] [-6.569e-14 +/- 1.95e-18] [-7.841e-14 +/- 2.68e-18]
+g,b [-0.28390762454506 +/- 1.20e-15] [0.712253165885382 +/- 5.92e-16]
+final x,log r,center x,y,lengths [0.561160971073499 +/- 6.08e-16] [-0.372956430812852 +/- 8.51e-16] [0.391469131575865 +/- 4.24e-16] [-0.287166696503490 +/- 3.54e-16] [0.175975998428223 +/- 4.04e-16] [0.88120848770695 +/- 2.00e-15]
+scale, width, E, length [0.037042631667307 +/- 4.36e-16] [0.0007583879989 +/- 4.01e-14] [1.06117830016165 +/- 4.71e-15] + [-0.10598996923811 +/- 4.43e-15]j [1.690986137617102 +/- 6.82e-16]
+strict departure at b0 [0,1/ 512 ]
+strict departure at t0 [0,1/ 512 ]
+track leaves {'b0': 129, 't0': 136, 'a0': 128, 'b1': 128, 't1': 128, 'a1': 128}
+ray C passed
+ray B passed
+ray T passed
+ray U passed
+ray W0 passed
+ray P0 passed
+ray R0 passed
+PASS right non-axial non-central sites including tails. Central arc by identity.

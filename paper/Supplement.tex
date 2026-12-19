@@ -1,0 +1,168 @@
+\documentclass[11pt]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{lemma}{Lemma}
+\newtheorem{prop}[lemma]{Proposition}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\R}{\mathbb R}
+\setlength{\emergencystretch}{3em}
+\title{Localizing limiting edges and cutting at axial contacts}
+\author{MercuryOM}
+\date{19 December 2026 \quad Supplement to the candidate stretch factor, v1}
+\begin{document}
+\maketitle
+\begin{abstract}
+We reduce long-edge checks within either arm of the proposed construction to four families of continuous tests under explicit hypotheses on the samples. The argument combines a four-site estimate, a change of scale and a separate interval check with fan crossings. For the upper bound we give an axial cutting rule that applies even to simultaneous contacts in a list of circular disks. The remaining geometric conditions are stated at the end. This supplement does not claim an unconditional optimum.
+\end{abstract}
+
+\section{A four-site estimate at the accumulating endpoint}
+Use the notation of the previous supplement. A limiting edge $pq$ has a support
+\[
+ V(z)=s\|z\|^2-2v\cdot z,\qquad s\ge0,\quad s+\|v\|=1,
+ \qquad V(p)=V(q)=\min_K V .
+\]
+The value $s=0$ includes supporting lines. Let $e$ be the terminal point on one arm and $m>0$ a local scale. All coordinates in the following table are offsets from $e$ divided by $m$, in the local orientation. Coordinate errors of at most $.0001$ in each entry are allowed. The last column gives upper bounds for the normalized radii.
+
+\begin{center}
+\begin{tabular}{lrrr}
+Site&Horizontal&Vertical&Radius\\ \hline
+W1:0&$-.0226$&$.0907$&$.094$\\
+D15&$.1856$&$.0855$&$.205$\\
+R0:0&$-.4057$&$-1.3041$&$1.366$\\
+D02&$1.6018$&$-1.6767$&$2.32$
+\end{tabular}
+\end{center}
+
+\begin{lemma}
+If these four sites are present and $|q-e|\le.02m$, then $|p-q|<8m$, and hence $|p-e|<8.02m$.
+\end{lemma}
+\begin{proof}
+Suppose $|p-q|\ge8m$. Let $n=v-sq$. The exact difference
+\[
+ V(z)-V(q)=s|z-q|^2-2n\cdot(z-q)
+\]
+gives $8ms\le2\|n\|$ by equality at $p$. In particular $n\ne0$, even for $s=0$. For each listed $z$ with radius bound $r$, minimality at $q$ implies
+\[
+ n\cdot(z-e)\le m\|n\|\bigl(.02+(r+.02)^2/8\bigr).
+\]
+For the nominal coordinates $(x,y)$ this implies
+\[
+ xn_1+yn_2\le \bigl(.0201+(r+.02)^2/8\bigr)(|n_1|+|n_2|).
+\]
+These four linear inequalities are inconsistent in each of the four quadrants once $|n_1|+|n_2|>0$. The checker clears the rational constants and uses linear arithmetic separately in each quadrant. See \file{RingGuard.lean}. Independent sign changes of the coordinates and simultaneous rescaling preserve the estimate by \file{Copies.lean}.
+\end{proof}
+
+Let $k$ be the similarity ratio, $.036<k<.038$. Put $m_i=mk^i$. There is such a configuration at each scale, by copying the four named sites. In particular $e$ cannot have a distinct partner on any support, since the distance bound would hold at all scales.
+
+\section{Radial layers}
+Assign each site other than $e$ to the least integer $i\ge0$ for which its distance to $e$ is at least $.45m_i$. For $i>0$ the distance is strictly below $.45m_{i-1}<13m_i$. This is a radial partition and is different from the index of a strip in the original construction.
+
+\begin{prop}
+For a supported pair at levels $i\le j$, necessarily $j\le i+2$.
+\end{prop}
+\begin{proof}
+If $j\ge i+3$ then $|q-e|\le13k^2 m_{i+1}<.02m_{i+1}$. The estimate at scale $i+1$ forces $|p-e|<8.02 k m_i<.45m_i$. See \file{Depth.lean} and \file{Shell.lean}.
+\end{proof}
+
+\paragraph{Which sites repeat.}
+In the right arm let the nonrepeated core consist of the central half arc, b0, t0 and the columns Z, C, B, T and U, with base points understood. The repeating template consists of the switch arc a0, the two tracks b1,t1, columns W0,P0,R0 and the six extra sites D00 through D05. Include all nonnegative copies of the template in the pool. The switch apex $T$ is also the initial point of b1. Write $S$ for the similarity fixing $e$. The core and the unscaled template are outside the ball of radius $.5m$. The unscaled template is inside the ball of radius $1500m$. See \file{ring.py}. This gives the required preimages for sites inside $.45m$. Every site on level $i+1$ for $i\ge1$ has a preimage on level $i$ in the pool. Overlap of the descriptions at endpoints creates no new geometric sites. Label compatibility still requires the matching identities in the original construction.
+
+\paragraph{Passing support to the previous scale.}
+For $S(z)=c+kFz$, $F$ a diagonal sign matrix, we have
+\[
+ V(S(z))-V(c)=k\{sk\|z\|^2-2F(v-sc)\cdot z\}.
+\]
+The new coefficients cannot both vanish. Normalize their sum of scalar part and vector norm to one. Thus support on a set containing the copy implies support on the original set. This implication goes in one direction. The argument needs no assumption that the whole set is invariant under $S$. Label differences in magnitude and distances both scale by $k$.
+
+For a test pair, allow a tag meaning that it strictly crosses an interior spoke of a switch with approximating edges in all sufficiently fine meshes. The tag must propagate under $S$ for pairs in the pool. We use switches whose copies have the same prescribed fan rule. The supporting set in the initial tests can be all of $K$, and in the periodic tests it can be the entire pool. They may also be replaced by smaller witness sets when that suffices.
+
+By induction it suffices to test the following six families per arm:
+\[
+ (0,0),\ (0,1),\ (0,2),\qquad (1,1),\ (1,2),\ (1,3).
+\]
+For each pair in the two indicated layers whose absolute label difference exceeds Euclidean distance, support must imply the tag. To see sufficiency, order the layers and pull a pair with lower index at least two back until that index is one. Propagate the tag forward. The test on the first layer pair uses the full-set support if the lower index is zero. The induction and its connection to full graph distances are in \file{Window.lean} and \file{Shell.lean}.
+
+\section{The two families at separation two}
+For $j=i+2$, normalize coordinates by subtracting $e$, dividing by $m_i$ and undoing the reflections. In this section $p,q$ denote the normalized coordinates. The layer definition and the four-site lemma give
+\[
+ .45\le |p|<8.02,\qquad |q|<.45k<.0171.
+\]
+The four-site argument here only requires the four copied guards at scale $i$, which belong to the pool as well. For the two families $(0,2)$ and $(1,3)$ we verified the following disjunction over this region by interval arithmetic. Either two sites disprove the common support or a specified fan spoke strictly crosses the chord. This test does not depend on the labels.
+
+\subsection{Exhausting the parameter boxes}
+The core is tested directly when $i=0$. No core box survives in the displayed annulus. For $i>0$ any core site or earlier template is farther than $.5/k>8.02$ in the chosen units. Template copies at offsets 0 through 2 suffice for $p$ because $1500k^3<.45$. For $q$ the first possible offset is 2 since $.5k>.0171$. We take copies 2 through 4 and enclose all subsequent copies and the terminal by the square of coordinate half-width $.00012$, using $1500k^5<.00012$. For column tests we enclose the entire radial segment including points between the actual guards. For witness selection we use only actual guard sites, actual extra sites and points on the continuous tracks and arcs.
+
+\subsection{Acceptance rules}
+Write $d=p-q$, $x=a-q$, $y=b-q$, $X=\det(d,x)$ and $Y=\det(d,y)$. For witnesses $a,b$ the first implementation checks
+\[
+ X>0>Y,\qquad X\|y\|^2-Y\|x\|^2+\det(x,y)\|d\|^2<0.
+\]
+The other implementation checks the same signs and
+\[
+ X\,y\cdot(y-d)-Y\,x\cdot(x-d)<0 .
+\]
+Both expressions equal the four-site determinant at $(q,p,a,b)$ in the previous supplement. Floating-point ratios suggest witnesses only. Strict Arb inequalities on the full input box decide acceptance. The signs transform consistently under reflection by exchanging the two witness names.
+
+Alternatively, use a spoke from a switch apex to an interior arc point in copy 1, 2 or 3 of the normalized template. Each segment's supporting line must strictly separate the ends of the other. The two products of orientation determinants must both be strictly negative. The fan assumption in the mesh construction must provide edges tending to that spoke. There is no numerical assertion that an arbitrary triangulation of a cocircular face has this property.
+
+\begin{center}\small
+\begin{tabular}{lrr}
+ & Main & Alternate\\ \hline
+Working precision in bits &180&236\\
+Initial parameter pairs & $280\cdot439$ & $282\cdot444$\\
+Recursive splits &1,813&1,192\\
+Nodes including parents &126,546&127,592\\
+Outside tested radial region &32&8\\
+Four-site accepted leaves &87,685&89,131\\
+Spoke accepted leaves &37,016&37,261
+\end{tabular}
+\end{center}
+Each split replaces one parameter interval by both halves. The two runs change initial widths, precision, determinant formula and the spoke grid. They share the coordinate enclosures and are not independent implementations of the entire construction. The count includes parents. The two sums of leaf counts equal the corresponding initial count plus the number of splits.
+
+\paragraph{Remaining work on the lower bound.}
+After these tests the four unresolved layer families in this approach are $(0,0),(0,1),(1,1),(1,2)$ per arm. Each still contains continuous parameters and accumulating columns. In particular, the same-layer diagonal is not compactly separated from short edges. The Lean theorem \file{DT.sharp_adjacent} takes the numerical results as geometric hypotheses in \file{LocalWalls}, together with the residual continuous tests and the other assumptions. The interval program and the identification of its parameter boxes with the actual model have not been reflected into the kernel. This is a conditional reduction, not an exhaustive verification of every pair.
+
+\section{A cutting argument for simultaneous contacts}
+A list of disks carries two labeled ports at each station. A disk can be described by a horizontal center coordinate $x$, radius $r\ge0$ and upper half-span $\alpha\in[0,\pi]$. Put $\beta=\pi-\alpha$. The two oriented rails are
+\begin{align*}
+ (x+r\sin t,\quad r(\cos t-\cos\alpha)),&\quad -\alpha\le t\le\alpha,\\
+ (x+r\sin t,-r(\cos t-\cos\beta)),&\quad -\beta\le t\le\beta.
+\end{align*}
+Both lie on the circle centered at $(x,-r\cos\alpha)$ and run from $L=(x-r\sin\alpha,0)$ to $R=(x+r\sin\alpha,0)$. Record two nondecreasing angle parameters $u_i,v_i$ along rail $i$. Write $a_i,b_i,c_i$ for its leading, used and trailing arclengths. The relations below apply with zero radius and at tangency, even when distinct limiting parameters represent the same point.
+
+The chord length for angular increment $w\in[0,2\pi]$ is $2r\sin(w/2)\le rw$. On either rail a point of height zero is an endpoint or the disk has radius zero. The shorter full rail has length $2rt$ for $t=\min(\alpha,\beta)$ and the horizontal width is $2r\sin t$, so this rail costs at most $\pi/2$ times the width. These are formal consequences of the angle data in \file{Arc.lean} and \file{Geometry.lean}.
+
+At each port the two labels differ by at most the gate length. Advancing along a used arc raises the label by at most its cost. Such labels exist by the shortest-prefix recurrence. For any gate meeting the axis at a vertex, mark the leftmost axial vertex, with either label permitted for coincident endpoints. A horizontal gate is therefore marked at its left end. Use both terminal gates as marked stations.
+
+\begin{lemma}
+If a disk has marked input and output stations, the label increment between the marks is at most $\pi/2$ times their horizontal displacement, which is nonnegative.
+\end{lemma}
+\begin{proof}
+If the disk width is zero both marks coincide geometrically. The short full rail has zero cost and any necessary transverse steps fit into its missing arcs. Otherwise, if the marked output is at the left endpoint in arc order, the same input rail is there too. The leftmost choice allows no larger input abscissa, so the two input labels at that point agree whenever a change is needed. If the marked input is at the right endpoint, its rail stays there. The remaining case goes from $L$ to $R$. Use the short rail, paying for any input or output switch by the chord bound on the missing arcs. See \file{Cell.short_run} and \file{Cell.order}.
+\end{proof}
+
+For any two marks define excess as the label increment minus $U$ times the horizontal displacement. It adds exactly across cuts. Whenever the excess is positive, a cut at any internal marked station leaves positive excess on at least one shorter contiguous sublist. Iteration terminates. If $U\ge\pi/2$ the lemma excludes a one-disk result. The first disk of the remaining list must start at its left intersection because a right-end input could not be followed by a strict gate. The final endpoint is treated in reverse. Add the missing initial and final arcs to the used rails. The label difference remains a lower bound on the restored path cost by the port inequalities. The cost comparison is in the correct direction for retaining a strict violation.
+
+\begin{prop}
+In the angle model with point terminals, a violation of the cost bound either has a realization with all internal gates strictly crossing the axis or yields a shorter violating list of circular disks with all internal gates strictly crossing the axis.
+\end{prop}
+\begin{proof}
+Apply the preceding argument to the prefix labels and reconstruct the two terminal disks by resetting their angular parameters. All internal gate signs follow from monotonicity of cosine on $[0,\pi]$. The formal conclusion is \file{DT.Ladder.axis_reduction}. The stronger labeled version \file{axial_descent} retains a contiguous sublist and the strict length drop when an internal axial contact is present in the given tape.
+\end{proof}
+
+
+\section{Simultaneous ties and a strict realization}
+We can strengthen the preceding result. Use a list of disks with their angular data on both rails, identified neighboring gate endpoints, and weakly increasing horizontal coordinates of centers. This is \file{Measured} together with the pairwise order hypothesis. The cost is the minimum of the two final prefix labels initialized at zero.
+\begin{prop}
+If this cost exceeds $U(v-u)$ between point terminals at $u,v$, where $U\ge\pi/2$, there exists a violating list of at most the original length with strictly increasing horizontal coordinates of centers, all interior gates strictly straddling the axis and strictly increasing axial intersections including the two restored terminals.
+\end{prop}
+\begin{proof}
+Use the preceding cuts. Inside the retained block, delete disks with no angular movement on either rail. Their gate endpoints agree in pairs and the forward and reverse inequalities for prefix labels give identical labels on both ends. The marked excess precludes deleting the entire block. If the projections of two successive centers coincide, the shared strictly crossing chord determines the vertical coordinate uniquely by subtracting the two squared radius equations. Hence the circles agree. The angular coordinates on the shared gate agree by injectivity on the relevant open arcs. Join the two disks by adding the angular increments. The outer labels still satisfy the path inequalities. Repeat by induction on length. The one-disk case is excluded by the marked bound. See \file{Coincident}, \file{Thin} and \file{Clean}.
+
+For consecutive strictly crossing gates on one disk, the determinant signs for the ordered arc endpoints put the axial intersections in weak order. Equality forces both rail increments to vanish, a case already removed. For the first and last disks the axial intersection of a strict gate lies strictly inside the disk by strict convexity on the chord. Resetting the exterior angles therefore retains the strict order, including at the terminals, without moving any centers. See \file{Ordinate}, \file{Measured} and \file{Strict}. The formal statement is \file{DT.Ladder.reduce_strict}. The auxiliary \file{classify_violation} gives the original cost list with a clean realization or a strict length drop after restoration.
+\end{proof}
+
+\paragraph{Scope.}
+The predicate \file{StrictRun} records the orders and the individual disk realizations in the same witness. To apply this result to the original upper bound, one still needs the passage from actual geometric limits to the ordered angular input, the remaining admissibility and normalization conditions for the strict extremal family, and the balance, deformation and analytic estimates. The result does not bound strict runs by itself. On the lower side \file{DT.sharp_adjacent} retains explicit hypotheses, including the upper theorem, the layer and sample data, local certificates and the four remaining continuous tests per arm. The similarity transfer of both certificate types, including reversal of witness order under reflection, is proved in \file{DT.copy_certificate}. The result \file{DT.block_barrier} converts a strict crossing to a barrier given the converging sampled spokes. Neither the executable interval results nor their correspondence with the formal sets and fan rules are imported as Lean proofs.
+\end{document}

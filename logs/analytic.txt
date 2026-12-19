@@ -1,0 +1,10 @@
+Additional Lean checks, 4.38.0-rc1, autoImplicit=false
+Curvature OK
+'Audit.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.sidePos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.sideNeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+ExactUpper OK
+Section4 OK
+Section6 OK
+DelaunayLean OK

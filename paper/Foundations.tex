@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{lemma}{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\setlength{\emergencystretch}{3em}
+\title{Limit edges and degenerating ladders}
+\author{MercuryOM}
+\date{19 December 2026 \quad Supplement I, v1}
+\begin{document}
+\maketitle
+\noindent\textbf{Scope.}
+We give a way to exclude long edges between the two open half-planes without invoking the global tiling claim of Section 8. We also formalize the price comparison used in the compactness argument of Section 3. Both have geometric hypotheses. Neither establishes the exact stretch factor on its own.
+
+\section{One limiting condition for finite and escaping centers}
+Let $K\subset\R^2$ be compact. Let $T_n$ be finite Delaunay meshes with sites in $K$ such that every $z\in K$ is the limit of sites $z_n\in T_n$. Suppose edges have endpoints tending along a subsequence to $p,q$. Write
+\[
+ V_{s,v}(z)=s\|z\|^2-2v\cdot z .
+\]
+\begin{lemma}
+There exist $s\ge0$ and $v\in\R^2$ with $s+\|v\|=1$ such that
+\[
+ V_{s,v}(p)=V_{s,v}(q)\le V_{s,v}(z)\qquad(z\in K).
+\]
+\end{lemma}
+\begin{proof}
+For each empty circle with center $c$ use $s=1/(1+\|c\|)$ and $v=sc$. Subtract the constant $s\|c\|^2$ from scaled squared distances. Pass to a convergent subsequence in the product of $[0,1]$ with the closed unit ball, and then use $z_n$ for each $z$. The same subsequence works for every $z$ since its extraction depends only on the endpoint circles. See \file{DT.limit_support}.
+\end{proof}
+
+\paragraph{Four-site test.}
+Let $[a,b,c]=\det(b-a,c-a)$ and $D_z=\|z\|^2-\|p\|^2$. If $a,b\in K$ are on opposite sides with $[p,q,a]>0>[p,q,b]$, then a necessary condition is
+\[
+ [p,q,a]D_b-[p,q,b]D_a+[p,a,b]D_q\ge0.
+\]
+Indeed replacing $D$ by the corresponding differences of $V$ cancels its linear part and multiplies this expression by $s$. The case $s=0$ would put a nonzero supporting normal orthogonal to both $q-p$ and $a-p$, which are independent. This uses no global interpolation. See \file{DT.excludes_four}.
+
+\paragraph{Two smooth contacts.}
+For two-sided differentiable site paths through $p,q$ with velocities $u,w$, differentiating $V$ at a minimum forces
+\[
+ \det\begin{pmatrix}
+ 2p\cdot u & u_1&u_2\\
+ 2q\cdot w & w_1&w_2\\
+ D_q&q_1-p_1&q_2-p_2
+ \end{pmatrix}=0.
+\]
+The nonzero null vector is $(s,-2v_1,-2v_2)$. This test does not apply at a one-sided endpoint without a further argument. See \file{DT.support_singular}.
+
+\paragraph{Crossing test.}
+If a chord crosses a limiting spoke strictly in both interiors with nonzero orientation determinants, all sufficiently close pairs cross as well. Thus it cannot be an edge limit if the approximating spokes occur for all sufficiently large $n$. For a circular arc with angle interval $[l,r]$ and apex angle $d$ satisfying $r<d<l+2\pi$, use a spoke at an angle strictly between the two chord angles. The signs follow from
+\[
+ [F(a),F(b),F(c)]=4R^2\sin((b-a)/2)\sin((c-a)/2)\sin((c-b)/2)
+\]
+for the circular parametrization $F$ of radius $R$. The formal proof uses the midpoint angle, not an assumption of exact persistence of one particular edge. See \file{DT.fan_pair} and \file{DT.barrier_excludes}.
+
+\section{The central axis}
+Assume that $K$ contains $(0,\pm1)$ and $(0,z_n)$ for every $n\ge0$, where
+\[
+ z_n=-1-.18(50/59)^n.
+\]
+Assume every off-axis site $p=(x,y)$ satisfies
+\begin{equation}\label{wing}
+ -1.18<y<1,\qquad -1-y<|x|,\qquad \|p\|^2\ge1 .
+\end{equation}
+Assume the off-axis equality sites lie on the central arc $[\pi/2-2X,\pi/2+2X]$. Its apex is at $3\pi/2$. For every interior arc angle we require edges from the apex to sites converging to that point, eventually present in the meshes. This is a hypothesis about the sampled triangulations, not a consequence of \eqref{wing}.
+
+\begin{lemma}
+Under these hypotheses no limiting edge has one endpoint strictly to the left and one strictly to the right of the axis.
+\end{lemma}
+\begin{proof}
+Let $m=(0,Y)=(1-t)p+tq$ be the crossing, $0<t<1$. The values of $V$ at the two ends are equal. Their weighted average is
+\[
+ s((1-t)\|p\|^2+t\|q\|^2)-2v_2Y .
+\]
+For any pair of axial sites at heights $l<u$ bracketing $Y$, this is at most $s((l+u)Y-lu)-2v_2Y$ by interpolation of their values. The outer heights $-1.18$ and $1$ bracket $Y$ strictly. Thus $s=0$ would force $v_2=0$ and then $v_1=0$ from the off-axis endpoint, which is impossible.
+
+For $Y\ge-1$ use $l=-1,u=1$. Both endpoint norms must be one. They are on the central arc, so the crossing test excludes the chord. For $Y<-1$, choose $l=z_n,u=z_{n+1}$ bracketing $Y$. Here $2u+1\le l<u<-1$. Every off-axis site satisfies
+\[
+ x^2+y^2>(l+u)y-lu.
+\]
+Indeed outside $(l,u)$ use $x\ne0$, and inside it both $y-l$ and $u-y$ are below $-1-y<|x|$. Averaging the strict inequalities contradicts the axial upper estimate. Equality of $Y$ with a height in the sequence causes no exception.
+\end{proof}
+The steps in the formal argument are given by \file{DT.spine_of_sites}, \file{DT.wing_tie}, \file{DT.no_opposite} and \file{DT.common_side}. The conclusion concerns limiting endpoints of different signs. It leaves axial endpoints and same-side edges to be handled. Finite meshes may have short edges crossing the axis whose endpoints both approach the axis.
+
+\subsection{Checking the position conditions in the proposed example}
+The auxiliary program \file{wall.py} uses the main parameter enclosure and the original coordinate chart from the revised lower certificate. It uses no numerical derivatives from the upper C++ code. The following explains the manual connection between that program and the hypotheses of the lemma.
+
+On the central arc \eqref{wing} is immediate off the axis. On the first upper and lower tracks the initial norm is one. For the first $1/512$ of each parameter domain the program bounds $p\cdot\tau>0$ for the forward unit tangent $\tau$ and checks the horizontal component is positive. The lower track departs from $(0,-1)$ and also satisfies $\tau_1+\tau_2>0$ there. These signs give the strict inequalities away from the initial point since the arclength speeds are positive. The remaining boxes use direct enclosures. Both the first and second layers are tested. Their original, unscaled sites are within 5 of $E$ and $5k^2<.04$. Every later copy is thus in the closed ball of radius $.04$ about $E$, which passes all the strict tests.
+
+For guard columns the entire segment from the base to the outermost site is tested, including the first reflected copy of each repeating column. For the guard ray at the central arc base C use the outward dot product to prove a strict norm increase for positive displacement. The six extra sites are checked individually at the first two scales. The infinitely many axial guards are handled by the exact sequence above. Reflection preserves \eqref{wing}. This is a computer-assisted check of sufficient position conditions, conditional on the underlying chart enclosures. The Lean kernel has not read that table or constructed the sampled meshes.
+
+\section{Degenerating ladders}
+Each step stores two rail lengths $r_i$ and an exit toll $g'$. If $a$ is the previous pair of labels, the next pair is
+\[
+ b_i=\min(a_i+r_i,\ a_{1-i}+r_{1-i}+g').
+\]
+For an incoming toll $g$, the geometric inequality $g\le r_0+g'+r_1$ follows by walking around three sides of the quadrilateral. Thus $a_i\le b_i+r_i$ whenever the incoming label difference is bounded by $g$. The computed labels are valid even against backward motion. A forward route attains them. In particular arbitrary backtracking and repeated crossings cannot improve the minimum. This is \file{DT.Ladder.shortest}. Fixed step count gives continuity of the minimum in all costs.
+
+Deleting an intermediate toll and adding corresponding rail lengths preserves forward label inequalities. This remains valid for any finite sequence of deletions. At a cut, extra arcs must cover the switch cost from the axial endpoint to the other endpoint. The extended shorter chain is made by adding missing arc lengths to the first and last rails and removing the last toll. The comparison in \file{padded_bound} is one-sided, which suffices. The inductive type \file{Pieces} also permits zero-cost rail runs and single chord crossings. Concatenation requires the two pieces to meet at the same labeled port. Repeated use of a cut chord is charged each time.
+
+For strictly crossing gates, equal center projections imply equal centers by subtracting the two squared-distance equations. If two ordered gates of one disk cross the axis at the same interior point, take unwrapped angular parameters $a\le b<c\le d<a+2\pi$ with chords $(a,d)$ and $(b,c)$. The two inner endpoints lie on one weak side of the first chord, strictly so unless equal to an endpoint. An interior convex combination on the first chord forces both equalities. Thus both intervening rail lengths vanish. See \file{collapse_center} and \file{collapse_gate}. Endpoint-order codes also give the local rules for horizontal runs and single-sided contacts. A tangent disk requires the short-arc limit separately.
+
+\paragraph{Exact boundary of the formal result.}
+For a normalized fixed-length family with uniformly bounded nonnegative costs, \file{compact_tracks} extracts a convergent subsequence. A single violating member puts the supremum strictly above the threshold. If each limit either belongs to the family or has a valid decomposition into smaller chains and elementary pieces, the latter case contradicts the bound for smaller chains. Hence the maximum is attained, with its actual undirected shortest distance. This is \file{attained_walk}. The family, the realization of smaller chains and the geometric dichotomy \file{Boundary} are explicit inputs. The existence of a decomposition for every simultaneous degeneration of the paper's disks is still an obligation. This result applies to a maximizing sequence. A separate nonvanishing margin is needed for a single deformation approaching a boundary.
+\end{document}
+

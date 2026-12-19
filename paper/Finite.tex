@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{3em}
+\title{A finite certificate for a Delaunay stretch factor\\greater than 1.59332868}
+\author{MercuryOM}
+\date{19 December 2026 \quad v1}
+\hypersetup{pdfauthor={MercuryOM},pdftitle={A finite certificate for a Delaunay stretch factor greater than 1.59332868}}\begin{document}
+\maketitle
+\begin{abstract}
+An integer-coordinate set of $58\,774$ planar points gives a lower bound that can be verified using integer arithmetic. The comparison survives adding every possible diagonal in the nonsimplicial Delaunay cells. We explain why it persists under sufficiently small perturbations, including perturbations to general position. The result is independent of the proposed exact value in the accompanying manuscript.
+\end{abstract}
+\section{Statement and replay}
+Give each straight edge its Euclidean length. Write $d_G$ for shortest-path distance in a graph $G$. The lower bound of Xia and Zhang \cite{xz} is $1.5932$, also cited in the preprint of Mo, Cheng and Ding \cite{mcd}. Here we give the data and a separate reproducible comparison.
+\begin{theorem}
+For the labeled set $P$ in \texttt{finite/finite.json.gz}, every Delaunay triangulation $G$ satisfies
+\[
+\frac{d_G(P_0,P_1)}{|P_0-P_1|}
+>\frac{3381611656054732}{2122356600323261}>1.59332868.
+\]
+The last strict decimal bound holds throughout some neighborhood of $P$.
+\end{theorem}
+Run both commands from the archive root with Python 3.10 or newer, using the standard library and leaving assertions enabled.
+\begin{verbatim}
+python -B finite/finite.py
+python -B Audit03/ties.py
+\end{verbatim}
+The decompressed JSON is an ordered pair of arrays, first integer coordinate pairs and then oriented triangles of zero-based vertex indices. The first program checks a triangulation and a distance certificate. The second uses the same triangles to check a larger graph. Both checks are required for the all-triangulations assertion. The printed floating-point approximation is for convenience only.
+\section{Verification of the subdivision}
+The first program checks that the sites are distinct and that all occur in the $107\,240$ triangles, each with positive signed area. Each directed triangle edge occurs at most once. On canceling reverse pairs, the remaining directed edges are exactly the counterclockwise convex boundary computed by the monotone chain algorithm, retaining all $10\,306$ boundary sites. The triangle count agrees with Euler's formula.
+\par
+At every point off the edges the sum of the triangle winding numbers is the winding number of the boundary. Since the summands are indicators, the triangle interiors are disjoint and the closed triangles cover the convex hull. At an interior point of a paired edge the two incident triangles fill a neighborhood, one on each side. A third triangle cannot have a vertex there or cross that edge without interior overlap. Boundary edges join consecutive boundary sites. This gives a straight-line triangulation.
+\par
+Lift $(x,y)$ to $(x,y,x^2+y^2)$ and extend affinely on the triangles. The incircle signs on paired edges give nondecreasing slopes across each edge on any transverse line. Convexity follows first on lines avoiding vertices and then by continuity. The graph is the lower convex hull since every triangle plane supports all lifted points and the triangles cover the domain. Thus every common lower face projects to an empty-circle cell. Conversely a finite empty circle through two sites gives a supporting plane by expanding the squared distance to its center, so the two sites belong to a common lower face.
+\section{Ties and the distance certificate}
+The second program groups triangles by primitive integer plane equations with positive vertical normal component. A common plane cuts out a convex face. Every vertex on that face is included in its triangles, since the piecewise affine graph covers the face and distinct lifted sites are extreme by strict convexity of the paraboloid. The $107\,169$ groups have size at most four in vertices. Completing each vertex set to a clique adds 71 edges to the original $166\,013$. The resulting graph $H$ contains every possible Delaunay edge.
+\par
+On each graph, shortest paths with edge lengths rounded down by integer square root supply integer labels $h_i$. The checks verify $h_0=0$ and
+\[
+(h_i-h_j)^2\le (x_i-x_j)^2+(y_i-y_j)^2
+\]
+on every edge, including all added edges in the second run. Summing along any path gives length at least $h_1=3381611656054732$. The integer $2122356600323261$ has square strictly greater than $|P_0-P_1|^2$. Cross multiplication proves the stated comparison.
+\section{Perturbations}
+Suppose a sequence of labeled configurations tends to $P$ and violates the decimal bound. Pass to a subsequence with the same simple shortest path in the chosen triangulations, possible by finiteness. For each path edge choose empty-circle centers along the sequence. Pass to further subsequences so each center either converges or escapes to infinity with convergent unit direction. In the first case the limiting edge belongs to $H$. In the second, divide the empty-circle inequalities
+\[
+ 2c\cdot(z-p)\le |z|^2-|p|^2
+\]
+by $|c|$, where $p$ is an edge endpoint and $z$ any site. Equality holds for the other endpoint. The limiting line supports the hull and contains both endpoints. The segment is a union of consecutive hull edges, so the same label inequality follows by addition with no loss of length. Thus the limiting path has length at least $h_1$, contradicting the assumed ratios by continuity. General-position sets are dense because the forbidden collinearities and cocircularities lie in finitely many proper polynomial zero sets.
+\paragraph{Disclosure.} This research preprint and the associated software were developed with substantial AI assistance, including OpenAI Codex. The certificate is computational and has not been externally peer reviewed.
+\small\begin{thebibliography}{2}
+\bibitem{xz} G. Xia and L. Zhang. \href{https://cccg.ca/proceedings/2011/papers/paper57.pdf}{Toward the tight bound of the stretch factor of Delaunay triangulations}. CCCG, 2011.
+\bibitem{mcd} G. Mo, K. Cheng and H. Ding. The stretch factor of planar Delaunay triangulations is nearly determined. \href{https://arxiv.org/abs/2609.07979v6}{arXiv:2609.07979v6}, 2026.
+\end{thebibliography}
+\end{document}
+
+
+
