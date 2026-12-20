@@ -13,7 +13,7 @@ Every finite planar Euclidean Delaunay triangulation satisfies the bound U, incl
 - [Proof and definition map](v3/REVIEW.md)
 - [Mesh and path definitions](v3/src/Main.lean) · [Shortest paths](v3/src/Ratios25.lean)
 - [Exact value and uniqueness](v3/src/Exact25.lean) · [General position](v3/src/Exact26.lean)
-- [Rebuild instructions](v3/README.md) · [Download v3](https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v3)
+- [Rebuild instructions](v3/README.md) · [Download v3](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v3)
 
 Archive SHA-256 `2ed6faf0253a900d3f5d51f7a3b400aecc03d8199a0697f6845874adaacf0c95`
 
