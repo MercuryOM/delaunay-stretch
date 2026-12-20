@@ -1,6 +1,6 @@
 # The exact stretch factor of planar Delaunay triangulations
 
-[Read the paper](v4/Delaunay.pdf) · [v4 release](https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v4) · [Checksums](v4/SHA256SUMS) · [v3 notes](README-v3.md)
+[Read the paper](v4/Delaunay.pdf) · [v4 release](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4) · [Checksums](v4/SHA256SUMS) · [v3 notes](README-v3.md)
 
 Research preprint by MercuryOM, not peer reviewed.
 
