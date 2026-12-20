@@ -1,0 +1,585 @@
+i	j	module	term
+0	0	Family25	k00a00_ok p
+0	1	Family25	k00a01_ok p
+0	2	Family25	k00a02_ok p
+0	3	Family25	k00a03_ok p
+0	4	Family25	k00a04_ok p
+0	5	Cloud22Z25	k00a05_ok p
+0	6	Cloud07Z25	k00a06_ok p
+0	7	Cloud21Z25	k00a07_ok p
+0	8	Cloud08Z25	k00a08_ok p
+0	9	Cloud13Z25	k00a09_ok p
+0	10	Cloud14Z25	k00a10_ok p
+0	11	Cloud11Z25	k00a11_ok p
+0	12	Cloud16Z25	k00a12_ok p
+0	13	Cloud17Z25	k00a13_ok p
+0	14	Cloud21Z25	k00a14_ok p
+0	15	Cloud15Z25	k00a15_ok p
+0	16	Cloud10Z25	k00a16_ok p
+0	17	Cloud18Z25	k00a17_ok p
+0	18	Cloud18Z25	k00a18_ok p
+0	19	Cloud16Z25	k00a19_ok p
+0	20	Cloud19Z25	k00a20_ok p
+0	21	Cloud19Z25	k00a21_ok p
+0	22	Cloud21Z25	k00a22_ok p
+0	23	Cloud19Z25	k00a23_ok p
+0	24	Cloud15Z25	k00a24_ok p
+0	25	Cloud19Z25	k00a25_ok p
+0	26	Cloud19Z25	k00a26_ok p
+0	27	Cloud19Z25	k00a27_ok p
+0	28	Cloud19Z25	k00a28_ok p
+0	29	Cloud19Z25	k00a29_ok p
+0	30	Cloud21Z25	k00a30_ok p
+0	31	Cloud19Z25	k00a31_ok p
+0	32	Cloud19Z25	k00a32_ok p
+0	33	Cloud19Z25	k00a33_ok p
+0	34	Cloud19Z25	k00a34_ok p
+0	35	Cloud19Z25	k00a35_ok p
+0	36	Cloud19Z25	k00a36_ok p
+0	37	Cloud19Z25	k00a37_ok p
+0	38	Cloud21Z25	k00a38_ok p
+0	39	Cloud19Z25	k00a39_ok p
+1	1	Family25	k01a01_ok p
+1	2	Family25	k01a02_ok p
+1	3	RailGate25	k01a03_ok p
+1	4	Edge1R4M25	k01a04_ok p
+1	5	Saturate25	k01a05_ok p
+1	6	Zoom1R6M25	k01a06_ok p
+1	7	Cloud18Z25	k01a07_ok p
+1	8	Family25	k01a08_ok p
+1	9	Family25	k01a09_ok p
+1	10	Merge25	k01a10_ok p
+1	11	Slots25	k01a11_ok p
+1	12	Merge25	k01a12_ok p
+1	13	Cloud13Z25	k01a13_ok p
+1	14	Cloud21Z25	k01a14_ok p
+1	15	Cloud13Z25	k01a15_ok p
+1	16	Cloud02Z25	k01a16_ok p
+1	17	Cloud14Z25	k01a17_ok p
+1	18	Cloud16Z25	k01a18_ok p
+1	19	Cloud12Z25	k01a19_ok p
+1	20	Cloud16Z25	k01a20_ok p
+1	21	Cloud18Z25	k01a21_ok p
+1	22	Cloud22Z25	k01a22_ok p
+1	23	Cloud16Z25	k01a23_ok p
+1	24	Cloud11Z25	k01a24_ok p
+1	25	Cloud20Z25	k01a25_ok p
+1	26	Cloud20Z25	k01a26_ok p
+1	27	Cloud18Z25	k01a27_ok p
+1	28	Cloud20Z25	k01a28_ok p
+1	29	Cloud20Z25	k01a29_ok p
+1	30	Cloud21Z25	k01a30_ok p
+1	31	Cloud20Z25	k01a31_ok p
+1	32	Cloud16Z25	k01a32_ok p
+1	33	Cloud20Z25	k01a33_ok p
+1	34	Cloud20Z25	k01a34_ok p
+1	35	Cloud20Z25	k01a35_ok p
+1	36	Cloud20Z25	k01a36_ok p
+1	37	Cloud20Z25	k01a37_ok p
+1	38	Cloud22Z25	k01a38_ok p
+1	39	Cloud20Z25	k01a39_ok p
+2	2	Family25	k02a02_ok p
+2	3	Edge2R3M25	k02a03_ok p
+2	4	RailGate25	k02a04_ok p
+2	5	Zoom2R5M25	k02a05_ok p
+2	6	RailGate25	k02a06_ok p
+2	7	Cloud22Z25	k02a07_ok p
+2	8	RailGate25	k02a08_ok p
+2	9	Family25	k02a09_ok p
+2	10	Flying25	k02a10_ok p
+2	11	Merge25	k02a11_ok p
+2	12	Flying25	k02a12_ok p
+2	13	Cloud21Z25	k02a13_ok p
+2	14	Cloud22Z25	k02a14_ok p
+2	15	Cloud09Z25	k02a15_ok p
+2	16	Cloud01Z25	k02a16_ok p
+2	17	Cloud21Z25	k02a17_ok p
+2	18	Cloud22Z25	k02a18_ok p
+2	19	Cloud20Z25	k02a19_ok p
+2	20	Cloud22Z25	k02a20_ok p
+2	21	Cloud22Z25	k02a21_ok p
+2	22	Cloud22Z25	k02a22_ok p
+2	23	Cloud21Z25	k02a23_ok p
+2	24	Cloud12Z25	k02a24_ok p
+2	25	Cloud22Z25	k02a25_ok p
+2	26	Cloud22Z25	k02a26_ok p
+2	27	Cloud22Z25	k02a27_ok p
+2	28	Cloud22Z25	k02a28_ok p
+2	29	Cloud22Z25	k02a29_ok p
+2	30	Cloud22Z25	k02a30_ok p
+2	31	Cloud22Z25	k02a31_ok p
+2	32	Cloud22Z25	k02a32_ok p
+2	33	Cloud22Z25	k02a33_ok p
+2	34	Cloud22Z25	k02a34_ok p
+2	35	Cloud22Z25	k02a35_ok p
+2	36	Cloud22Z25	k02a36_ok p
+2	37	Cloud22Z25	k02a37_ok p
+2	38	Cloud22Z25	k02a38_ok p
+2	39	Cloud22Z25	k02a39_ok p
+3	3	Family25	k03a03_ok p
+3	4	Family25	k03a04_ok p
+3	5	Family25	k03a05_ok p
+3	6	Family25	k03a06_ok p
+3	7	Family25	k03a07_ok p
+3	8	Cloud12Z25	k03a08_ok p
+3	9	Cloud22Z25	k03a09_ok p
+3	10	Cloud22Z25	k03a10_ok p
+3	11	Cloud22Z25	k03a11_ok p
+3	12	Cloud22Z25	k03a12_ok p
+3	13	Cloud22Z25	k03a13_ok p
+3	14	Cloud22Z25	k03a14_ok p
+3	15	Cloud22Z25	k03a15_ok p
+3	16	Cloud21Z25	k03a16_ok p
+3	17	Cloud22Z25	k03a17_ok p
+3	18	Cloud22Z25	k03a18_ok p
+3	19	Cloud22Z25	k03a19_ok p
+3	20	Cloud22Z25	k03a20_ok p
+3	21	Cloud22Z25	k03a21_ok p
+3	22	Cloud22Z25	k03a22_ok p
+3	23	Cloud22Z25	k03a23_ok p
+3	24	Cloud22Z25	k03a24_ok p
+3	25	Cloud22Z25	k03a25_ok p
+3	26	Cloud23Z25	k03a26_ok p
+3	27	Cloud23Z25	k03a27_ok p
+3	28	Cloud23Z25	k03a28_ok p
+3	29	Cloud23Z25	k03a29_ok p
+3	30	Cloud23Z25	k03a30_ok p
+3	31	Cloud23Z25	k03a31_ok p
+3	32	Cloud23Z25	k03a32_ok p
+3	33	Cloud23Z25	k03a33_ok p
+3	34	Cloud23Z25	k03a34_ok p
+3	35	Cloud23Z25	k03a35_ok p
+3	36	Cloud23Z25	k03a36_ok p
+3	37	Cloud23Z25	k03a37_ok p
+3	38	Cloud23Z25	k03a38_ok p
+3	39	Cloud23Z25	k03a39_ok p
+4	4	Family25	k04a04_ok p
+4	5	Cloud23Z25	k04a05_ok p
+4	6	Cloud13Z25	k04a06_ok p
+4	7	Cloud23Z25	k04a07_ok p
+4	8	Cloud18Z25	k04a08_ok p
+4	9	Cloud23Z25	k04a09_ok p
+4	10	Cloud23Z25	k04a10_ok p
+4	11	Cloud19Z25	k04a11_ok p
+4	12	Cloud23Z25	k04a12_ok p
+4	13	Cloud23Z25	k04a13_ok p
+4	14	Cloud23Z25	k04a14_ok p
+4	15	Cloud23Z25	k04a15_ok p
+4	16	Cloud20Z25	k04a16_ok p
+4	17	Cloud23Z25	k04a17_ok p
+4	18	Cloud23Z25	k04a18_ok p
+4	19	Cloud23Z25	k04a19_ok p
+4	20	Cloud23Z25	k04a20_ok p
+4	21	Cloud23Z25	k04a21_ok p
+4	22	Cloud23Z25	k04a22_ok p
+4	23	Cloud23Z25	k04a23_ok p
+4	24	Cloud23Z25	k04a24_ok p
+4	25	Cloud23Z25	k04a25_ok p
+4	26	Cloud23Z25	k04a26_ok p
+4	27	Cloud23Z25	k04a27_ok p
+4	28	Cloud23Z25	k04a28_ok p
+4	29	Cloud23Z25	k04a29_ok p
+4	30	Cloud23Z25	k04a30_ok p
+4	31	Cloud23Z25	k04a31_ok p
+4	32	Cloud23Z25	k04a32_ok p
+4	33	Cloud23Z25	k04a33_ok p
+4	34	Cloud23Z25	k04a34_ok p
+4	35	Cloud23Z25	k04a35_ok p
+4	36	Cloud23Z25	k04a36_ok p
+4	37	Cloud23Z25	k04a37_ok p
+4	38	Cloud23Z25	k04a38_ok p
+4	39	Cloud23Z25	k04a39_ok p
+5	5	Family25	k05a05_ok p
+5	6	Saturate25	k05a06_ok p
+5	7	Cloud23Z25	k05a07_ok p
+5	8	Slots25	k05a08_ok p
+5	9	Saturate25	k05a09_ok p
+5	10	Flying25	k05a10_ok p
+5	11	Merge25	k05a11_ok p
+5	12	Flying25	k05a12_ok p
+5	13	Cloud23Z25	k05a13_ok p
+5	14	Cloud23Z25	k05a14_ok p
+5	15	Cloud20Z25	k05a15_ok p
+5	16	Cloud16Z25	k05a16_ok p
+5	17	Cloud23Z25	k05a17_ok p
+5	18	Cloud23Z25	k05a18_ok p
+5	19	Cloud23Z25	k05a19_ok p
+5	20	Cloud23Z25	k05a20_ok p
+5	21	Cloud23Z25	k05a21_ok p
+5	22	Cloud23Z25	k05a22_ok p
+5	23	Cloud23Z25	k05a23_ok p
+5	24	Cloud22Z25	k05a24_ok p
+5	25	Cloud23Z25	k05a25_ok p
+5	26	Cloud23Z25	k05a26_ok p
+5	27	Cloud23Z25	k05a27_ok p
+5	28	Cloud23Z25	k05a28_ok p
+5	29	Cloud23Z25	k05a29_ok p
+5	30	Cloud23Z25	k05a30_ok p
+5	31	Cloud23Z25	k05a31_ok p
+5	32	Cloud23Z25	k05a32_ok p
+5	33	Cloud23Z25	k05a33_ok p
+5	34	Cloud23Z25	k05a34_ok p
+5	35	Cloud23Z25	k05a35_ok p
+5	36	Cloud23Z25	k05a36_ok p
+5	37	Cloud23Z25	k05a37_ok p
+5	38	Cloud23Z25	k05a38_ok p
+5	39	Cloud23Z25	k05a39_ok p
+6	6	Family25	k06a06_ok p
+6	7	Cloud15Z25	k06a07_ok p
+6	8	Saturate25	k06a08_ok p
+6	9	Family25	k06a09_ok p
+6	10	Merge25	k06a10_ok p
+6	11	Edge11R6M25	k06a11_ok p
+6	12	Saturate25	k06a12_ok p
+6	13	Cloud15Z25	k06a13_ok p
+6	14	Cloud21Z25	k06a14_ok p
+6	15	Cloud20Z25	k06a15_ok p
+6	16	Cloud05Z25	k06a16_ok p
+6	17	Cloud19Z25	k06a17_ok p
+6	18	Cloud20Z25	k06a18_ok p
+6	19	Cloud14Z25	k06a19_ok p
+6	20	Cloud20Z25	k06a20_ok p
+6	21	Cloud21Z25	k06a21_ok p
+6	22	Cloud22Z25	k06a22_ok p
+6	23	Cloud20Z25	k06a23_ok p
+6	24	Cloud15Z25	k06a24_ok p
+6	25	Cloud21Z25	k06a25_ok p
+6	26	Cloud21Z25	k06a26_ok p
+6	27	Cloud21Z25	k06a27_ok p
+6	28	Cloud21Z25	k06a28_ok p
+6	29	Cloud21Z25	k06a29_ok p
+6	30	Cloud21Z25	k06a30_ok p
+6	31	Cloud21Z25	k06a31_ok p
+6	32	Cloud20Z25	k06a32_ok p
+6	33	Cloud21Z25	k06a33_ok p
+6	34	Cloud21Z25	k06a34_ok p
+6	35	Cloud21Z25	k06a35_ok p
+6	36	Cloud22Z25	k06a36_ok p
+6	37	Cloud21Z25	k06a37_ok p
+6	38	Cloud22Z25	k06a38_ok p
+6	39	Cloud22Z25	k06a39_ok p
+7	7	Family25	k07a07_ok p
+7	8	Cloud22Z25	k07a08_ok p
+7	9	Cloud23Z25	k07a09_ok p
+7	10	Saturate25	k07a10_ok p
+7	11	Fold25	k07a11_ok p
+7	12	Cloud23Z25	k07a12_ok p
+7	13	Saturate25	k07a13_ok p
+7	14	Cloud23Z25	k07a14_ok p
+7	15	Cloud23Z25	k07a15_ok p
+7	16	Slots25	k07a16_ok p
+7	17	Saturate25	k07a17_ok p
+7	18	Flying25	k07a18_ok p
+7	19	Merge25	k07a19_ok p
+7	20	Flying25	k07a20_ok p
+7	21	Cloud23Z25	k07a21_ok p
+7	22	Cloud23Z25	k07a22_ok p
+7	23	Cloud20Z25	k07a23_ok p
+7	24	Cloud18Z25	k07a24_ok p
+7	25	Cloud23Z25	k07a25_ok p
+7	26	Cloud23Z25	k07a26_ok p
+7	27	Cloud23Z25	k07a27_ok p
+7	28	Cloud23Z25	k07a28_ok p
+7	29	Cloud23Z25	k07a29_ok p
+7	30	Cloud23Z25	k07a30_ok p
+7	31	Cloud23Z25	k07a31_ok p
+7	32	Cloud23Z25	k07a32_ok p
+7	33	Cloud23Z25	k07a33_ok p
+7	34	Cloud24Z25	k07a34_ok p
+7	35	Cloud24Z25	k07a35_ok p
+7	36	Cloud24Z25	k07a36_ok p
+7	37	Cloud24Z25	k07a37_ok p
+7	38	Cloud24Z25	k07a38_ok p
+7	39	Cloud24Z25	k07a39_ok p
+8	8	Family25	duet (k08a08_ok p)
+8	9	Family25	duet (k08a09_ok p)
+8	10	Branch25	duet (k08a10_ok p)
+8	11	Merge25	duet (k08a11_ok p)
+8	12	Slots25	duet (k08a12_ok p)
+8	13	Cloud14Z25	duet (k08a13_ok p)
+8	14	Cloud18Z25	duet (k08a14_ok p)
+8	15	Fold25	nodeD p
+8	16	Cloud00Z25	duet (k08a16_ok p)
+8	17	Cloud14Z25	duet (k08a17_ok p)
+8	18	Cloud15Z25	duet (k08a18_ok p)
+8	19	Cloud13Z25	duet (k08a19_ok p)
+8	20	Cloud15Z25	duet (k08a20_ok p)
+8	21	Cloud15Z25	duet (k08a21_ok p)
+8	22	Cloud18Z25	duet (k08a22_ok p)
+8	23	Cloud15Z25	duet (k08a23_ok p)
+8	24	Cloud09Z25	duet (k08a24_ok p)
+8	25	Cloud17Z25	duet (k08a25_ok p)
+8	26	Cloud15Z25	duet (k08a26_ok p)
+8	27	Cloud15Z25	duet (k08a27_ok p)
+8	28	Cloud16Z25	duet (k08a28_ok p)
+8	29	Cloud16Z25	duet (k08a29_ok p)
+8	30	Cloud19Z25	duet (k08a30_ok p)
+8	31	Cloud16Z25	duet (k08a31_ok p)
+8	32	Cloud15Z25	duet (k08a32_ok p)
+8	33	Cloud17Z25	duet (k08a33_ok p)
+8	34	Cloud17Z25	duet (k08a34_ok p)
+8	35	Cloud16Z25	duet (k08a35_ok p)
+8	36	Cloud17Z25	duet (k08a36_ok p)
+8	37	Cloud17Z25	duet (k08a37_ok p)
+8	38	Cloud18Z25	duet (k08a38_ok p)
+8	39	Cloud17Z25	duet (k08a39_ok p)
+8	40	Cloud16Z25	duet (k08a40_ok p)
+8	41	Cloud17Z25	duet (k08a41_ok p)
+8	42	Cloud17Z25	duet (k08a42_ok p)
+8	43	Cloud17Z25	duet (k08a43_ok p)
+8	44	Cloud17Z25	duet (k08a44_ok p)
+8	45	Cloud17Z25	duet (k08a45_ok p)
+8	46	Cloud19Z25	duet (k08a46_ok p)
+8	47	Cloud17Z25	duet (k08a47_ok p)
+9	9	Family25	duet (k09a09_ok p)
+9	10	Family25	duet (k09a10_ok p)
+9	11	Family25	duet (k09a11_ok p)
+9	12	Saturate25	duet (k09a12_ok p)
+9	13	Cloud22Z25	duet (k09a13_ok p)
+9	14	Cloud24Z25	duet (k09a14_ok p)
+9	15	Cloud22Z25	duet (k09a15_ok p)
+9	16	Cloud11Z25	duet (k09a16_ok p)
+9	17	Cloud24Z25	duet (k09a17_ok p)
+9	18	Cloud24Z25	duet (k09a18_ok p)
+9	19	Cloud21Z25	duet (k09a19_ok p)
+9	20	Cloud24Z25	duet (k09a20_ok p)
+9	21	Cloud24Z25	duet (k09a21_ok p)
+9	22	Cloud24Z25	duet (k09a22_ok p)
+9	23	Cloud24Z25	duet (k09a23_ok p)
+9	24	Cloud21Z25	duet (k09a24_ok p)
+9	25	Cloud24Z25	duet (k09a25_ok p)
+9	26	Cloud24Z25	duet (k09a26_ok p)
+9	27	Cloud24Z25	duet (k09a27_ok p)
+9	28	Cloud24Z25	duet (k09a28_ok p)
+9	29	Cloud24Z25	duet (k09a29_ok p)
+9	30	Cloud24Z25	duet (k09a30_ok p)
+9	31	Cloud24Z25	duet (k09a31_ok p)
+9	32	Cloud24Z25	duet (k09a32_ok p)
+9	33	Cloud24Z25	duet (k09a33_ok p)
+9	34	Cloud24Z25	duet (k09a34_ok p)
+9	35	Cloud24Z25	duet (k09a35_ok p)
+9	36	Cloud24Z25	duet (k09a36_ok p)
+9	37	Cloud24Z25	duet (k09a37_ok p)
+9	38	Cloud24Z25	duet (k09a38_ok p)
+9	39	Cloud24Z25	duet (k09a39_ok p)
+9	40	Cloud24Z25	duet (k09a40_ok p)
+9	41	Cloud24Z25	duet (k09a41_ok p)
+9	42	Cloud24Z25	duet (k09a42_ok p)
+9	43	Cloud24Z25	duet (k09a43_ok p)
+9	44	Cloud24Z25	duet (k09a44_ok p)
+9	45	Cloud24Z25	duet (k09a45_ok p)
+9	46	Cloud24Z25	duet (k09a46_ok p)
+9	47	Cloud24Z25	duet (k09a47_ok p)
+10	10	Family25	duet (k10a10_ok p)
+10	11	Family25	duet (k10a11_ok p)
+10	12	Slots25	duet (k10a12_ok p)
+10	13	Tight25	duet (k10a13_ok p)
+10	14	Cloud18Z25	duet (k10a14_ok p)
+10	15	Cloud21Z25	duet (k10a15_ok p)
+10	16	Merge25	duet (k10a16_ok p)
+10	17	Family25	duet (k10a17_ok p)
+10	18	Merge25	duet (k10a18_ok p)
+10	19	Slots25	duet (k10a19_ok p)
+10	20	Merge25	duet (k10a20_ok p)
+10	21	Cloud14Z25	duet (k10a21_ok p)
+10	22	Cloud22Z25	duet (k10a22_ok p)
+10	23	Cloud16Z25	duet (k10a23_ok p)
+10	24	Cloud03Z25	duet (k10a24_ok p)
+10	25	Cloud18Z25	duet (k10a25_ok p)
+10	26	Cloud20Z25	duet (k10a26_ok p)
+10	27	Cloud13Z25	duet (k10a27_ok p)
+10	28	Cloud20Z25	duet (k10a28_ok p)
+10	29	Cloud21Z25	duet (k10a29_ok p)
+10	30	Cloud24Z25	duet (k10a30_ok p)
+10	31	Cloud21Z25	duet (k10a31_ok p)
+10	32	Cloud12Z25	duet (k10a32_ok p)
+10	33	Cloud22Z25	duet (k10a33_ok p)
+10	34	Cloud22Z25	duet (k10a34_ok p)
+10	35	Cloud21Z25	duet (k10a35_ok p)
+10	36	Cloud22Z25	duet (k10a36_ok p)
+10	37	Cloud22Z25	duet (k10a37_ok p)
+10	38	Cloud24Z25	duet (k10a38_ok p)
+10	39	Cloud22Z25	duet (k10a39_ok p)
+10	40	Cloud21Z25	duet (k10a40_ok p)
+10	41	Cloud22Z25	duet (k10a41_ok p)
+10	42	Cloud22Z25	duet (k10a42_ok p)
+10	43	Cloud22Z25	duet (k10a43_ok p)
+10	44	Cloud22Z25	duet (k10a44_ok p)
+10	45	Cloud22Z25	duet (k10a45_ok p)
+10	46	Cloud24Z25	duet (k10a46_ok p)
+10	47	Cloud22Z25	duet (k10a47_ok p)
+11	11	Family25	duet (k11a11_ok p)
+11	12	RailGate25	duet (k11a12_ok p)
+11	13	Merge25	duet (k11a13_ok p)
+11	14	Cloud24Z25	duet (k11a14_ok p)
+11	15	Cloud21Z25	duet (k11a15_ok p)
+11	16	Fold25	nodeL p
+11	17	RailGate25	duet (k11a17_ok p)
+11	18	Flying25	duet (k11a18_ok p)
+11	19	Merge25	duet (k11a19_ok p)
+11	20	Flying25	duet (k11a20_ok p)
+11	21	Cloud24Z25	duet (k11a21_ok p)
+11	22	Cloud24Z25	duet (k11a22_ok p)
+11	23	Cloud10Z25	duet (k11a23_ok p)
+11	24	Cloud06Z25	duet (k11a24_ok p)
+11	25	Cloud24Z25	duet (k11a25_ok p)
+11	26	Cloud24Z25	duet (k11a26_ok p)
+11	27	Cloud22Z25	duet (k11a27_ok p)
+11	28	Cloud24Z25	duet (k11a28_ok p)
+11	29	Cloud24Z25	duet (k11a29_ok p)
+11	30	Cloud24Z25	duet (k11a30_ok p)
+11	31	Cloud24Z25	duet (k11a31_ok p)
+11	32	Cloud14Z25	duet (k11a32_ok p)
+11	33	Cloud24Z25	duet (k11a33_ok p)
+11	34	Cloud24Z25	duet (k11a34_ok p)
+11	35	Cloud24Z25	duet (k11a35_ok p)
+11	36	Cloud24Z25	duet (k11a36_ok p)
+11	37	Cloud24Z25	duet (k11a37_ok p)
+11	38	Cloud24Z25	duet (k11a38_ok p)
+11	39	Cloud24Z25	duet (k11a39_ok p)
+11	40	Cloud24Z25	duet (k11a40_ok p)
+11	41	Cloud24Z25	duet (k11a41_ok p)
+11	42	Cloud24Z25	duet (k11a42_ok p)
+11	43	Cloud24Z25	duet (k11a43_ok p)
+11	44	Cloud24Z25	duet (k11a44_ok p)
+11	45	Cloud24Z25	duet (k11a45_ok p)
+11	46	Cloud24Z25	duet (k11a46_ok p)
+11	47	Cloud24Z25	duet (k11a47_ok p)
+12	12	Family25	duet (k12a12_ok p)
+12	13	Cloud21Z25	duet (k12a13_ok p)
+12	14	Cloud24Z25	duet (k12a14_ok p)
+12	15	Family25	duet (k12a15_ok p)
+12	16	Cloud20Z25	duet (k12a16_ok p)
+12	17	Cloud24Z25	duet (k12a17_ok p)
+12	18	Cloud24Z25	duet (k12a18_ok p)
+12	19	Cloud20Z25	duet (k12a19_ok p)
+12	20	Cloud24Z25	duet (k12a20_ok p)
+12	21	Cloud24Z25	duet (k12a21_ok p)
+12	22	Cloud24Z25	duet (k12a22_ok p)
+12	23	Cloud24Z25	duet (k12a23_ok p)
+12	24	Cloud21Z25	duet (k12a24_ok p)
+12	25	Cloud24Z25	duet (k12a25_ok p)
+12	26	Cloud24Z25	duet (k12a26_ok p)
+12	27	Cloud24Z25	duet (k12a27_ok p)
+12	28	Cloud24Z25	duet (k12a28_ok p)
+12	29	Cloud24Z25	duet (k12a29_ok p)
+12	30	Cloud24Z25	duet (k12a30_ok p)
+12	31	Cloud24Z25	duet (k12a31_ok p)
+12	32	Cloud24Z25	duet (k12a32_ok p)
+12	33	Cloud24Z25	duet (k12a33_ok p)
+12	34	Cloud24Z25	duet (k12a34_ok p)
+12	35	Cloud24Z25	duet (k12a35_ok p)
+12	36	Cloud24Z25	duet (k12a36_ok p)
+12	37	Cloud24Z25	duet (k12a37_ok p)
+12	38	Cloud24Z25	duet (k12a38_ok p)
+12	39	Cloud24Z25	duet (k12a39_ok p)
+12	40	Cloud25Z25	duet (k12a40_ok p)
+12	41	Cloud25Z25	duet (k12a41_ok p)
+12	42	Cloud25Z25	duet (k12a42_ok p)
+12	43	Cloud25Z25	duet (k12a43_ok p)
+12	44	Cloud25Z25	duet (k12a44_ok p)
+12	45	Cloud25Z25	duet (k12a45_ok p)
+12	46	Cloud25Z25	duet (k12a46_ok p)
+12	47	Cloud25Z25	duet (k12a47_ok p)
+13	13	Family25	duet (k13a13_ok p)
+13	14	Cloud14Z25	duet (k13a14_ok p)
+13	15	Family25	duet (k13a15_ok p)
+13	16	Saturate25	duet (k13a16_ok p)
+13	17	Family25	duet (k13a17_ok p)
+13	18	Merge25	duet (k13a18_ok p)
+13	19	Edge19R13M25	duet (k13a19_ok p)
+13	20	Saturate25	duet (k13a20_ok p)
+13	21	Cloud18Z25	duet (k13a21_ok p)
+13	22	Cloud25Z25	duet (k13a22_ok p)
+13	23	Cloud22Z25	duet (k13a23_ok p)
+13	24	Cloud04Z25	duet (k13a24_ok p)
+13	25	Cloud21Z25	duet (k13a25_ok p)
+13	26	Cloud22Z25	duet (k13a26_ok p)
+13	27	Cloud18Z25	duet (k13a27_ok p)
+13	28	Cloud22Z25	duet (k13a28_ok p)
+13	29	Cloud25Z25	duet (k13a29_ok p)
+13	30	Cloud25Z25	duet (k13a30_ok p)
+13	31	Cloud22Z25	duet (k13a31_ok p)
+13	32	Cloud18Z25	duet (k13a32_ok p)
+13	33	Cloud25Z25	duet (k13a33_ok p)
+13	34	Cloud25Z25	duet (k13a34_ok p)
+13	35	Cloud25Z25	duet (k13a35_ok p)
+13	36	Cloud25Z25	duet (k13a36_ok p)
+13	37	Cloud25Z25	duet (k13a37_ok p)
+13	38	Cloud25Z25	duet (k13a38_ok p)
+13	39	Cloud25Z25	duet (k13a39_ok p)
+13	40	Cloud22Z25	duet (k13a40_ok p)
+13	41	Cloud25Z25	duet (k13a41_ok p)
+13	42	Cloud25Z25	duet (k13a42_ok p)
+13	43	Cloud25Z25	duet (k13a43_ok p)
+13	44	Cloud25Z25	duet (k13a44_ok p)
+13	45	Cloud25Z25	duet (k13a45_ok p)
+13	46	Cloud25Z25	duet (k13a46_ok p)
+13	47	Cloud25Z25	duet (k13a47_ok p)
+14	14	Family25	duet (k14a14_ok p)
+14	15	Family25	duet (k14a15_ok p)
+14	16	Cloud22Z25	duet (k14a16_ok p)
+14	17	Cloud25Z25	duet (k14a17_ok p)
+14	18	Saturate25	duet (k14a18_ok p)
+14	19	Fold25	duet (k14a19_ok p)
+14	20	Cloud25Z25	duet (k14a20_ok p)
+14	21	Saturate25	duet (k14a21_ok p)
+14	22	Cloud25Z25	duet (k14a22_ok p)
+14	23	Cloud25Z25	duet (k14a23_ok p)
+14	24	Slots25	duet (k14a24_ok p)
+14	25	Saturate25	duet (k14a25_ok p)
+14	26	Flying25	duet (k14a26_ok p)
+14	27	Merge25	duet (k14a27_ok p)
+14	28	Flying25	duet (k14a28_ok p)
+14	29	Cloud25Z25	duet (k14a29_ok p)
+14	30	Cloud25Z25	duet (k14a30_ok p)
+14	31	Cloud21Z25	duet (k14a31_ok p)
+14	32	Cloud18Z25	duet (k14a32_ok p)
+14	33	Cloud25Z25	duet (k14a33_ok p)
+14	34	Cloud25Z25	duet (k14a34_ok p)
+14	35	Cloud25Z25	duet (k14a35_ok p)
+14	36	Cloud25Z25	duet (k14a36_ok p)
+14	37	Cloud25Z25	duet (k14a37_ok p)
+14	38	Cloud25Z25	duet (k14a38_ok p)
+14	39	Cloud25Z25	duet (k14a39_ok p)
+14	40	Cloud25Z25	duet (k14a40_ok p)
+14	41	Cloud25Z25	duet (k14a41_ok p)
+14	42	Cloud25Z25	duet (k14a42_ok p)
+14	43	Cloud25Z25	duet (k14a43_ok p)
+14	44	Cloud25Z25	duet (k14a44_ok p)
+14	45	Cloud25Z25	duet (k14a45_ok p)
+14	46	Cloud25Z25	duet (k14a46_ok p)
+14	47	Cloud25Z25	duet (k14a47_ok p)
+15	15	Family25	duet (k15a15_ok p)
+15	16	Cloud17Z25	duet (k15a16_ok p)
+15	17	Cloud21Z25	duet (k15a17_ok p)
+15	18	Cloud21Z25	duet (k15a18_ok p)
+15	19	Cloud20Z25	duet (k15a19_ok p)
+15	20	Cloud22Z25	duet (k15a20_ok p)
+15	21	Cloud22Z25	duet (k15a21_ok p)
+15	22	Cloud22Z25	duet (k15a22_ok p)
+15	23	Cloud21Z25	duet (k15a23_ok p)
+15	24	Cloud14Z25	duet (k15a24_ok p)
+15	25	Cloud22Z25	duet (k15a25_ok p)
+15	26	Cloud22Z25	duet (k15a26_ok p)
+15	27	Cloud22Z25	duet (k15a27_ok p)
+15	28	Cloud22Z25	duet (k15a28_ok p)
+15	29	Cloud22Z25	duet (k15a29_ok p)
+15	30	Cloud25Z25	duet (k15a30_ok p)
+15	31	Cloud21Z25	duet (k15a31_ok p)
+15	32	Cloud21Z25	duet (k15a32_ok p)
+15	33	Cloud25Z25	duet (k15a33_ok p)
+15	34	Cloud22Z25	duet (k15a34_ok p)
+15	35	Cloud22Z25	duet (k15a35_ok p)
+15	36	Cloud25Z25	duet (k15a36_ok p)
+15	37	Cloud22Z25	duet (k15a37_ok p)
+15	38	Cloud22Z25	duet (k15a38_ok p)
+15	39	Cloud22Z25	duet (k15a39_ok p)
+15	40	Cloud22Z25	duet (k15a40_ok p)
+15	41	Cloud22Z25	duet (k15a41_ok p)
+15	42	Cloud22Z25	duet (k15a42_ok p)
+15	43	Cloud22Z25	duet (k15a43_ok p)
+15	44	Cloud25Z25	duet (k15a44_ok p)
+15	45	Cloud25Z25	duet (k15a45_ok p)
+15	46	Cloud25Z25	duet (k15a46_ok p)
+15	47	Cloud22Z25	duet (k15a47_ok p)

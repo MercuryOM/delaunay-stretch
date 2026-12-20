@@ -1,20 +1,28 @@
-# A Lean-Verified Upper Bound on the Stretch Factor of Planar Delaunay Triangulations
+# The Exact Stretch Factor of Planar Euclidean Delaunay Triangulations
 
-MercuryOM · v2 · 20 December 2026
+**Solved in Lean 4. The optimal universal stretch factor is approximately 1.5934986018461814976. The proof characterizes it uniquely by an analytic system and establishes matching upper and lower bounds, including for points in general position.**
 
-For every mesh satisfying DT.Mesh, every pair of distinct sites admits an edge path of length at most 1.59349860184618149764 times its Euclidean distance. The Lean theorem DT.Fast24.explicit_upper has no remaining comparison hypotheses. Sharpness remains open in this release. The proposed exact result still requires a lower-bound certificate. OpenAI Codex and Google Gemini contributed substantially to the mathematics, code and writing. No external peer review is claimed.
+The exact supremum U satisfies the strict bounds
 
-## Inspect the proof
+    1.59349860184618149760 < U < 1.59349860184618149764
 
-- [Research note](v2/Upper-bound-v2.pdf)
-- [Definitions](v2/clean24/Main.lean) and [upper bound](v2/clean24/Upper24.lean)
-- [Build and replay instructions](v2/README.md)
-- [Download the full archive with the kernel export](https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v2) · SHA-256 `8877ebe243301e52c63c45eef7484efa38aa40a92d5ef51242f421fcec294f61`
+Every finite planar Euclidean Delaunay triangulation satisfies the bound U, including every legal choice of cocircular diagonals. For every smaller bound there are finite examples violating it. Even with no three collinear and no four cocircular sites, one fixed pair of endpoints suffices along a sequence of examples approaching U.
 
-The source tree omits the large JSONL export. For replay use the release asset. Review of the statement and its geometric interpretation is welcome.
+## Verify v3
 
-## Version history
+- [Proof and definition map](v3/REVIEW.md)
+- [Mesh and path definitions](v3/src/Main.lean) · [Shortest paths](v3/src/Ratios25.lean)
+- [Exact value and uniqueness](v3/src/Exact25.lean) · [General position](v3/src/Exact26.lean)
+- [Rebuild instructions](v3/README.md) · [Download v3](https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v3)
 
-The [v1 preprint](https://doi.org/10.5281/zenodo.25401596) and [v1 guide](README-v1.md) document the finite example and the proposed equality. Files outside v2/ are historical except for repository metadata. Use the v2 directory for current upper-bound verification.
+Archive SHA-256 `2ed6faf0253a900d3f5d51f7a3b400aecc03d8199a0697f6845874adaacf0c95`
+
+MercuryOM · v3 · 20 December 2026
+
+OpenAI Codex and Google Gemini contributed substantially to the mathematics, code and writing. This is a machine-checked preprint. Copyright 2026 MercuryOM. All rights reserved. Public access for reading and verification only.
+
+## Earlier versions
+
+[v2](README-v2.md) established the upper bound. [v1](README-v1.md) presented the conjecture and a finite lower bound. Previous versions remain available for comparison. The repository name is retained for link stability.
 
 Prior work includes [Mo, Cheng and Ding](https://arxiv.org/abs/2609.07979v6) and [Xia and Zhang](https://cccg.ca/proceedings/2011/papers/paper57.pdf). See [RIGHTS.txt](RIGHTS.txt).
