@@ -1,0 +1,4 @@
+'DT.Mixed22.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Mixed22.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Mixed22.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Mixed22.target {lag : ℕ} (m : 0 < lag) (lo : fixed.Compare lag) (c : CJ UOut) (s : BaseSwitch UOut fixed.X) : Target

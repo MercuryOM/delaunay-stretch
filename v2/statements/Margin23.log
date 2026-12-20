@@ -1,0 +1,3 @@
+'DT.Safe23.nominal' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Safe23.nominal {u z t : ℝ} (s : ℤ) (m : sign s) (a : u ∈ Domain) (b : z ∈ Domain) (c : t ∈ Domain) :
+  error u z t ≤ nom s u z t

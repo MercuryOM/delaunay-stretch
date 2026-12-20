@@ -1,0 +1,9 @@
+'DT.Fast24.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Fast24.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Fast24.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Fast24.explicit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Fast24.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Fast24.upper : Universal fixed.U
+DT.Fast24.upper_bound : ∃ U, 1.59349860184618149760 < U ∧ U < 1.59349860184618149764 ∧ Universal U
+DT.Fast24.explicit_upper : Universal 1.59349860184618149764
+DT.Fast24.target {lag : ℕ} (k : 0 < lag) (m : fixed.Compare lag) : Target

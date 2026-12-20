@@ -1,0 +1,20 @@
+'DT.Outer21.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Outer21.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Outer21.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Outer21.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Outer21.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Outer21.upper (p : Plan) (c : CJ UOut) (s : BaseSwitch UOut p.X)
+  (e : ∀ (x : ℝ → ℝ), Branch p.U p.X x → Inner p.U p.X x) : Universal p.U
+DT.Outer21.target {lag : ℕ} (h : 0 < lag) (lo : fixed.Compare lag) (c : CJ UOut) (s : BaseSwitch UOut fixed.X)
+  (e : ∀ (x : ℝ → ℝ), Branch fixed.U fixed.X x → Inner fixed.U fixed.X x) : Target
+structure DT.Outer21.Inner (U X : ℝ) (x : ℝ → ℝ) : Prop
+number of parameters: 3
+fields:
+  DT.Outer21.Inner.out : Exterior U (profile U x)
+  DT.Outer21.Inner.central : CentralTest U X x
+  DT.Outer21.Inner.mix : MixCheck U (profile U x)
+constructor:
+  DT.Outer21.Inner.mk {U X : ℝ} {x : ℝ → ℝ} (out : Exterior U (profile U x)) (central : CentralTest U X x)
+    (mix : MixCheck U (profile U x)) : Inner U X x
+def DT.Target : Prop :=
+∃ U, 1.59349860184618149760 < U ∧ U < 1.59349860184618149764 ∧ Sharp U

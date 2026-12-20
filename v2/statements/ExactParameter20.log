@@ -1,0 +1,9 @@
+'DT.Layer20.sign_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Layer20.sign_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Layer20.ideal_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Layer20.label_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Layer20.label_equality :
+  ∃ p,
+    p.U ∈ Ioo 1.59349860184618149760 1.59349860184618149764 ∧
+      (∀ (g b : ℝ), (g, b) ∈ Q → 0 ≤ M p.U p.s.x g b ∧ (M p.U p.s.x g b = 0 ↔ g = p.G ∧ b = p.B)) ∧
+        0 < dist (mirrorX p.E) p.E ∧ (p.L - -p.L) / dist (mirrorX p.E) p.E = p.U

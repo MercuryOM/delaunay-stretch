@@ -1,0 +1,7 @@
+'DT.Safe23.actual_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Safe23.cj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Safe23.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Safe23.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Safe23.cj : CJ UOut
+DT.Safe23.upper (base : BaseSwitch UOut fixed.X) : Universal fixed.U
+DT.Safe23.target {lag : ℕ} (h : 0 < lag) (lo : fixed.Compare lag) (base : BaseSwitch UOut fixed.X) : Target

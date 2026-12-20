@@ -1,12 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite the v1 research preprint and identify the certificate version used."
+message: "Please identify the verification release used."
 type: software
-title: "A candidate exact stretch factor for planar Delaunay triangulations: verification materials"
+title: "A Lean-Verified Upper Bound on the Stretch Factor of Planar Delaunay Triangulations"
 authors:
   - name: "MercuryOM"
-version: "1.0.0"
-keywords:
-  - computational geometry
-  - Delaunay triangulation
-  - stretch factor
-  - Lean
+version: "2.0.0"
+date-released: 2026-12-20
+url: "https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v2"

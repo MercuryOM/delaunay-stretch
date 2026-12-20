@@ -1,0 +1,1 @@
+'DT.Fast24.full' depends on axioms: [propext, Classical.choice, Quot.sound]
