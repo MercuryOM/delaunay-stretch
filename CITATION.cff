@@ -1,9 +1,8 @@
 cff-version: 1.2.0
 message: "Please identify the verification release used."
-type: software
-title: "The Exact Stretch Factor of Planar Euclidean Delaunay Triangulations"
+title: "The exact stretch factor of planar Delaunay triangulations"
 authors:
   - name: "MercuryOM"
-version: "3.0.0"
+version: "4.0.0"
 date-released: 2026-12-20
-url: "https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v3"
+url: "https://github.com/MercuryOM/delaunay-stretch-candidate/releases/tag/v4"
