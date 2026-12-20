@@ -1,11 +1,39 @@
 # The exact stretch factor of planar Delaunay triangulations
 
-[Read the paper](v4/Delaunay.pdf) · [v4 release](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4) · [Checksums](v4/SHA256SUMS) · [v3 notes](README-v3.md)
+**We determine the exact worst-case stretch factor of planar Euclidean Delaunay triangulations.** Its value is approximately **1.59349860184618149762**. The upper and lower bounds agree, including in general position. The exported proof of `DT.Paper.main` passed Lean 4 kernel replay.
 
-Research preprint by MercuryOM, not peer reviewed.
+[Read the 46-page paper](v4/Delaunay.pdf) · [Inspect the theorem](v4/proof/DelaunayGraph.lean#L293) · [Check the replay log](v4/proof/records/graph-kernel.log) · [Download v4](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4)
 
-The 46-page paper characterizes the sharp universal stretch bound (about 1.5934986018461814976) and proves the same supremum in general position. The v4 verification supplement builds on v3 and connects the paper to a standard graph formulation in Lean 4. The exported proof of DT.Paper.main passed local kernel replay.
+## The theorem
 
-Start with Delaunay.pdf. Delaunay-Submission.zip includes the paper, LaTeX and verification materials. Delaunay-Kernel.zip is optional for direct replay.
+For any finite set of points in the Euclidean plane, choose any legal Delaunay triangulation. Between every pair of distinct sites, the shortest path along its edges is at most **U** times the straight-line distance. Every smaller constant fails on some finite example.
 
-OpenAI Codex and Google Gemini contributed substantially to the mathematics, proof development, formalization, software and writing. See the paper for disclosure. All rights reserved, subject to third-party notices.
+The same supremum holds when no three sites are collinear and no four are cocircular. Even with two fixed terminals, a sequence of such triangulations approaches U.
+
+A [differential equation and a zero-minimum condition](v4/proof/Article.lean#L39) uniquely specify U within the stated interval. The decimal bounds are strict.
+
+```text
+1.59349860184618149760 < U < 1.59349860184618149764
+```
+
+## Verify the proof
+
+| Check | Evidence |
+|---|---|
+| Geometric definitions and shortest paths | [Mathlib graph formulation](v4/proof/DelaunayGraph.lean#L14) |
+| Exact statement and axiom dependencies | [DT.Paper.main](v4/proof/DelaunayGraph.log) · `propext`, `Classical.choice`, `Quot.sound` |
+| Source build | [649 base modules](v4/proof/records/base-build.tsv) and two interfaces, [Article](v4/proof/Article.lean) and [DelaunayGraph](v4/proof/DelaunayGraph.lean) |
+| Kernel replay | [Lean 4.38.0-rc1](v4/proof/records/BUILD.md) · [exit code 0](v4/proof/records/graph-kernel.status) |
+| Coverage | [All 584 local comparisons in the export](v4/proof/records/kernel-final-inspect.log) |
+
+For a source rebuild, download [Delaunay-Submission.zip](https://github.com/MercuryOM/delaunay-stretch/releases/download/v4/Delaunay-Submission.zip) and follow `verification/README.md`. The archive includes the article, LaTeX, Lean sources and an offline navigator. For direct replay, check the [SHA-256 digests](v4/SHA256SUMS), extract [Delaunay-Kernel.zip](https://github.com/MercuryOM/delaunay-stretch/releases/download/v4/Delaunay-Kernel.zip) and run the following with the [pinned checker](v4/proof/records/BUILD.md).
+
+```sh
+leanchecker-paranoid --from-export DelaunayGraph.jsonl
+```
+
+## Version history
+
+**v4** presents the proof in standard graph terminology and includes the manuscript and replay materials. [v3](README-v3.md) established the matching bounds in Lean. [v2](README-v2.md) documented the upper bound. [v1](README-v1.md) preserved the initial conjectured value and finite certificate. Early drafts and logs describe the state of the proof at that time.
+
+Research preprint by MercuryOM. The Lean kernel checks the formal statement. The manuscript has not been peer reviewed. OpenAI Codex and Google Gemini contributed substantially to the mathematics, formal proofs, software and writing. See the disclosure on page 31. All rights reserved, subject to third-party notices.

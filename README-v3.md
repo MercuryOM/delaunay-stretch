@@ -1,3 +1,5 @@
+> **Historical v3 notes.** [The complete result and Lean kernel verification are in v4.](README.md)
+
 # The Exact Stretch Factor of Planar Euclidean Delaunay Triangulations
 
 **Solved in Lean 4. The optimal universal stretch factor is approximately 1.5934986018461814976. The proof characterizes it uniquely by an analytic system and establishes matching upper and lower bounds, including for points in general position.**

@@ -1,3 +1,5 @@
+> **Historical v2 notes.** [The complete result and Lean kernel verification are in v4.](README.md)
+
 # A Lean-Verified Upper Bound on the Stretch Factor of Planar Delaunay Triangulations
 
 MercuryOM · v2 · 20 December 2026

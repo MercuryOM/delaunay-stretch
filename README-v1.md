@@ -1,3 +1,5 @@
+> **Historical v1 notes.** [The complete result and Lean kernel verification are in v4.](README.md)
+
 # A candidate exact stretch factor for planar Delaunay triangulations
 
 MercuryOM · v1 · 19 December 2026 · Research preprint

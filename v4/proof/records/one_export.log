@@ -1,0 +1,6 @@
+12:36:34 Single root export
+12:37:13 Exported 1300149034 b130e6aeca76a3cabef165fa662a09112b87922b8d2542864e11cde2b474eac7
+12:37:13 {'exporter': {'name': 'lean4export', 'version': '3.2.0'}, 'format': {'version': '3.2.0'}, 'lean': {'githash': '4b0b4e960f459d46bcc702df65fcda065cba602f', 'version': '4.38.0-rc1'}}
+12:37:58 Theorems 50417 axioms ['Classical.choice', 'Quot.sound', 'propext']
+12:37:58 Pair names 584 584 absent []
+12:37:58 Single-root export complete
