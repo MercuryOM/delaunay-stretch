@@ -4,6 +4,14 @@
 
 [Project page](https://mercuryom.github.io/delaunay-stretch/) · [Interactive example](https://mercuryom.github.io/delaunay-stretch/network.html) · [Read the 46-page paper](v4/Delaunay.pdf) · [Inspect the theorem](v4/proof/DelaunayGraph.lean#L293) · [Check the replay log](v4/proof/records/graph-kernel.log) · [Download v4](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4)
 
+## Finite nonattainment · v4.1
+
+**The first question in Section 10 is resolved.** Every individual ratio is strictly below U, even when the Delaunay triangulation is nonunique. Whether there is a uniform gap for each fixed number of sites is a separate question.
+
+[One-page addendum](v4.1/Nonattainment/Note.pdf) · [Proof and reproduction](v4.1/Nonattainment/README.md) · [Lean source](v4.1/Nonattainment/Nonattainment.lean) · [Incremental replay](v4.1/Nonattainment/Verification.log) · [Zenodo v4.1](https://doi.org/10.5281/zenodo.25481249)
+
+The v4 paper and original kernel stream remain unchanged. The extension was checked locally against the v4 imports. OpenAI Codex developed the additional argument, code and text. No external peer review.
+
 ## The theorem
 
 For any finite set of points in the Euclidean plane, choose any legal Delaunay triangulation. Between every pair of distinct sites, the shortest path along its edges is at most **U** times the straight-line distance. Every smaller constant fails on some finite example.

@@ -1,0 +1,40 @@
+% Replaces the last paragraph of Section 10. The earlier disclaimer
+% after Theorem 1.1 can then be replaced by a reference to this corollary.
+\begin{corollary}[Nonattainment]\label{cor:nonattainment}
+For every finite planar Euclidean Delaunay triangulation $\T$ and every
+pair of distinct sites $p,q$,
+\[
+                 d_{\T}(p,q)<U|p-q|.
+\]
+In particular, the supremum in Theorem~\ref{thm:main} is not a maximum.
+\end{corollary}
+\begin{proof}
+First, the price $P$ of the original crossing run of span $D$ satisfies
+$P\le UD$, even when successive circumcenters coincide. Indeed, a strict
+excess would survive the reduction in the proof of
+Lemma~\ref{lem:transfer}, giving a violating strict run, possibly of
+different span. Starting with a strict violation of minimum disk count,
+the arguments of Proposition~\ref{prop:balance} and
+Theorem~\ref{thm:sat} give a balanced saturated violation. But for this run
+the local tests of Sections~\ref{sec:potential} and~\ref{sec:switch}
+hold, so Lemma~\ref{lem:account} rules out a strict excess. This
+argument bounds the arc price itself.
+
+Suppose the claim fails and choose a failing pair of least distance in
+the given mesh. An edge is impossible since $U>1$. A site in the open
+segment would split it into two shorter segments whose strict bounds
+add, also impossible. Thus maximality gives a crossed edge. Use the
+triangles of the given mesh as in Lemma~\ref{lem:transfer}.
+
+The first crossed edge is opposite $p$ in the initial triangle.
+Its endpoints lie strictly on opposite sides of the query line, so each
+of the two first arcs starts at $p$ and ends at a different site on a
+circle of positive radius. Replacing either arc by the corresponding
+triangle edge strictly saves length since
+$2r\sin(\theta/2)<r\theta$ for $r>0$ and $0<\theta\le 2\pi$.
+Choose a forward route realizing $P$ in~\eqref{eq:advance}. It uses one
+of these arcs, even if it crosses the first gate immediately afterwards.
+Every later rail can be replaced by its chord or a zero step, and each
+transverse crossing is already a mesh edge. The resulting walk has length
+strictly less than $P\le U|p-q|$, a contradiction.
+\end{proof}

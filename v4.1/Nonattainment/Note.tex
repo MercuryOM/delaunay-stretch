@@ -1,0 +1,57 @@
+% Standalone reading copy. Corollary.tex is also a direct v4 insertion.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,top=25mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{1.35em}
+\setlength{\emergencystretch}{2em}
+\definecolor{deep}{RGB}{21,69,84}
+\newcommand{\T}{\mathcal T}
+\newtheorem*{corollary}{Corollary}
+% Printed reference numbers in the v4 manuscript.
+\makeatletter
+\newcommand{\vfour}[2]{\@namedef{r@#1}{{#2}{}{}{}{}}}
+\vfour{thm:main}{1.1}
+\vfour{lem:transfer}{3.1}
+\vfour{prop:balance}{3.4}
+\vfour{thm:sat}{4.1}
+\vfour{sec:potential}{5}
+\vfour{sec:switch}{6}
+\vfour{lem:account}{5.1}
+\vfour{eq:advance}{3.2}
+\makeatother
+\begin{document}
+\noindent{\small\sffamily\color{deep} COMPUTATIONAL GEOMETRY\hfill SUPPLEMENT TO SECTION 10}\par
+\smallskip
+\noindent{\color{deep}\rule{\linewidth}{0.8pt}}\par
+\vspace{8pt}
+{\LARGE\bfseries\noindent The sharp Delaunay bound is never attained\par}
+\medskip
+\noindent\emph{The exact stretch factor of planar Delaunay triangulations}, v4\par
+\medskip
+\noindent
+Here $U$ is the unique solution of the zero-minimum problem in Definition~2.1.
+The triangulation may use any legal resolution of cocircularities.
+References in the proof are to v4.
+\medskip
+\input{Corollary.tex}
+\smallskip
+\noindent\textbf{Scope.}
+The approximating sequence in Theorem~1.1 therefore tends to $U$ strictly
+from below. No uniform separation for a prescribed number of sites is claimed.
+
+\vfill
+\noindent{\color{deep}\rule{\linewidth}{0.5pt}}\par
+\smallskip
+{\small
+\noindent\textbf{Formal verification.} The file \texttt{Nonattainment.lean} imports
+\texttt{DelaunayGraph}. In the namespace \texttt{DT.Nonattainment},
+\texttt{measured\_price\_le} bounds the untrimmed arc price and
+\texttt{crossed\_discount} proves the strict geometric saving.
+The conclusion \texttt{supremum\_not\_attained} refers directly to the supremum of
+the v4 ratio set and has no hypotheses.\par
+\medskip
+\noindent\emph{Local research note.} OpenAI Codex developed this proof, Lean supplement and text.
+}
+\end{document}

@@ -1,0 +1,25 @@
+Lean (version 4.38.0-rc1, x86_64-w64-windows-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+v4 archive, 649 source records and two interface sources matched.
+Nonattainment.lean SHA-256 47d773201f199a6a2520d6e2a7dc7f2da8dce4380f49cf903232b7040c9cc3d0
+'DT.Nonattainment.local_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.measured_price_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.crossed_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.strict_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.strict_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.supremum_not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Nonattainment.strict_ratio {U : ℝ} (e : Article.ZeroMinimum U) {S : Finset Plane} {G : SimpleGraph Plane}
+  (d : Delaunay S G) {x y : Plane} (hx : x ∈ S) (hy : y ∈ S) (hne : x ≠ y) : pathDist G x y / dist x y < U
+DT.Nonattainment.supremum_not_attained : sSup (ratios fun x => True) ∉ ratios fun x => True
+
+Audit.lean SHA-256 8f99e722e0cf0ed95941656eff97e579636957734cac5e831a05ce95b3e3e687
+Replayed 13 fresh declarations over the v4 imports. No new axioms.
+DT.Nonattainment.measured_price_le: 56457 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+No mesh, route, graph distance or universal stretch bound in the price proof.
+DT.Nonattainment.crossed_discount: 20134 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+Geometric discount does not depend on the analytic condition or the price bound.
+DT.Nonattainment.strict_ratio: 57054 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+DT.Nonattainment.supremum_not_attained: 69042 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+Price, strict discount, and graph dependency checks passed.
+
+All checks passed.
