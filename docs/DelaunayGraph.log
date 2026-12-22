@@ -1,0 +1,20 @@
+'DT.Paper.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Paper.main :
+  (∀ (S : Finset Plane), ∃ G, Delaunay S G) ∧
+    (∀ (S : Finset Plane), General S → ∃! G, Delaunay S G) ∧
+      (∀ (S : Finset Plane) (G : SimpleGraph Plane),
+          General S → Delaunay S G → ∀ (x y : Plane), G.Adj x y ↔ x ∈ S ∧ y ∈ S ∧ x ≠ y ∧ OnEmptyCircle S x y) ∧
+        (∀ (S : Finset Plane) (G : SimpleGraph Plane),
+            Delaunay S G → ∀ x ∈ S, ∀ y ∈ S, x ≠ y → IsLeast (lengths G x y) (pathDist G x y)) ∧
+          (∃! u, Article.ZeroMinimum u) ∧
+            ∀ (u : ℝ),
+              Article.ZeroMinimum u →
+                1.59349860184618149760 < u ∧
+                  u < 1.59349860184618149764 ∧
+                    IsLUB (ratios fun x => True) u ∧
+                      IsLUB (ratios General) u ∧
+                        (∀ (v : ℝ), v ∈ upperBounds (ratios fun x => True) ↔ u ≤ v) ∧
+                          ∃ a b S G,
+                            a ≠ b ∧
+                              (∀ (n : ℕ), General (S n) ∧ Delaunay (S n) (G n) ∧ a ∈ S n ∧ b ∈ S n) ∧
+                                Tendsto (fun n => pathDist (G n) a b / dist a b) atTop (𝓝 u)

@@ -1,0 +1,19 @@
+'DT.Article.angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Article.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Article.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Article.unique_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Article.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Article.main :
+  (∃! u, ZeroMinimum u) ∧
+    ∀ (u : ℝ),
+      ZeroMinimum u →
+        1.59349860184618149760 < u ∧
+          u < 1.59349860184618149764 ∧
+            (∀ (v : ℝ), Universal v ↔ u ≤ v) ∧
+              IsLUB Ratios u ∧
+                IsLUB GP26.RatiosGP u ∧
+                  ∃ a b T w,
+                    a ≠ b ∧
+                      (∀ (n : ℕ),
+                          GP26.General (T n).sites ∧ a ∈ (T n).sites ∧ b ∈ (T n).sites ∧ Shortest (T n) a b (w n)) ∧
+                        Tendsto (fun n => w n / dist a b) atTop (𝓝 u)

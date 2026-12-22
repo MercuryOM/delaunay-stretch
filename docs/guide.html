@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Delaunay Proof Atlas · Review guide</title>
+<style>body{font:14px/1.52 Arial;color:#16383b;margin:0}h1,h2{font:normal 35px/1.13 Georgia;margin:19px 0 10px}h2{font-size:22px}p{margin:7px 0}a,small{color:#04675c}small{font:bold 12px monospace;letter-spacing:1px}code{font:13px Consolas;overflow-wrap:anywhere}hr{border:0;border-bottom:1px solid #a1b4b1;margin:16px 0}.eq{background:#edf5f1;text-align:center;font:20px Georgia;padding:12px}</style>
+<small>MERCURYOM　 /　 RESEARCH PREPRINT　 /　 V4　 /　 REVIEW GUIDE</small>
+<h1>The exact stretch factor of planar Delaunay triangulations</h1>
+<p><a href="https://mercuryom.github.io/delaunay-stretch/Delaunay.pdf">Paper</a>　·　<a href="https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4">Lean sources and proof archive</a>　·　<a href="https://doi.org/10.5281/zenodo.25453688">DOI 10.5281/zenodo.25453688</a></p>
+<hr><h2>1　Check the statement first</h2>
+<p>For each distinct pair of sites in a finite planar Delaunay triangulation, divide shortest edge-path length by Euclidean distance. The manuscript identifies the supremum over all such ratios with a unique scalar U. The same value holds in general position.</p>
+<p class="eq">1.59349860184618149760 &lt; U &lt; 1.59349860184618149764</p>
+<p>Compare Theorem 1.1 (p. 1) with <a href="https://github.com/MercuryOM/delaunay-stretch/blob/d98b310729ba74821981d3b49e15565f73755720/v4/proof/DelaunayGraph.lean#L293">DT.Paper.main</a>. Check lines 13–44 for straight-line maximality and open-disk witnesses. In a tie, the bound covers each legal triangulation. Definition 2.1 (p. 3) specifies U exactly. Compare it with <a href="https://github.com/MercuryOM/delaunay-stretch/blob/d98b310729ba74821981d3b49e15565f73755720/v4/proof/Article.lean#L39">DT.Article.ZeroMinimum</a>.</p>
+<h2>2　Follow selected paper keys</h2>
+<p><b>Upper bound · pp. 5–19.</b> Trace a violating mesh to a disk chain (D2). Check how variation excludes slack gates (C4). Compare the potential during a run (P5) and at a change of side (W5). Which reductions require extremality?</p>
+<p><b>Lower bound · pp. 19–29.</b> Follow the calibrated tracks and repeated switch (L1, L2). Check the guards against exterior shortcuts (G7) and how first passages control accumulated short-edge errors (F6, F8). The terminals stay fixed while the sites vary.</p>
+<h2>3　Separate the kinds of evidence</h2>
+<p>The paper index begins on p. 44. The archive contains map.tsv and the project-only reference trace flow.tsv. From the extracted verification directory use <code>python -B -X utf8 review.py audit</code> for the archive checks. Follow <a href="https://github.com/MercuryOM/delaunay-stretch/blob/d98b310729ba74821981d3b49e15565f73755720/v4/proof/records/BUILD.md">BUILD.md</a> for kernel replay and the pinned Lean version.</p>
+<p>The kernel accepted the supplied graph export in the recorded run. The replays share one kernel. This does not verify the correspondence of the mathematical prose or constitute external peer review. The <a href="https://doi.org/10.5281/zenodo.25481249">v4.1 nonattainment supplement</a> is separate.</p>
+<hr><p>OpenAI Codex and Google Gemini contributed substantially to the mathematics, formalization, software and writing. Disclosure on p. 31. Review guide prepared with AI assistance.</p></html>
+

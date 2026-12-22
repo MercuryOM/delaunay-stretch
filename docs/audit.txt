@@ -1,0 +1,13 @@
+Proof Atlas / supplement review
+Heuristic source scan of 651 Lean modules. Excluding comments and string literals, found 0 token hits for sorry, admit, sorryAx, axiom or native_decide.
+This scanner is not a Lean parser. The authoritative evidence here is the archived root axiom report, not absence of lexical hits.
+
+
+Paper correspondence sampled at Theorem 1.1 and Definition 2.1 against DT.Paper.main and DT.Article.ZeroMinimum.
+Both bounds, both suprema, the fixed terminal quantifier order and strict enclosure agree at this level.
+Check maximality, ties, the auxiliary graph-to-mesh equivalence and the translation of the ODE independently.
+The atlas does not attest to the entire proof or to an independent implementation replay.
+v4.1 is outside this v4 export. A live DOI link is not part of the formal dependency graph.
+The network is a separate finite witness. Its route cannot prove the limit.
+Source ranges come from the archived trace. Generated declarations can share ranges or lack them.
+References to libraries are outside the project-only trace. Read the pinned sources for those.

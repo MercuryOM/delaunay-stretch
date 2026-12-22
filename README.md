@@ -2,7 +2,20 @@
 
 **We determine the exact worst-case stretch factor of planar Euclidean Delaunay triangulations.** Its value is approximately **1.59349860184618149762**. The upper and lower bounds agree, including in general position. The exported proof of `DT.Paper.main` passed Lean 4 kernel replay.
 
-[Project page](https://mercuryom.github.io/delaunay-stretch/) · [Interactive example](https://mercuryom.github.io/delaunay-stretch/network.html) · [Read the 46-page paper](v4/Delaunay.pdf) · [Inspect the theorem](v4/proof/DelaunayGraph.lean#L293) · [Check the replay log](v4/proof/records/graph-kernel.log) · [Download v4](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4)
+[Interactive Proof Atlas](https://mercuryom.github.io/delaunay-stretch/) · [Interactive example](https://mercuryom.github.io/delaunay-stretch/network.html) · [Read the 46-page paper](v4/Delaunay.pdf) · [Inspect the theorem](v4/proof/DelaunayGraph.lean#L293) · [Check the replay log](v4/proof/records/graph-kernel.log) · [Download v4](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4)
+
+## Proof Atlas · visual guide
+
+The **stretch factor** of a Euclidean Delaunay triangulation is also called its **spanning ratio** or **geometric dilation**. For each pair of sites, compare the shortest path along edges with the straight-line distance. We ask for the sharp bound across all finite planar point sets and all legal triangulations, including cocircular ties.
+
+- [Proof overview](https://mercuryom.github.io/delaunay-stretch/) · [Nine geometric animations](https://mercuryom.github.io/delaunay-stretch/#tour/1) · [One-page review guide](https://mercuryom.github.io/delaunay-stretch/Review-guide.pdf)
+- [Explore the Lean dependency graph](https://mercuryom.github.io/delaunay-stretch/#lean/DT.Paper.main) · [Audit the formal statement](https://mercuryom.github.io/delaunay-stretch/#audit) · [Preprint and addendum on Zenodo](https://doi.org/10.5281/zenodo.25481249)
+
+The v4 paper proves matching bounds using a disk-chain potential and a calibrated limiting construction. The visual guide illustrates the proof. The formal trace records actual Lean references. This research preprint has not been peer reviewed.
+
+**Keywords** · Delaunay triangulation, Euclidean Delaunay graph, geometric spanners, stretch factor, spanning ratio, dilation, computational geometry, Lean 4, Mathlib.
+
+**中文摘要**　二维欧氏德劳内三角剖分（Delaunay triangulation）的精确伸展因子，也称伸缩因子或绕行率，约为 1.59349860184618。预印本给出匹配的上下界、Lean 4 形式化证明和内核重放材料。交互式证明图谱按上界与下界两条路径讲解主要思路。
 
 ## Finite nonattainment · v4.1
 

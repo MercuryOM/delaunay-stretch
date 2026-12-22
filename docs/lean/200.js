@@ -1,0 +1,1 @@
+window.sources[200]="import Net23\nopen DT.Lanes23 DT.Safe23\nset_option maxHeartbeats 30000000\nset_option maxRecDepth 65536\nset_option exponentiation.threshold 1000000\nset_option shiftLeft.threshold 1000000\ntheorem DT.Safe23.corr_neg : packed (-1) negIn = true := by rfl\n#print axioms DT.Safe23.corr_neg\n\n"

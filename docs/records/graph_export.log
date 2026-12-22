@@ -1,0 +1,7 @@
+12:50:33 Single root export
+12:51:20 Exported 1304301998 4dcdc928be78ddfc04c64c252ff4f31522bfa47ffc155a6d8d82bf7e796d5d72
+12:51:20 {'exporter': {'name': 'lean4export', 'version': '3.2.0'}, 'format': {'version': '3.2.0'}, 'lean': {'githash': '4b0b4e960f459d46bcc702df65fcda065cba602f', 'version': '4.38.0-rc1'}}
+12:51:53 Theorems 50782 axioms ['Classical.choice', 'Quot.sound', 'propext']
+12:51:53 Pair names 584 584 absent []
+12:51:53 Single-root export complete, replay starting
+13:40:50 Kernel status 0

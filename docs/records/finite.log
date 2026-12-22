@@ -1,0 +1,13 @@
+Vertices 104949 triangles 183658 hull vertices 26238 edges 288606
+Strict interior-edge incircle tests 262368
+Terminals 49345 98689 indices start at zero
+Edges in the upper certificate 8544
+Label difference 33819710694324236176232841036083405106535870969126671590081274257494818
+Path length strictly below 33819710694324236176232841036083405106535870969126671590081274257503362
+Squared terminal distance 450439492426944730273000880385990627796437264000000000000495399997905489326173230223359996055404125440000000000000000000053358472389779361792
+1.5934984961922005 < shortest-path ratio < 1.5934984961922006
+Loaded 104949 sites and 8545 route vertices. Viewer size 410209 bytes.
+Lean (version 4.38.0-rc1, x86_64-w64-windows-gnu, commit 4b0b4e960f459d46bcc702df65fcda065cba602f, Release)
+'DelaunayExample.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelaunayExample.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Finite example checked. Its arithmetic lemma is separate from the main export.
