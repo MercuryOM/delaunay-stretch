@@ -1,4 +1,4 @@
-> **Historical v3 notes.** [The complete result and Lean kernel verification are in v4.](README.md)
+> **Historical v3 notes.** [The complete result and Lean kernel verification are in v4.](../README.md)
 
 # The Exact Stretch Factor of Planar Euclidean Delaunay Triangulations
 
@@ -12,10 +12,10 @@ Every finite planar Euclidean Delaunay triangulation satisfies the bound U, incl
 
 ## Verify v3
 
-- [Proof and definition map](v3/REVIEW.md)
-- [Mesh and path definitions](v3/src/Main.lean) · [Shortest paths](v3/src/Ratios25.lean)
-- [Exact value and uniqueness](v3/src/Exact25.lean) · [General position](v3/src/Exact26.lean)
-- [Rebuild instructions](v3/README.md) · [Download v3](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v3)
+- [Proof and definition map](../v3/REVIEW.md)
+- [Mesh and path definitions](../v3/src/Main.lean) · [Shortest paths](../v3/src/Ratios25.lean)
+- [Exact value and uniqueness](../v3/src/Exact25.lean) · [General position](../v3/src/Exact26.lean)
+- [Rebuild instructions](../v3/README.md) · [Download v3](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v3)
 
 Archive SHA-256 `2ed6faf0253a900d3f5d51f7a3b400aecc03d8199a0697f6845874adaacf0c95`
 
@@ -27,4 +27,4 @@ OpenAI Codex and Google Gemini contributed substantially to the mathematics, cod
 
 [v2](README-v2.md) established the upper bound. [v1](README-v1.md) presented the conjecture and a finite lower bound. Previous versions remain available for comparison. The repository name is retained for link stability.
 
-Prior work includes [Mo, Cheng and Ding](https://arxiv.org/abs/2609.07979v6) and [Xia and Zhang](https://cccg.ca/proceedings/2011/papers/paper57.pdf). See [RIGHTS.txt](RIGHTS.txt).
+Prior work includes [Mo, Cheng and Ding](https://arxiv.org/abs/2609.07979v6) and [Xia and Zhang](https://cccg.ca/proceedings/2011/papers/paper57.pdf). See [RIGHTS.txt](../RIGHTS.txt).

@@ -1,4 +1,4 @@
-> **Historical v1 notes.** [The complete result and Lean kernel verification are in v4.](README.md)
+> **Historical v1 notes.** [The complete result and Lean kernel verification are in v4.](../README.md)
 
 # A candidate exact stretch factor for planar Delaunay triangulations
 
@@ -51,7 +51,7 @@ For the 50 main modules use Lean 4.38.0-rc1 and a matching project with Mathlib 
 python -B Lean05/verify.py analytic /path/to/lean
 ```
 
-The main verifier uses a fresh temporary build directory. See [replay logs](logs/) and SHA256SUMS. A manifest checks file integrity relative to the supplied list. It does not authenticate the author.
+The main verifier uses a fresh temporary build directory. See [replay logs](logs/) and [the checksum list](../SHA256SUMS). A manifest checks file integrity relative to the supplied list. It does not authenticate the author.
 
 ## Attribution and review
 
