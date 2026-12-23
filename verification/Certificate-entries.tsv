@@ -1,0 +1,106 @@
+certificate	key	claim	declaration	kind	module	line	end_line	in_export_inventory
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.family_exists	theorem	Family19	25	34	yes
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.Central.tube	theorem	Family19	35	36	yes
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.Central.jet	theorem	Family19	48	56	yes
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.Central.unique	theorem	RoundCore19	12	21	yes
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.path_joint	theorem	Depend19	34	63	yes
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.jointM	theorem	Valley19	30	54	yes
+3.2	A1	Trajectory, uniqueness and continuous dependence	DT.Path19.value_cts	theorem	Valley19	57	76	yes
+3.2	A2	Contact box and stationary point	DT.Path19.Central.root	theorem	Minimum19	11	33	yes
+3.2	A2	Contact box and stationary point	DT.Path19.valley_taylor	theorem	Minimum19	40	65	yes
+3.2	A2	Contact box and stationary point	DT.Anchored19.root_table_existsUnique_and_tight	theorem	Anchored19	3686	4152	yes
+3.2	A2	Contact box and stationary point	DT.Path19.hess_bound	theorem	Quadratic19	34	37	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Layer20.sign_left	theorem	ExactParameter20	13	31	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Layer20.sign_right	theorem	ExactParameter20	32	50	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Lean20J.chain_bracket_sound	theorem	Lean20J	1937	2055	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Lean20J.ulo_xH_xG_tight	theorem	Lean20J	2357	2404	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Lean20J.uhi_xH_xG_tight	theorem	Lean20J	2635	2682	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Lean20I.left_sign_of_j26	theorem	Lean20I	1431	1434	yes
+3.2	A3	Endpoint enclosures and strict signs	DT.Lean20I.right_sign_of_j26	theorem	Lean20I	1436	1439	yes
+6.2	P2	Analytic profile and its tangent	DT.Path19.b0_tangent_dom_of_odeK0	theorem	Lean19G	492	501	yes
+6.2	P2	Analytic profile and its tangent	DT.Anchored19.ode_x_tight_enclosure_from_barrier	theorem	Anchored19	2726	2772	yes
+6.2	P2	Analytic profile and its tangent	DT.CurveH.prop1_F_0_mono_on_I	theorem	Curve19H	324	342	yes
+6.3	P3	Polynomial, minimum and seams	DT.Lean17J.Dmin_attained	theorem	Lean17J	261	266	yes
+6.3	P3	Polynomial, minimum and seams	DT.Lean17J.K_pw_eq_B_at_right_angle	theorem	Lean17J	1581	1588	yes
+6.3	P3	Polynomial, minimum and seams	DT.Lean17J.K_pw_eq_B_on_yLo_seam	theorem	Lean17J	1662	1674	yes
+6.3	P3	Polynomial, minimum and seams	DT.Lean17J.K_pw_theta_jump_nonpos	theorem	Lean17J	1679	1696	yes
+6.3	P4	Derivative of the outer profile	DT.Safe23.cj	theorem	Joined23	14	14	yes
+6.3	P4	Derivative of the outer profile	DT.Safe23.actual_nonneg	theorem	Joined23	10	12	yes
+6.3	P4	Derivative of the outer profile	DT.Path19.pathF_B_mono_of_CJ_on_Ioo	theorem	Lean19I	422	434	yes
+6.3	P4	Derivative of the outer profile	DT.Lanes23.apply_check	theorem	Checks23	27	41	yes
+7.1	W1	Reduction of a change of side	DT.Path19.acute	theorem	Switch19	18	44	yes
+7.1	W1	Reduction of a change of side	DT.Path19.mirror_touch	theorem	Switch19	46	55	yes
+7.1	W1	Reduction of a change of side	DT.Path19.contact_main	theorem	Switch19	76	92	yes
+7.1	W1	Reduction of a change of side	DT.Path19.acute_both_curves_bundle	theorem	Lean19E	159	180	yes
+7.1	W1	Reduction of a change of side	DT.Path19.obtuse_switch_FK	theorem	Lean19F	560	573	yes
+7.1	W2	Polynomial comparison and separators	DT.Fast24.base	theorem	Upper24	35	43	yes
+7.1	W2	Polynomial comparison and separators	DT.Fast24.both_sides	theorem	Dual24	79	88	yes
+7.1	W2	Polynomial comparison and separators	DT.Fast24.full	theorem	Stage24	67	74	yes
+7.1	W2	Polynomial comparison and separators	DT.Lean24C.tiny_switch	theorem	Lean24C	223	408	yes
+7.1	W2	Polynomial comparison and separators	DT.Fast24.first_piece	theorem	First24	14	47	yes
+7.1	W2	Polynomial comparison and separators	DT.Fast24.middle	theorem	Middle24	123	123	yes
+7.1	W3	Ratio bound, mixed cases and local minimum	DT.Mixed22.mix	theorem	Mixed22	66	104	yes
+7.1	W3	Ratio bound, mixed cases and local minimum	DT.Mixed22.from_zone	theorem	Mixed22	47	64	yes
+7.1	W3	Ratio bound, mixed cases and local minimum	DT.Half22.rational_bound	theorem	Ratio22	83	109	yes
+7.1	W3	Ratio bound, mixed cases and local minimum	DT.Half22.pocket_subset	theorem	Hole22	39	56	yes
+7.1	W3	Ratio bound, mixed cases and local minimum	DT.Half22.exterior	theorem	Exterior22	187	187	yes
+7.1	W3	Ratio bound, mixed cases and local minimum	DT.Path19.acute_mixed_K_pw_le	theorem	Lean19D	304	334	yes
+7.1	W4	The central window	DT.Central22.central	theorem	Central22	18	18	yes
+7.1	W4	The central window	DT.Central22.all_tests	theorem	Central22	13	13	yes
+7.1	W4	The central window	DT.Path19.prop_threeZ	theorem	Trace21	64	81	yes
+7.1	W4	The central window	DT.Path19.prop3Phi_nonpos_of_split	theorem	Lean19M	731	747	yes
+7.1	W4	The central window	DelaunayLean.ExactUpper.obtuse_central_window	theorem	DelaunayLean.ExactUpper	250	287	yes
+9.1	G1	Geometry of the first pieces	DT.Layer20.Plan.geometry	theorem	Geometry21	26	46	yes
+9.1	G1	Geometry of the first pieces	DT.Radial21.realized	theorem	Centers21	42	53	yes
+9.1	G1	Geometry of the first pieces	DT.Radial21.layout	theorem	Centers21	54	54	yes
+9.1	G1	Geometry of the first pieces	DT.Layer20.Plan.mirror_clear	theorem	Layout20	53	65	yes
+9.1	G2	Empty disks and distinct boundary sets	DT.GP26.separated	theorem	Separate26	48	55	yes
+9.1	G2	Empty disks and distinct boundary sets	DT.GP26.unique_index	theorem	Separate26	13	29	yes
+9.1	G2	Empty disks and distinct boundary sets	DT.GP26.no_terminals	theorem	Separate26	31	46	yes
+9.1	G2	Empty disks and distinct boundary sets	DT.RealConfigJointData.global_empty_all	theorem	R12K	1123	1163	yes
+9.1	G2	Empty disks and distinct boundary sets	DT.GP26.no_lag	theorem	Split26	83	97	yes
+9.1	T1	Enclosures for the track coordinates	DT.Radial21.approximation	theorem	Tracked21	54	61	yes
+9.1	T1	Enclosures for the track coordinates	DT.Radial21.frame_ok	theorem	Frames21	30	39	yes
+9.1	T1	Enclosures for the track coordinates	DT.Radial21.labels	theorem	Frames21	71	82	yes
+9.1	T1	Enclosures for the track coordinates	DT.Radial21.center	theorem	Frames21	84	89	yes
+9.1	T1	Enclosures for the track coordinates	DT.Radial21.Gok	theorem	Centers21	35	36	yes
+9.1	T1	Enclosures for the track coordinates	DT.Radial21.Hok	theorem	Centers21	37	38	yes
+9.4	G6	Comparison sets and the two exceptions	DT.Tiles25.nodeD	theorem	Hinge25	17	17	yes
+9.4	G6	Comparison sets and the two exceptions	DT.Tiles25.duet	theorem	Hinge25	18	22	yes
+9.4	G6	Comparison sets and the two exceptions	DT.Tiles25.nodeL	theorem	Fold25	50	50	yes
+9.4	G6	Comparison sets and the two exceptions	DT.Lean23J.tiles_rep_transfer_pool	theorem	Lean23J	159	163	yes
+9.4	G6	Comparison sets and the two exceptions	DT.Lean24M.headPart	definition	Lean24M	208	216	yes
+9.4	G6	Comparison sets and the two exceptions	DT.Lean24M.unitPart	definition	Lean24M	222	230	yes
+9.4	G7	Coverage of the 584 comparisons	DT.Tiles25.complete	theorem	Joined25	148	162	yes
+9.4	G7	Coverage of the 584 comparisons	DT.Tiles25.all_pairs	theorem	Joined25	164	164	yes
+9.4	G7	Coverage of the 584 comparisons	DT.Lean24M.SplitCompare1.toCompareOne	theorem	Lean24M	568	575	yes
+9.4	G7	Coverage of the 584 comparisons	DT.Layer20.Plan.comparisons	theorem	Round21	27	28	yes
+9.4	T2	Differences at close parameters	DT.Tiles25.factor_ok	theorem	Drift25	20	25	yes
+9.4	T2	Differences at close parameters	DT.Tiles25.variation	theorem	Drift25	41	64	yes
+9.4	T2	Differences at close parameters	DT.Tiles25.precise_ok	theorem	Precise25	46	74	yes
+9.4	T3	Subdivision and coverage of a pair	DT.Tiles25.done	theorem	Test25	49	75	yes
+9.4	T3	Subdivision and coverage of a pair	DT.Tiles25.win	theorem	Test25	79	83	yes
+9.4	T3	Subdivision and coverage of a pair	DT.Tiles25.children	theorem	Cell25	95	100	yes
+9.4	T3	Subdivision and coverage of a pair	DT.Tiles25.root_set	theorem	Cell25	93	94	yes
+9.4	T3	Subdivision and coverage of a pair	DT.Tiles25.total	theorem	Sail25	54	55	yes
+9.4	T4	Distance and support exclusion	DT.Tiles25.Admit.excludes	theorem	Wind25	83	106	yes
+9.4	T4	Distance and support exclusion	DT.Tiles25.wind_neighbor	theorem	Wind25	34	38	yes
+9.4	T4	Distance and support exclusion	DT.support_tangent	theorem	Tangent	14	23	yes
+9.4	T4	Distance and support exclusion	DT.Tiles25.gap_ok	theorem	Span25	72	79	yes
+9.4	T4	Distance and support exclusion	DT.Tiles25.Admit.middle	theorem	Triple25	12	31	yes
+9.4	T4	Distance and support exclusion	DT.Tiles25.inc_by_dot	theorem	Block25	23	27	yes
+9.4	T5	Joint limits on a track and a ray	DT.Tiles25.trap	theorem	Orbit25	51	64	yes
+9.4	T5	Joint limits on a track and a ray	DT.Tiles25.LockCone.ratio	theorem	Orbit25	74	119	yes
+9.4	T5	Joint limits on a track and a ray	DT.Tiles25.GapCone.metric	theorem	Orbit25	28	39	yes
+9.4	T5	Joint limits on a track and a ray	DT.Tiles25.average	theorem	Stamp25	72	83	yes
+9.4	T5	Joint limits on a track and a ray	DT.Tiles25.caught	theorem	Brace25	35	82	yes
+9.4	T5	Joint limits on a track and a ray	DT.Tiles25.k02a03_ok	theorem	Edge2R3M25	24	32	yes
+9.4	T6	Two curves at a common corner	DT.Lean25L.wide_wedge	theorem	Lean25L	82	104	yes
+9.4	T6	Two curves at a common corner	DT.Lean25L.lower_turn_near_four_of_ray	theorem	Lean25L	808	945	yes
+9.4	T6	Two curves at a common corner	DT.Lean25L.tiles_rep1_lower_turn_near_K	theorem	Lean25L	1118	1139	yes
+9.4	T6	Two curves at a common corner	DT.Lean25L.tiles_rep_lower_turn_near_pool	theorem	Lean25L	1142	1161	yes
+9.4	T6	Two curves at a common corner	DT.Tiles25.hook0	theorem	Hinge25	63	64	yes
+9.4	T6	Two curves at a common corner	DT.Tiles25.hook1	theorem	Hinge25	65	66	yes
+9.4	T6	Two curves at a common corner	DT.Tiles25.seam_done	theorem	Hinge25	68	80	yes
+9.4	T6	Two curves at a common corner	DT.Tiles25.e0L	theorem	Fold25	36	41	yes
+9.4	T6	Two curves at a common corner	DT.Tiles25.e1L	theorem	Fold25	43	48	yes

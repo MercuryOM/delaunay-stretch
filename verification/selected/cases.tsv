@@ -1,0 +1,585 @@
+i	j	first	second	theorem	declaration_module	line	v3_index_module
+0	0	central	central	DT.Tiles25.k00a00_ok	Family25	49	Family25
+0	1	central	upper	DT.Tiles25.k00a01_ok	Family25	53	Family25
+0	2	central	lower	DT.Tiles25.k00a02_ok	Family25	57	Family25
+0	3	central	ray Z	DT.Tiles25.k00a03_ok	Family25	61	Family25
+0	4	central	ray C	DT.Tiles25.k00a04_ok	Family25	65	Family25
+0	5	central	ray B	DT.Tiles25.k00a05_ok	Cloud22Z25	284	Cloud22Z25
+0	6	central	ray T	DT.Tiles25.k00a06_ok	Cloud07Z25	16	Cloud07Z25
+0	7	central	ray U	DT.Tiles25.k00a07_ok	Cloud21Z25	28	Cloud21Z25
+0	8	central	layer 0 turn	DT.Tiles25.k00a08_ok	Cloud08Z25	8	Cloud08Z25
+0	9	central	layer 0 apex	DT.Tiles25.k00a09_ok	Cloud13Z25	20	Cloud13Z25
+0	10	central	layer 0 upper copy	DT.Tiles25.k00a10_ok	Cloud14Z25	32	Cloud14Z25
+0	11	central	layer 0 lower copy	DT.Tiles25.k00a11_ok	Cloud11Z25	16	Cloud11Z25
+0	12	central	layer 0 ray W0	DT.Tiles25.k00a12_ok	Cloud16Z25	32	Cloud16Z25
+0	13	central	layer 0 ray P0	DT.Tiles25.k00a13_ok	Cloud17Z25	60	Cloud17Z25
+0	14	central	layer 0 ray R0	DT.Tiles25.k00a14_ok	Cloud21Z25	32	Cloud21Z25
+0	15	central	layer 0 extra	DT.Tiles25.k00a15_ok	Cloud15Z25	8	Cloud15Z25
+0	16	central	layer 1 turn	DT.Tiles25.k00a16_ok	Cloud10Z25	8	Cloud10Z25
+0	17	central	layer 1 apex	DT.Tiles25.k00a17_ok	Cloud18Z25	52	Cloud18Z25
+0	18	central	layer 1 upper copy	DT.Tiles25.k00a18_ok	Cloud18Z25	68	Cloud18Z25
+0	19	central	layer 1 lower copy	DT.Tiles25.k00a19_ok	Cloud16Z25	36	Cloud16Z25
+0	20	central	layer 1 ray W0	DT.Tiles25.k00a20_ok	Cloud19Z25	8	Cloud19Z25
+0	21	central	layer 1 ray P0	DT.Tiles25.k00a21_ok	Cloud19Z25	12	Cloud19Z25
+0	22	central	layer 1 ray R0	DT.Tiles25.k00a22_ok	Cloud21Z25	36	Cloud21Z25
+0	23	central	layer 1 extra	DT.Tiles25.k00a23_ok	Cloud19Z25	16	Cloud19Z25
+0	24	central	layer 2 turn	DT.Tiles25.k00a24_ok	Cloud15Z25	40	Cloud15Z25
+0	25	central	layer 2 apex	DT.Tiles25.k00a25_ok	Cloud19Z25	20	Cloud19Z25
+0	26	central	layer 2 upper copy	DT.Tiles25.k00a26_ok	Cloud19Z25	24	Cloud19Z25
+0	27	central	layer 2 lower copy	DT.Tiles25.k00a27_ok	Cloud19Z25	28	Cloud19Z25
+0	28	central	layer 2 ray W0	DT.Tiles25.k00a28_ok	Cloud19Z25	32	Cloud19Z25
+0	29	central	layer 2 ray P0	DT.Tiles25.k00a29_ok	Cloud19Z25	36	Cloud19Z25
+0	30	central	layer 2 ray R0	DT.Tiles25.k00a30_ok	Cloud21Z25	40	Cloud21Z25
+0	31	central	layer 2 extra	DT.Tiles25.k00a31_ok	Cloud19Z25	40	Cloud19Z25
+0	32	central	layer 3 turn	DT.Tiles25.k00a32_ok	Cloud19Z25	44	Cloud19Z25
+0	33	central	layer 3 apex	DT.Tiles25.k00a33_ok	Cloud19Z25	48	Cloud19Z25
+0	34	central	layer 3 upper copy	DT.Tiles25.k00a34_ok	Cloud19Z25	52	Cloud19Z25
+0	35	central	layer 3 lower copy	DT.Tiles25.k00a35_ok	Cloud19Z25	56	Cloud19Z25
+0	36	central	layer 3 ray W0	DT.Tiles25.k00a36_ok	Cloud19Z25	60	Cloud19Z25
+0	37	central	layer 3 ray P0	DT.Tiles25.k00a37_ok	Cloud19Z25	64	Cloud19Z25
+0	38	central	layer 3 ray R0	DT.Tiles25.k00a38_ok	Cloud21Z25	44	Cloud21Z25
+0	39	central	layer 3 extra	DT.Tiles25.k00a39_ok	Cloud19Z25	68	Cloud19Z25
+1	1	upper	upper	DT.Tiles25.k01a01_ok	Family25	69	Family25
+1	2	upper	lower	DT.Tiles25.k01a02_ok	Family25	73	Family25
+1	3	upper	ray Z	DT.Tiles25.k01a03_ok	RailGate25	37	RailGate25
+1	4	upper	ray C	DT.Tiles25.k01a04_ok	Edge1R4M25	21	Edge1R4M25
+1	5	upper	ray B	DT.Tiles25.k01a05_ok	Saturate25	79	Saturate25
+1	6	upper	ray T	DT.Tiles25.k01a06_ok	Zoom1R6M25	374	Zoom1R6M25
+1	7	upper	ray U	DT.Tiles25.k01a07_ok	Cloud18Z25	8	Cloud18Z25
+1	8	upper	layer 0 turn	DT.Tiles25.k01a08_ok	Family25	193	Family25
+1	9	upper	layer 0 apex	DT.Tiles25.k01a09_ok	Family25	199	Family25
+1	10	upper	layer 0 upper copy	DT.Tiles25.k01a10_ok	Merge25	15	Merge25
+1	11	upper	layer 0 lower copy	DT.Tiles25.k01a11_ok	Slots25	14	Slots25
+1	12	upper	layer 0 ray W0	DT.Tiles25.k01a12_ok	Merge25	19	Merge25
+1	13	upper	layer 0 ray P0	DT.Tiles25.k01a13_ok	Cloud13Z25	8	Cloud13Z25
+1	14	upper	layer 0 ray R0	DT.Tiles25.k01a14_ok	Cloud21Z25	48	Cloud21Z25
+1	15	upper	layer 0 extra	DT.Tiles25.k01a15_ok	Cloud13Z25	12	Cloud13Z25
+1	16	upper	layer 1 turn	DT.Tiles25.k01a16_ok	Cloud02Z25	36	Cloud02Z25
+1	17	upper	layer 1 apex	DT.Tiles25.k01a17_ok	Cloud14Z25	28	Cloud14Z25
+1	18	upper	layer 1 upper copy	DT.Tiles25.k01a18_ok	Cloud16Z25	40	Cloud16Z25
+1	19	upper	layer 1 lower copy	DT.Tiles25.k01a19_ok	Cloud12Z25	16	Cloud12Z25
+1	20	upper	layer 1 ray W0	DT.Tiles25.k01a20_ok	Cloud16Z25	44	Cloud16Z25
+1	21	upper	layer 1 ray P0	DT.Tiles25.k01a21_ok	Cloud18Z25	36	Cloud18Z25
+1	22	upper	layer 1 ray R0	DT.Tiles25.k01a22_ok	Cloud22Z25	20	Cloud22Z25
+1	23	upper	layer 1 extra	DT.Tiles25.k01a23_ok	Cloud16Z25	48	Cloud16Z25
+1	24	upper	layer 2 turn	DT.Tiles25.k01a24_ok	Cloud11Z25	8	Cloud11Z25
+1	25	upper	layer 2 apex	DT.Tiles25.k01a25_ok	Cloud20Z25	12	Cloud20Z25
+1	26	upper	layer 2 upper copy	DT.Tiles25.k01a26_ok	Cloud20Z25	16	Cloud20Z25
+1	27	upper	layer 2 lower copy	DT.Tiles25.k01a27_ok	Cloud18Z25	40	Cloud18Z25
+1	28	upper	layer 2 ray W0	DT.Tiles25.k01a28_ok	Cloud20Z25	20	Cloud20Z25
+1	29	upper	layer 2 ray P0	DT.Tiles25.k01a29_ok	Cloud20Z25	24	Cloud20Z25
+1	30	upper	layer 2 ray R0	DT.Tiles25.k01a30_ok	Cloud21Z25	104	Cloud21Z25
+1	31	upper	layer 2 extra	DT.Tiles25.k01a31_ok	Cloud20Z25	28	Cloud20Z25
+1	32	upper	layer 3 turn	DT.Tiles25.k01a32_ok	Cloud16Z25	52	Cloud16Z25
+1	33	upper	layer 3 apex	DT.Tiles25.k01a33_ok	Cloud20Z25	32	Cloud20Z25
+1	34	upper	layer 3 upper copy	DT.Tiles25.k01a34_ok	Cloud20Z25	36	Cloud20Z25
+1	35	upper	layer 3 lower copy	DT.Tiles25.k01a35_ok	Cloud20Z25	40	Cloud20Z25
+1	36	upper	layer 3 ray W0	DT.Tiles25.k01a36_ok	Cloud20Z25	44	Cloud20Z25
+1	37	upper	layer 3 ray P0	DT.Tiles25.k01a37_ok	Cloud20Z25	48	Cloud20Z25
+1	38	upper	layer 3 ray R0	DT.Tiles25.k01a38_ok	Cloud22Z25	24	Cloud22Z25
+1	39	upper	layer 3 extra	DT.Tiles25.k01a39_ok	Cloud20Z25	52	Cloud20Z25
+2	2	lower	lower	DT.Tiles25.k02a02_ok	Family25	77	Family25
+2	3	lower	ray Z	DT.Tiles25.k02a03_ok	Edge2R3M25	24	Edge2R3M25
+2	4	lower	ray C	DT.Tiles25.k02a04_ok	RailGate25	22	RailGate25
+2	5	lower	ray B	DT.Tiles25.k02a05_ok	Zoom2R5M25	178	Zoom2R5M25
+2	6	lower	ray T	DT.Tiles25.k02a06_ok	RailGate25	39	RailGate25
+2	7	lower	ray U	DT.Tiles25.k02a07_ok	Cloud22Z25	28	Cloud22Z25
+2	8	lower	layer 0 turn	DT.Tiles25.k02a08_ok	RailGate25	41	RailGate25
+2	9	lower	layer 0 apex	DT.Tiles25.k02a09_ok	Family25	205	Family25
+2	10	lower	layer 0 upper copy	DT.Tiles25.k02a10_ok	Flying25	10	Flying25
+2	11	lower	layer 0 lower copy	DT.Tiles25.k02a11_ok	Merge25	21	Merge25
+2	12	lower	layer 0 ray W0	DT.Tiles25.k02a12_ok	Flying25	13	Flying25
+2	13	lower	layer 0 ray P0	DT.Tiles25.k02a13_ok	Cloud21Z25	108	Cloud21Z25
+2	14	lower	layer 0 ray R0	DT.Tiles25.k02a14_ok	Cloud22Z25	172	Cloud22Z25
+2	15	lower	layer 0 extra	DT.Tiles25.k02a15_ok	Cloud09Z25	8	Cloud09Z25
+2	16	lower	layer 1 turn	DT.Tiles25.k02a16_ok	Cloud01Z25	32	Cloud01Z25
+2	17	lower	layer 1 apex	DT.Tiles25.k02a17_ok	Cloud21Z25	112	Cloud21Z25
+2	18	lower	layer 1 upper copy	DT.Tiles25.k02a18_ok	Cloud22Z25	32	Cloud22Z25
+2	19	lower	layer 1 lower copy	DT.Tiles25.k02a19_ok	Cloud20Z25	92	Cloud20Z25
+2	20	lower	layer 1 ray W0	DT.Tiles25.k02a20_ok	Cloud22Z25	36	Cloud22Z25
+2	21	lower	layer 1 ray P0	DT.Tiles25.k02a21_ok	Cloud22Z25	40	Cloud22Z25
+2	22	lower	layer 1 ray R0	DT.Tiles25.k02a22_ok	Cloud22Z25	176	Cloud22Z25
+2	23	lower	layer 1 extra	DT.Tiles25.k02a23_ok	Cloud21Z25	116	Cloud21Z25
+2	24	lower	layer 2 turn	DT.Tiles25.k02a24_ok	Cloud12Z25	8	Cloud12Z25
+2	25	lower	layer 2 apex	DT.Tiles25.k02a25_ok	Cloud22Z25	44	Cloud22Z25
+2	26	lower	layer 2 upper copy	DT.Tiles25.k02a26_ok	Cloud22Z25	48	Cloud22Z25
+2	27	lower	layer 2 lower copy	DT.Tiles25.k02a27_ok	Cloud22Z25	52	Cloud22Z25
+2	28	lower	layer 2 ray W0	DT.Tiles25.k02a28_ok	Cloud22Z25	56	Cloud22Z25
+2	29	lower	layer 2 ray P0	DT.Tiles25.k02a29_ok	Cloud22Z25	60	Cloud22Z25
+2	30	lower	layer 2 ray R0	DT.Tiles25.k02a30_ok	Cloud22Z25	180	Cloud22Z25
+2	31	lower	layer 2 extra	DT.Tiles25.k02a31_ok	Cloud22Z25	64	Cloud22Z25
+2	32	lower	layer 3 turn	DT.Tiles25.k02a32_ok	Cloud22Z25	68	Cloud22Z25
+2	33	lower	layer 3 apex	DT.Tiles25.k02a33_ok	Cloud22Z25	72	Cloud22Z25
+2	34	lower	layer 3 upper copy	DT.Tiles25.k02a34_ok	Cloud22Z25	76	Cloud22Z25
+2	35	lower	layer 3 lower copy	DT.Tiles25.k02a35_ok	Cloud22Z25	80	Cloud22Z25
+2	36	lower	layer 3 ray W0	DT.Tiles25.k02a36_ok	Cloud22Z25	84	Cloud22Z25
+2	37	lower	layer 3 ray P0	DT.Tiles25.k02a37_ok	Cloud22Z25	88	Cloud22Z25
+2	38	lower	layer 3 ray R0	DT.Tiles25.k02a38_ok	Cloud22Z25	184	Cloud22Z25
+2	39	lower	layer 3 extra	DT.Tiles25.k02a39_ok	Cloud22Z25	92	Cloud22Z25
+3	3	ray Z	ray Z	DT.Tiles25.k03a03_ok	Family25	81	Family25
+3	4	ray Z	ray C	DT.Tiles25.k03a04_ok	Family25	101	Family25
+3	5	ray Z	ray B	DT.Tiles25.k03a05_ok	Family25	105	Family25
+3	6	ray Z	ray T	DT.Tiles25.k03a06_ok	Family25	109	Family25
+3	7	ray Z	ray U	DT.Tiles25.k03a07_ok	Family25	113	Family25
+3	8	ray Z	layer 0 turn	DT.Tiles25.k03a08_ok	Cloud12Z25	12	Cloud12Z25
+3	9	ray Z	layer 0 apex	DT.Tiles25.k03a09_ok	Cloud22Z25	288	Cloud22Z25
+3	10	ray Z	layer 0 upper copy	DT.Tiles25.k03a10_ok	Cloud22Z25	292	Cloud22Z25
+3	11	ray Z	layer 0 lower copy	DT.Tiles25.k03a11_ok	Cloud22Z25	188	Cloud22Z25
+3	12	ray Z	layer 0 ray W0	DT.Tiles25.k03a12_ok	Cloud22Z25	296	Cloud22Z25
+3	13	ray Z	layer 0 ray P0	DT.Tiles25.k03a13_ok	Cloud22Z25	300	Cloud22Z25
+3	14	ray Z	layer 0 ray R0	DT.Tiles25.k03a14_ok	Cloud22Z25	304	Cloud22Z25
+3	15	ray Z	layer 0 extra	DT.Tiles25.k03a15_ok	Cloud22Z25	308	Cloud22Z25
+3	16	ray Z	layer 1 turn	DT.Tiles25.k03a16_ok	Cloud21Z25	52	Cloud21Z25
+3	17	ray Z	layer 1 apex	DT.Tiles25.k03a17_ok	Cloud22Z25	312	Cloud22Z25
+3	18	ray Z	layer 1 upper copy	DT.Tiles25.k03a18_ok	Cloud22Z25	316	Cloud22Z25
+3	19	ray Z	layer 1 lower copy	DT.Tiles25.k03a19_ok	Cloud22Z25	320	Cloud22Z25
+3	20	ray Z	layer 1 ray W0	DT.Tiles25.k03a20_ok	Cloud22Z25	324	Cloud22Z25
+3	21	ray Z	layer 1 ray P0	DT.Tiles25.k03a21_ok	Cloud22Z25	328	Cloud22Z25
+3	22	ray Z	layer 1 ray R0	DT.Tiles25.k03a22_ok	Cloud22Z25	332	Cloud22Z25
+3	23	ray Z	layer 1 extra	DT.Tiles25.k03a23_ok	Cloud22Z25	336	Cloud22Z25
+3	24	ray Z	layer 2 turn	DT.Tiles25.k03a24_ok	Cloud22Z25	340	Cloud22Z25
+3	25	ray Z	layer 2 apex	DT.Tiles25.k03a25_ok	Cloud22Z25	344	Cloud22Z25
+3	26	ray Z	layer 2 upper copy	DT.Tiles25.k03a26_ok	Cloud23Z25	8	Cloud23Z25
+3	27	ray Z	layer 2 lower copy	DT.Tiles25.k03a27_ok	Cloud23Z25	12	Cloud23Z25
+3	28	ray Z	layer 2 ray W0	DT.Tiles25.k03a28_ok	Cloud23Z25	16	Cloud23Z25
+3	29	ray Z	layer 2 ray P0	DT.Tiles25.k03a29_ok	Cloud23Z25	20	Cloud23Z25
+3	30	ray Z	layer 2 ray R0	DT.Tiles25.k03a30_ok	Cloud23Z25	24	Cloud23Z25
+3	31	ray Z	layer 2 extra	DT.Tiles25.k03a31_ok	Cloud23Z25	28	Cloud23Z25
+3	32	ray Z	layer 3 turn	DT.Tiles25.k03a32_ok	Cloud23Z25	32	Cloud23Z25
+3	33	ray Z	layer 3 apex	DT.Tiles25.k03a33_ok	Cloud23Z25	36	Cloud23Z25
+3	34	ray Z	layer 3 upper copy	DT.Tiles25.k03a34_ok	Cloud23Z25	40	Cloud23Z25
+3	35	ray Z	layer 3 lower copy	DT.Tiles25.k03a35_ok	Cloud23Z25	44	Cloud23Z25
+3	36	ray Z	layer 3 ray W0	DT.Tiles25.k03a36_ok	Cloud23Z25	48	Cloud23Z25
+3	37	ray Z	layer 3 ray P0	DT.Tiles25.k03a37_ok	Cloud23Z25	52	Cloud23Z25
+3	38	ray Z	layer 3 ray R0	DT.Tiles25.k03a38_ok	Cloud23Z25	56	Cloud23Z25
+3	39	ray Z	layer 3 extra	DT.Tiles25.k03a39_ok	Cloud23Z25	60	Cloud23Z25
+4	4	ray C	ray C	DT.Tiles25.k04a04_ok	Family25	85	Family25
+4	5	ray C	ray B	DT.Tiles25.k04a05_ok	Cloud23Z25	64	Cloud23Z25
+4	6	ray C	ray T	DT.Tiles25.k04a06_ok	Cloud13Z25	24	Cloud13Z25
+4	7	ray C	ray U	DT.Tiles25.k04a07_ok	Cloud23Z25	68	Cloud23Z25
+4	8	ray C	layer 0 turn	DT.Tiles25.k04a08_ok	Cloud18Z25	12	Cloud18Z25
+4	9	ray C	layer 0 apex	DT.Tiles25.k04a09_ok	Cloud23Z25	72	Cloud23Z25
+4	10	ray C	layer 0 upper copy	DT.Tiles25.k04a10_ok	Cloud23Z25	76	Cloud23Z25
+4	11	ray C	layer 0 lower copy	DT.Tiles25.k04a11_ok	Cloud19Z25	72	Cloud19Z25
+4	12	ray C	layer 0 ray W0	DT.Tiles25.k04a12_ok	Cloud23Z25	80	Cloud23Z25
+4	13	ray C	layer 0 ray P0	DT.Tiles25.k04a13_ok	Cloud23Z25	84	Cloud23Z25
+4	14	ray C	layer 0 ray R0	DT.Tiles25.k04a14_ok	Cloud23Z25	88	Cloud23Z25
+4	15	ray C	layer 0 extra	DT.Tiles25.k04a15_ok	Cloud23Z25	92	Cloud23Z25
+4	16	ray C	layer 1 turn	DT.Tiles25.k04a16_ok	Cloud20Z25	68	Cloud20Z25
+4	17	ray C	layer 1 apex	DT.Tiles25.k04a17_ok	Cloud23Z25	96	Cloud23Z25
+4	18	ray C	layer 1 upper copy	DT.Tiles25.k04a18_ok	Cloud23Z25	100	Cloud23Z25
+4	19	ray C	layer 1 lower copy	DT.Tiles25.k04a19_ok	Cloud23Z25	104	Cloud23Z25
+4	20	ray C	layer 1 ray W0	DT.Tiles25.k04a20_ok	Cloud23Z25	108	Cloud23Z25
+4	21	ray C	layer 1 ray P0	DT.Tiles25.k04a21_ok	Cloud23Z25	112	Cloud23Z25
+4	22	ray C	layer 1 ray R0	DT.Tiles25.k04a22_ok	Cloud23Z25	116	Cloud23Z25
+4	23	ray C	layer 1 extra	DT.Tiles25.k04a23_ok	Cloud23Z25	120	Cloud23Z25
+4	24	ray C	layer 2 turn	DT.Tiles25.k04a24_ok	Cloud23Z25	124	Cloud23Z25
+4	25	ray C	layer 2 apex	DT.Tiles25.k04a25_ok	Cloud23Z25	128	Cloud23Z25
+4	26	ray C	layer 2 upper copy	DT.Tiles25.k04a26_ok	Cloud23Z25	132	Cloud23Z25
+4	27	ray C	layer 2 lower copy	DT.Tiles25.k04a27_ok	Cloud23Z25	136	Cloud23Z25
+4	28	ray C	layer 2 ray W0	DT.Tiles25.k04a28_ok	Cloud23Z25	140	Cloud23Z25
+4	29	ray C	layer 2 ray P0	DT.Tiles25.k04a29_ok	Cloud23Z25	144	Cloud23Z25
+4	30	ray C	layer 2 ray R0	DT.Tiles25.k04a30_ok	Cloud23Z25	148	Cloud23Z25
+4	31	ray C	layer 2 extra	DT.Tiles25.k04a31_ok	Cloud23Z25	152	Cloud23Z25
+4	32	ray C	layer 3 turn	DT.Tiles25.k04a32_ok	Cloud23Z25	156	Cloud23Z25
+4	33	ray C	layer 3 apex	DT.Tiles25.k04a33_ok	Cloud23Z25	160	Cloud23Z25
+4	34	ray C	layer 3 upper copy	DT.Tiles25.k04a34_ok	Cloud23Z25	164	Cloud23Z25
+4	35	ray C	layer 3 lower copy	DT.Tiles25.k04a35_ok	Cloud23Z25	168	Cloud23Z25
+4	36	ray C	layer 3 ray W0	DT.Tiles25.k04a36_ok	Cloud23Z25	172	Cloud23Z25
+4	37	ray C	layer 3 ray P0	DT.Tiles25.k04a37_ok	Cloud23Z25	176	Cloud23Z25
+4	38	ray C	layer 3 ray R0	DT.Tiles25.k04a38_ok	Cloud23Z25	180	Cloud23Z25
+4	39	ray C	layer 3 extra	DT.Tiles25.k04a39_ok	Cloud23Z25	184	Cloud23Z25
+5	5	ray B	ray B	DT.Tiles25.k05a05_ok	Family25	89	Family25
+5	6	ray B	ray T	DT.Tiles25.k05a06_ok	Saturate25	18	Saturate25
+5	7	ray B	ray U	DT.Tiles25.k05a07_ok	Cloud23Z25	188	Cloud23Z25
+5	8	ray B	layer 0 turn	DT.Tiles25.k05a08_ok	Slots25	26	Slots25
+5	9	ray B	layer 0 apex	DT.Tiles25.k05a09_ok	Saturate25	61	Saturate25
+5	10	ray B	layer 0 upper copy	DT.Tiles25.k05a10_ok	Flying25	16	Flying25
+5	11	ray B	layer 0 lower copy	DT.Tiles25.k05a11_ok	Merge25	24	Merge25
+5	12	ray B	layer 0 ray W0	DT.Tiles25.k05a12_ok	Flying25	19	Flying25
+5	13	ray B	layer 0 ray P0	DT.Tiles25.k05a13_ok	Cloud23Z25	192	Cloud23Z25
+5	14	ray B	layer 0 ray R0	DT.Tiles25.k05a14_ok	Cloud23Z25	196	Cloud23Z25
+5	15	ray B	layer 0 extra	DT.Tiles25.k05a15_ok	Cloud20Z25	56	Cloud20Z25
+5	16	ray B	layer 1 turn	DT.Tiles25.k05a16_ok	Cloud16Z25	56	Cloud16Z25
+5	17	ray B	layer 1 apex	DT.Tiles25.k05a17_ok	Cloud23Z25	200	Cloud23Z25
+5	18	ray B	layer 1 upper copy	DT.Tiles25.k05a18_ok	Cloud23Z25	204	Cloud23Z25
+5	19	ray B	layer 1 lower copy	DT.Tiles25.k05a19_ok	Cloud23Z25	208	Cloud23Z25
+5	20	ray B	layer 1 ray W0	DT.Tiles25.k05a20_ok	Cloud23Z25	212	Cloud23Z25
+5	21	ray B	layer 1 ray P0	DT.Tiles25.k05a21_ok	Cloud23Z25	216	Cloud23Z25
+5	22	ray B	layer 1 ray R0	DT.Tiles25.k05a22_ok	Cloud23Z25	220	Cloud23Z25
+5	23	ray B	layer 1 extra	DT.Tiles25.k05a23_ok	Cloud23Z25	224	Cloud23Z25
+5	24	ray B	layer 2 turn	DT.Tiles25.k05a24_ok	Cloud22Z25	96	Cloud22Z25
+5	25	ray B	layer 2 apex	DT.Tiles25.k05a25_ok	Cloud23Z25	228	Cloud23Z25
+5	26	ray B	layer 2 upper copy	DT.Tiles25.k05a26_ok	Cloud23Z25	232	Cloud23Z25
+5	27	ray B	layer 2 lower copy	DT.Tiles25.k05a27_ok	Cloud23Z25	236	Cloud23Z25
+5	28	ray B	layer 2 ray W0	DT.Tiles25.k05a28_ok	Cloud23Z25	240	Cloud23Z25
+5	29	ray B	layer 2 ray P0	DT.Tiles25.k05a29_ok	Cloud23Z25	244	Cloud23Z25
+5	30	ray B	layer 2 ray R0	DT.Tiles25.k05a30_ok	Cloud23Z25	248	Cloud23Z25
+5	31	ray B	layer 2 extra	DT.Tiles25.k05a31_ok	Cloud23Z25	252	Cloud23Z25
+5	32	ray B	layer 3 turn	DT.Tiles25.k05a32_ok	Cloud23Z25	256	Cloud23Z25
+5	33	ray B	layer 3 apex	DT.Tiles25.k05a33_ok	Cloud23Z25	260	Cloud23Z25
+5	34	ray B	layer 3 upper copy	DT.Tiles25.k05a34_ok	Cloud23Z25	264	Cloud23Z25
+5	35	ray B	layer 3 lower copy	DT.Tiles25.k05a35_ok	Cloud23Z25	268	Cloud23Z25
+5	36	ray B	layer 3 ray W0	DT.Tiles25.k05a36_ok	Cloud23Z25	272	Cloud23Z25
+5	37	ray B	layer 3 ray P0	DT.Tiles25.k05a37_ok	Cloud23Z25	276	Cloud23Z25
+5	38	ray B	layer 3 ray R0	DT.Tiles25.k05a38_ok	Cloud23Z25	280	Cloud23Z25
+5	39	ray B	layer 3 extra	DT.Tiles25.k05a39_ok	Cloud23Z25	284	Cloud23Z25
+6	6	ray T	ray T	DT.Tiles25.k06a06_ok	Family25	93	Family25
+6	7	ray T	ray U	DT.Tiles25.k06a07_ok	Cloud15Z25	44	Cloud15Z25
+6	8	ray T	layer 0 turn	DT.Tiles25.k06a08_ok	Saturate25	92	Saturate25
+6	9	ray T	layer 0 apex	DT.Tiles25.k06a09_ok	Family25	211	Family25
+6	10	ray T	layer 0 upper copy	DT.Tiles25.k06a10_ok	Merge25	27	Merge25
+6	11	ray T	layer 0 lower copy	DT.Tiles25.k06a11_ok	Edge11R6M25	34	Edge11R6M25
+6	12	ray T	layer 0 ray W0	DT.Tiles25.k06a12_ok	Saturate25	27	Saturate25
+6	13	ray T	layer 0 ray P0	DT.Tiles25.k06a13_ok	Cloud15Z25	48	Cloud15Z25
+6	14	ray T	layer 0 ray R0	DT.Tiles25.k06a14_ok	Cloud21Z25	120	Cloud21Z25
+6	15	ray T	layer 0 extra	DT.Tiles25.k06a15_ok	Cloud20Z25	72	Cloud20Z25
+6	16	ray T	layer 1 turn	DT.Tiles25.k06a16_ok	Cloud05Z25	28	Cloud05Z25
+6	17	ray T	layer 1 apex	DT.Tiles25.k06a17_ok	Cloud19Z25	76	Cloud19Z25
+6	18	ray T	layer 1 upper copy	DT.Tiles25.k06a18_ok	Cloud20Z25	76	Cloud20Z25
+6	19	ray T	layer 1 lower copy	DT.Tiles25.k06a19_ok	Cloud14Z25	36	Cloud14Z25
+6	20	ray T	layer 1 ray W0	DT.Tiles25.k06a20_ok	Cloud20Z25	80	Cloud20Z25
+6	21	ray T	layer 1 ray P0	DT.Tiles25.k06a21_ok	Cloud21Z25	56	Cloud21Z25
+6	22	ray T	layer 1 ray R0	DT.Tiles25.k06a22_ok	Cloud22Z25	100	Cloud22Z25
+6	23	ray T	layer 1 extra	DT.Tiles25.k06a23_ok	Cloud20Z25	84	Cloud20Z25
+6	24	ray T	layer 2 turn	DT.Tiles25.k06a24_ok	Cloud15Z25	12	Cloud15Z25
+6	25	ray T	layer 2 apex	DT.Tiles25.k06a25_ok	Cloud21Z25	60	Cloud21Z25
+6	26	ray T	layer 2 upper copy	DT.Tiles25.k06a26_ok	Cloud21Z25	64	Cloud21Z25
+6	27	ray T	layer 2 lower copy	DT.Tiles25.k06a27_ok	Cloud21Z25	68	Cloud21Z25
+6	28	ray T	layer 2 ray W0	DT.Tiles25.k06a28_ok	Cloud21Z25	72	Cloud21Z25
+6	29	ray T	layer 2 ray P0	DT.Tiles25.k06a29_ok	Cloud21Z25	76	Cloud21Z25
+6	30	ray T	layer 2 ray R0	DT.Tiles25.k06a30_ok	Cloud21Z25	124	Cloud21Z25
+6	31	ray T	layer 2 extra	DT.Tiles25.k06a31_ok	Cloud21Z25	80	Cloud21Z25
+6	32	ray T	layer 3 turn	DT.Tiles25.k06a32_ok	Cloud20Z25	88	Cloud20Z25
+6	33	ray T	layer 3 apex	DT.Tiles25.k06a33_ok	Cloud21Z25	128	Cloud21Z25
+6	34	ray T	layer 3 upper copy	DT.Tiles25.k06a34_ok	Cloud21Z25	132	Cloud21Z25
+6	35	ray T	layer 3 lower copy	DT.Tiles25.k06a35_ok	Cloud21Z25	84	Cloud21Z25
+6	36	ray T	layer 3 ray W0	DT.Tiles25.k06a36_ok	Cloud22Z25	192	Cloud22Z25
+6	37	ray T	layer 3 ray P0	DT.Tiles25.k06a37_ok	Cloud21Z25	136	Cloud21Z25
+6	38	ray T	layer 3 ray R0	DT.Tiles25.k06a38_ok	Cloud22Z25	196	Cloud22Z25
+6	39	ray T	layer 3 extra	DT.Tiles25.k06a39_ok	Cloud22Z25	200	Cloud22Z25
+7	7	ray U	ray U	DT.Tiles25.k07a07_ok	Family25	97	Family25
+7	8	ray U	layer 0 turn	DT.Tiles25.k07a08_ok	Cloud22Z25	104	Cloud22Z25
+7	9	ray U	layer 0 apex	DT.Tiles25.k07a09_ok	Cloud23Z25	288	Cloud23Z25
+7	10	ray U	layer 0 upper copy	DT.Tiles25.k07a10_ok	Saturate25	83	Saturate25
+7	11	ray U	layer 0 lower copy	DT.Tiles25.k07a11_ok	Fold25	27	Fold25
+7	12	ray U	layer 0 ray W0	DT.Tiles25.k07a12_ok	Cloud23Z25	292	Cloud23Z25
+7	13	ray U	layer 0 ray P0	DT.Tiles25.k07a13_ok	Saturate25	36	Saturate25
+7	14	ray U	layer 0 ray R0	DT.Tiles25.k07a14_ok	Cloud23Z25	296	Cloud23Z25
+7	15	ray U	layer 0 extra	DT.Tiles25.k07a15_ok	Cloud23Z25	300	Cloud23Z25
+7	16	ray U	layer 1 turn	DT.Tiles25.k07a16_ok	Slots25	30	Slots25
+7	17	ray U	layer 1 apex	DT.Tiles25.k07a17_ok	Saturate25	67	Saturate25
+7	18	ray U	layer 1 upper copy	DT.Tiles25.k07a18_ok	Flying25	22	Flying25
+7	19	ray U	layer 1 lower copy	DT.Tiles25.k07a19_ok	Merge25	30	Merge25
+7	20	ray U	layer 1 ray W0	DT.Tiles25.k07a20_ok	Flying25	25	Flying25
+7	21	ray U	layer 1 ray P0	DT.Tiles25.k07a21_ok	Cloud23Z25	304	Cloud23Z25
+7	22	ray U	layer 1 ray R0	DT.Tiles25.k07a22_ok	Cloud23Z25	308	Cloud23Z25
+7	23	ray U	layer 1 extra	DT.Tiles25.k07a23_ok	Cloud20Z25	96	Cloud20Z25
+7	24	ray U	layer 2 turn	DT.Tiles25.k07a24_ok	Cloud18Z25	16	Cloud18Z25
+7	25	ray U	layer 2 apex	DT.Tiles25.k07a25_ok	Cloud23Z25	312	Cloud23Z25
+7	26	ray U	layer 2 upper copy	DT.Tiles25.k07a26_ok	Cloud23Z25	316	Cloud23Z25
+7	27	ray U	layer 2 lower copy	DT.Tiles25.k07a27_ok	Cloud23Z25	320	Cloud23Z25
+7	28	ray U	layer 2 ray W0	DT.Tiles25.k07a28_ok	Cloud23Z25	324	Cloud23Z25
+7	29	ray U	layer 2 ray P0	DT.Tiles25.k07a29_ok	Cloud23Z25	328	Cloud23Z25
+7	30	ray U	layer 2 ray R0	DT.Tiles25.k07a30_ok	Cloud23Z25	332	Cloud23Z25
+7	31	ray U	layer 2 extra	DT.Tiles25.k07a31_ok	Cloud23Z25	336	Cloud23Z25
+7	32	ray U	layer 3 turn	DT.Tiles25.k07a32_ok	Cloud23Z25	340	Cloud23Z25
+7	33	ray U	layer 3 apex	DT.Tiles25.k07a33_ok	Cloud23Z25	344	Cloud23Z25
+7	34	ray U	layer 3 upper copy	DT.Tiles25.k07a34_ok	Cloud24Z25	8	Cloud24Z25
+7	35	ray U	layer 3 lower copy	DT.Tiles25.k07a35_ok	Cloud24Z25	12	Cloud24Z25
+7	36	ray U	layer 3 ray W0	DT.Tiles25.k07a36_ok	Cloud24Z25	16	Cloud24Z25
+7	37	ray U	layer 3 ray P0	DT.Tiles25.k07a37_ok	Cloud24Z25	20	Cloud24Z25
+7	38	ray U	layer 3 ray R0	DT.Tiles25.k07a38_ok	Cloud24Z25	24	Cloud24Z25
+7	39	ray U	layer 3 extra	DT.Tiles25.k07a39_ok	Cloud24Z25	28	Cloud24Z25
+8	8	layer 0 turn	layer 0 turn	DT.Tiles25.k08a08_ok	Family25	117	Family25
+8	9	layer 0 turn	layer 0 apex	DT.Tiles25.k08a09_ok	Family25	121	Family25
+8	10	layer 0 turn	layer 0 upper copy	DT.Tiles25.k08a10_ok	Branch25	9	Branch25
+8	11	layer 0 turn	layer 0 lower copy	DT.Tiles25.k08a11_ok	Merge25	33	Merge25
+8	12	layer 0 turn	layer 0 ray W0	DT.Tiles25.k08a12_ok	Slots25	36	Slots25
+8	13	layer 0 turn	layer 0 ray P0	DT.Tiles25.k08a13_ok	Cloud14Z25	12	Cloud14Z25
+8	14	layer 0 turn	layer 0 ray R0	DT.Tiles25.k08a14_ok	Cloud18Z25	44	Cloud18Z25
+8	15	layer 0 turn	layer 0 extra	DT.Tiles25.nodeD	Hinge25	17	Fold25
+8	16	layer 0 turn	layer 1 turn	DT.Tiles25.k08a16_ok	Cloud00Z25	40	Cloud00Z25
+8	17	layer 0 turn	layer 1 apex	DT.Tiles25.k08a17_ok	Cloud14Z25	16	Cloud14Z25
+8	18	layer 0 turn	layer 1 upper copy	DT.Tiles25.k08a18_ok	Cloud15Z25	16	Cloud15Z25
+8	19	layer 0 turn	layer 1 lower copy	DT.Tiles25.k08a19_ok	Cloud13Z25	16	Cloud13Z25
+8	20	layer 0 turn	layer 1 ray W0	DT.Tiles25.k08a20_ok	Cloud15Z25	20	Cloud15Z25
+8	21	layer 0 turn	layer 1 ray P0	DT.Tiles25.k08a21_ok	Cloud15Z25	24	Cloud15Z25
+8	22	layer 0 turn	layer 1 ray R0	DT.Tiles25.k08a22_ok	Cloud18Z25	20	Cloud18Z25
+8	23	layer 0 turn	layer 1 extra	DT.Tiles25.k08a23_ok	Cloud15Z25	28	Cloud15Z25
+8	24	layer 0 turn	layer 2 turn	DT.Tiles25.k08a24_ok	Cloud09Z25	12	Cloud09Z25
+8	25	layer 0 turn	layer 2 apex	DT.Tiles25.k08a25_ok	Cloud17Z25	8	Cloud17Z25
+8	26	layer 0 turn	layer 2 upper copy	DT.Tiles25.k08a26_ok	Cloud15Z25	52	Cloud15Z25
+8	27	layer 0 turn	layer 2 lower copy	DT.Tiles25.k08a27_ok	Cloud15Z25	32	Cloud15Z25
+8	28	layer 0 turn	layer 2 ray W0	DT.Tiles25.k08a28_ok	Cloud16Z25	8	Cloud16Z25
+8	29	layer 0 turn	layer 2 ray P0	DT.Tiles25.k08a29_ok	Cloud16Z25	12	Cloud16Z25
+8	30	layer 0 turn	layer 2 ray R0	DT.Tiles25.k08a30_ok	Cloud19Z25	80	Cloud19Z25
+8	31	layer 0 turn	layer 2 extra	DT.Tiles25.k08a31_ok	Cloud16Z25	16	Cloud16Z25
+8	32	layer 0 turn	layer 3 turn	DT.Tiles25.k08a32_ok	Cloud15Z25	36	Cloud15Z25
+8	33	layer 0 turn	layer 3 apex	DT.Tiles25.k08a33_ok	Cloud17Z25	12	Cloud17Z25
+8	34	layer 0 turn	layer 3 upper copy	DT.Tiles25.k08a34_ok	Cloud17Z25	16	Cloud17Z25
+8	35	layer 0 turn	layer 3 lower copy	DT.Tiles25.k08a35_ok	Cloud16Z25	20	Cloud16Z25
+8	36	layer 0 turn	layer 3 ray W0	DT.Tiles25.k08a36_ok	Cloud17Z25	20	Cloud17Z25
+8	37	layer 0 turn	layer 3 ray P0	DT.Tiles25.k08a37_ok	Cloud17Z25	24	Cloud17Z25
+8	38	layer 0 turn	layer 3 ray R0	DT.Tiles25.k08a38_ok	Cloud18Z25	24	Cloud18Z25
+8	39	layer 0 turn	layer 3 extra	DT.Tiles25.k08a39_ok	Cloud17Z25	28	Cloud17Z25
+8	40	layer 0 turn	layer 4 turn	DT.Tiles25.k08a40_ok	Cloud16Z25	24	Cloud16Z25
+8	41	layer 0 turn	layer 4 apex	DT.Tiles25.k08a41_ok	Cloud17Z25	32	Cloud17Z25
+8	42	layer 0 turn	layer 4 upper copy	DT.Tiles25.k08a42_ok	Cloud17Z25	36	Cloud17Z25
+8	43	layer 0 turn	layer 4 lower copy	DT.Tiles25.k08a43_ok	Cloud17Z25	40	Cloud17Z25
+8	44	layer 0 turn	layer 4 ray W0	DT.Tiles25.k08a44_ok	Cloud17Z25	44	Cloud17Z25
+8	45	layer 0 turn	layer 4 ray P0	DT.Tiles25.k08a45_ok	Cloud17Z25	48	Cloud17Z25
+8	46	layer 0 turn	layer 4 ray R0	DT.Tiles25.k08a46_ok	Cloud19Z25	84	Cloud19Z25
+8	47	layer 0 turn	layer 4 extra	DT.Tiles25.k08a47_ok	Cloud17Z25	52	Cloud17Z25
+9	9	layer 0 apex	layer 0 apex	DT.Tiles25.k09a09_ok	Family25	127	Family25
+9	10	layer 0 apex	layer 0 upper copy	DT.Tiles25.k09a10_ok	Family25	215	Family25
+9	11	layer 0 apex	layer 0 lower copy	DT.Tiles25.k09a11_ok	Family25	221	Family25
+9	12	layer 0 apex	layer 0 ray W0	DT.Tiles25.k09a12_ok	Saturate25	63	Saturate25
+9	13	layer 0 apex	layer 0 ray P0	DT.Tiles25.k09a13_ok	Cloud22Z25	108	Cloud22Z25
+9	14	layer 0 apex	layer 0 ray R0	DT.Tiles25.k09a14_ok	Cloud24Z25	32	Cloud24Z25
+9	15	layer 0 apex	layer 0 extra	DT.Tiles25.k09a15_ok	Cloud22Z25	204	Cloud22Z25
+9	16	layer 0 apex	layer 1 turn	DT.Tiles25.k09a16_ok	Cloud11Z25	12	Cloud11Z25
+9	17	layer 0 apex	layer 1 apex	DT.Tiles25.k09a17_ok	Cloud24Z25	36	Cloud24Z25
+9	18	layer 0 apex	layer 1 upper copy	DT.Tiles25.k09a18_ok	Cloud24Z25	40	Cloud24Z25
+9	19	layer 0 apex	layer 1 lower copy	DT.Tiles25.k09a19_ok	Cloud21Z25	88	Cloud21Z25
+9	20	layer 0 apex	layer 1 ray W0	DT.Tiles25.k09a20_ok	Cloud24Z25	44	Cloud24Z25
+9	21	layer 0 apex	layer 1 ray P0	DT.Tiles25.k09a21_ok	Cloud24Z25	48	Cloud24Z25
+9	22	layer 0 apex	layer 1 ray R0	DT.Tiles25.k09a22_ok	Cloud24Z25	52	Cloud24Z25
+9	23	layer 0 apex	layer 1 extra	DT.Tiles25.k09a23_ok	Cloud24Z25	56	Cloud24Z25
+9	24	layer 0 apex	layer 2 turn	DT.Tiles25.k09a24_ok	Cloud21Z25	140	Cloud21Z25
+9	25	layer 0 apex	layer 2 apex	DT.Tiles25.k09a25_ok	Cloud24Z25	60	Cloud24Z25
+9	26	layer 0 apex	layer 2 upper copy	DT.Tiles25.k09a26_ok	Cloud24Z25	64	Cloud24Z25
+9	27	layer 0 apex	layer 2 lower copy	DT.Tiles25.k09a27_ok	Cloud24Z25	68	Cloud24Z25
+9	28	layer 0 apex	layer 2 ray W0	DT.Tiles25.k09a28_ok	Cloud24Z25	72	Cloud24Z25
+9	29	layer 0 apex	layer 2 ray P0	DT.Tiles25.k09a29_ok	Cloud24Z25	76	Cloud24Z25
+9	30	layer 0 apex	layer 2 ray R0	DT.Tiles25.k09a30_ok	Cloud24Z25	80	Cloud24Z25
+9	31	layer 0 apex	layer 2 extra	DT.Tiles25.k09a31_ok	Cloud24Z25	84	Cloud24Z25
+9	32	layer 0 apex	layer 3 turn	DT.Tiles25.k09a32_ok	Cloud24Z25	88	Cloud24Z25
+9	33	layer 0 apex	layer 3 apex	DT.Tiles25.k09a33_ok	Cloud24Z25	92	Cloud24Z25
+9	34	layer 0 apex	layer 3 upper copy	DT.Tiles25.k09a34_ok	Cloud24Z25	96	Cloud24Z25
+9	35	layer 0 apex	layer 3 lower copy	DT.Tiles25.k09a35_ok	Cloud24Z25	100	Cloud24Z25
+9	36	layer 0 apex	layer 3 ray W0	DT.Tiles25.k09a36_ok	Cloud24Z25	104	Cloud24Z25
+9	37	layer 0 apex	layer 3 ray P0	DT.Tiles25.k09a37_ok	Cloud24Z25	108	Cloud24Z25
+9	38	layer 0 apex	layer 3 ray R0	DT.Tiles25.k09a38_ok	Cloud24Z25	112	Cloud24Z25
+9	39	layer 0 apex	layer 3 extra	DT.Tiles25.k09a39_ok	Cloud24Z25	116	Cloud24Z25
+9	40	layer 0 apex	layer 4 turn	DT.Tiles25.k09a40_ok	Cloud24Z25	120	Cloud24Z25
+9	41	layer 0 apex	layer 4 apex	DT.Tiles25.k09a41_ok	Cloud24Z25	124	Cloud24Z25
+9	42	layer 0 apex	layer 4 upper copy	DT.Tiles25.k09a42_ok	Cloud24Z25	128	Cloud24Z25
+9	43	layer 0 apex	layer 4 lower copy	DT.Tiles25.k09a43_ok	Cloud24Z25	132	Cloud24Z25
+9	44	layer 0 apex	layer 4 ray W0	DT.Tiles25.k09a44_ok	Cloud24Z25	136	Cloud24Z25
+9	45	layer 0 apex	layer 4 ray P0	DT.Tiles25.k09a45_ok	Cloud24Z25	140	Cloud24Z25
+9	46	layer 0 apex	layer 4 ray R0	DT.Tiles25.k09a46_ok	Cloud24Z25	144	Cloud24Z25
+9	47	layer 0 apex	layer 4 extra	DT.Tiles25.k09a47_ok	Cloud24Z25	148	Cloud24Z25
+10	10	layer 0 upper copy	layer 0 upper copy	DT.Tiles25.k10a10_ok	Family25	133	Family25
+10	11	layer 0 upper copy	layer 0 lower copy	DT.Tiles25.k10a11_ok	Family25	139	Family25
+10	12	layer 0 upper copy	layer 0 ray W0	DT.Tiles25.k10a12_ok	Slots25	40	Slots25
+10	13	layer 0 upper copy	layer 0 ray P0	DT.Tiles25.k10a13_ok	Tight25	11	Tight25
+10	14	layer 0 upper copy	layer 0 ray R0	DT.Tiles25.k10a14_ok	Cloud18Z25	56	Cloud18Z25
+10	15	layer 0 upper copy	layer 0 extra	DT.Tiles25.k10a15_ok	Cloud21Z25	92	Cloud21Z25
+10	16	layer 0 upper copy	layer 1 turn	DT.Tiles25.k10a16_ok	Merge25	38	Merge25
+10	17	layer 0 upper copy	layer 1 apex	DT.Tiles25.k10a17_ok	Family25	227	Family25
+10	18	layer 0 upper copy	layer 1 upper copy	DT.Tiles25.k10a18_ok	Merge25	43	Merge25
+10	19	layer 0 upper copy	layer 1 lower copy	DT.Tiles25.k10a19_ok	Slots25	20	Slots25
+10	20	layer 0 upper copy	layer 1 ray W0	DT.Tiles25.k10a20_ok	Merge25	47	Merge25
+10	21	layer 0 upper copy	layer 1 ray P0	DT.Tiles25.k10a21_ok	Cloud14Z25	20	Cloud14Z25
+10	22	layer 0 upper copy	layer 1 ray R0	DT.Tiles25.k10a22_ok	Cloud22Z25	208	Cloud22Z25
+10	23	layer 0 upper copy	layer 1 extra	DT.Tiles25.k10a23_ok	Cloud16Z25	28	Cloud16Z25
+10	24	layer 0 upper copy	layer 2 turn	DT.Tiles25.k10a24_ok	Cloud03Z25	28	Cloud03Z25
+10	25	layer 0 upper copy	layer 2 apex	DT.Tiles25.k10a25_ok	Cloud18Z25	60	Cloud18Z25
+10	26	layer 0 upper copy	layer 2 upper copy	DT.Tiles25.k10a26_ok	Cloud20Z25	100	Cloud20Z25
+10	27	layer 0 upper copy	layer 2 lower copy	DT.Tiles25.k10a27_ok	Cloud13Z25	28	Cloud13Z25
+10	28	layer 0 upper copy	layer 2 ray W0	DT.Tiles25.k10a28_ok	Cloud20Z25	104	Cloud20Z25
+10	29	layer 0 upper copy	layer 2 ray P0	DT.Tiles25.k10a29_ok	Cloud21Z25	144	Cloud21Z25
+10	30	layer 0 upper copy	layer 2 ray R0	DT.Tiles25.k10a30_ok	Cloud24Z25	152	Cloud24Z25
+10	31	layer 0 upper copy	layer 2 extra	DT.Tiles25.k10a31_ok	Cloud21Z25	8	Cloud21Z25
+10	32	layer 0 upper copy	layer 3 turn	DT.Tiles25.k10a32_ok	Cloud12Z25	20	Cloud12Z25
+10	33	layer 0 upper copy	layer 3 apex	DT.Tiles25.k10a33_ok	Cloud22Z25	212	Cloud22Z25
+10	34	layer 0 upper copy	layer 3 upper copy	DT.Tiles25.k10a34_ok	Cloud22Z25	216	Cloud22Z25
+10	35	layer 0 upper copy	layer 3 lower copy	DT.Tiles25.k10a35_ok	Cloud21Z25	148	Cloud21Z25
+10	36	layer 0 upper copy	layer 3 ray W0	DT.Tiles25.k10a36_ok	Cloud22Z25	220	Cloud22Z25
+10	37	layer 0 upper copy	layer 3 ray P0	DT.Tiles25.k10a37_ok	Cloud22Z25	224	Cloud22Z25
+10	38	layer 0 upper copy	layer 3 ray R0	DT.Tiles25.k10a38_ok	Cloud24Z25	156	Cloud24Z25
+10	39	layer 0 upper copy	layer 3 extra	DT.Tiles25.k10a39_ok	Cloud22Z25	228	Cloud22Z25
+10	40	layer 0 upper copy	layer 4 turn	DT.Tiles25.k10a40_ok	Cloud21Z25	12	Cloud21Z25
+10	41	layer 0 upper copy	layer 4 apex	DT.Tiles25.k10a41_ok	Cloud22Z25	232	Cloud22Z25
+10	42	layer 0 upper copy	layer 4 upper copy	DT.Tiles25.k10a42_ok	Cloud22Z25	236	Cloud22Z25
+10	43	layer 0 upper copy	layer 4 lower copy	DT.Tiles25.k10a43_ok	Cloud22Z25	240	Cloud22Z25
+10	44	layer 0 upper copy	layer 4 ray W0	DT.Tiles25.k10a44_ok	Cloud22Z25	244	Cloud22Z25
+10	45	layer 0 upper copy	layer 4 ray P0	DT.Tiles25.k10a45_ok	Cloud22Z25	248	Cloud22Z25
+10	46	layer 0 upper copy	layer 4 ray R0	DT.Tiles25.k10a46_ok	Cloud24Z25	160	Cloud24Z25
+10	47	layer 0 upper copy	layer 4 extra	DT.Tiles25.k10a47_ok	Cloud22Z25	252	Cloud22Z25
+11	11	layer 0 lower copy	layer 0 lower copy	DT.Tiles25.k11a11_ok	Family25	145	Family25
+11	12	layer 0 lower copy	layer 0 ray W0	DT.Tiles25.k11a12_ok	RailGate25	26	RailGate25
+11	13	layer 0 lower copy	layer 0 ray P0	DT.Tiles25.k11a13_ok	Merge25	49	Merge25
+11	14	layer 0 lower copy	layer 0 ray R0	DT.Tiles25.k11a14_ok	Cloud24Z25	164	Cloud24Z25
+11	15	layer 0 lower copy	layer 0 extra	DT.Tiles25.k11a15_ok	Cloud21Z25	152	Cloud21Z25
+11	16	layer 0 lower copy	layer 1 turn	DT.Tiles25.nodeL	Fold25	50	Fold25
+11	17	layer 0 lower copy	layer 1 apex	DT.Tiles25.k11a17_ok	RailGate25	33	RailGate25
+11	18	layer 0 lower copy	layer 1 upper copy	DT.Tiles25.k11a18_ok	Flying25	28	Flying25
+11	19	layer 0 lower copy	layer 1 lower copy	DT.Tiles25.k11a19_ok	Merge25	52	Merge25
+11	20	layer 0 lower copy	layer 1 ray W0	DT.Tiles25.k11a20_ok	Flying25	31	Flying25
+11	21	layer 0 lower copy	layer 1 ray P0	DT.Tiles25.k11a21_ok	Cloud24Z25	168	Cloud24Z25
+11	22	layer 0 lower copy	layer 1 ray R0	DT.Tiles25.k11a22_ok	Cloud24Z25	172	Cloud24Z25
+11	23	layer 0 lower copy	layer 1 extra	DT.Tiles25.k11a23_ok	Cloud10Z25	12	Cloud10Z25
+11	24	layer 0 lower copy	layer 2 turn	DT.Tiles25.k11a24_ok	Cloud06Z25	12	Cloud06Z25
+11	25	layer 0 lower copy	layer 2 apex	DT.Tiles25.k11a25_ok	Cloud24Z25	176	Cloud24Z25
+11	26	layer 0 lower copy	layer 2 upper copy	DT.Tiles25.k11a26_ok	Cloud24Z25	180	Cloud24Z25
+11	27	layer 0 lower copy	layer 2 lower copy	DT.Tiles25.k11a27_ok	Cloud22Z25	256	Cloud22Z25
+11	28	layer 0 lower copy	layer 2 ray W0	DT.Tiles25.k11a28_ok	Cloud24Z25	184	Cloud24Z25
+11	29	layer 0 lower copy	layer 2 ray P0	DT.Tiles25.k11a29_ok	Cloud24Z25	188	Cloud24Z25
+11	30	layer 0 lower copy	layer 2 ray R0	DT.Tiles25.k11a30_ok	Cloud24Z25	192	Cloud24Z25
+11	31	layer 0 lower copy	layer 2 extra	DT.Tiles25.k11a31_ok	Cloud24Z25	196	Cloud24Z25
+11	32	layer 0 lower copy	layer 3 turn	DT.Tiles25.k11a32_ok	Cloud14Z25	8	Cloud14Z25
+11	33	layer 0 lower copy	layer 3 apex	DT.Tiles25.k11a33_ok	Cloud24Z25	200	Cloud24Z25
+11	34	layer 0 lower copy	layer 3 upper copy	DT.Tiles25.k11a34_ok	Cloud24Z25	204	Cloud24Z25
+11	35	layer 0 lower copy	layer 3 lower copy	DT.Tiles25.k11a35_ok	Cloud24Z25	208	Cloud24Z25
+11	36	layer 0 lower copy	layer 3 ray W0	DT.Tiles25.k11a36_ok	Cloud24Z25	212	Cloud24Z25
+11	37	layer 0 lower copy	layer 3 ray P0	DT.Tiles25.k11a37_ok	Cloud24Z25	216	Cloud24Z25
+11	38	layer 0 lower copy	layer 3 ray R0	DT.Tiles25.k11a38_ok	Cloud24Z25	220	Cloud24Z25
+11	39	layer 0 lower copy	layer 3 extra	DT.Tiles25.k11a39_ok	Cloud24Z25	224	Cloud24Z25
+11	40	layer 0 lower copy	layer 4 turn	DT.Tiles25.k11a40_ok	Cloud24Z25	228	Cloud24Z25
+11	41	layer 0 lower copy	layer 4 apex	DT.Tiles25.k11a41_ok	Cloud24Z25	232	Cloud24Z25
+11	42	layer 0 lower copy	layer 4 upper copy	DT.Tiles25.k11a42_ok	Cloud24Z25	236	Cloud24Z25
+11	43	layer 0 lower copy	layer 4 lower copy	DT.Tiles25.k11a43_ok	Cloud24Z25	240	Cloud24Z25
+11	44	layer 0 lower copy	layer 4 ray W0	DT.Tiles25.k11a44_ok	Cloud24Z25	244	Cloud24Z25
+11	45	layer 0 lower copy	layer 4 ray P0	DT.Tiles25.k11a45_ok	Cloud24Z25	248	Cloud24Z25
+11	46	layer 0 lower copy	layer 4 ray R0	DT.Tiles25.k11a46_ok	Cloud24Z25	252	Cloud24Z25
+11	47	layer 0 lower copy	layer 4 extra	DT.Tiles25.k11a47_ok	Cloud24Z25	256	Cloud24Z25
+12	12	layer 0 ray W0	layer 0 ray W0	DT.Tiles25.k12a12_ok	Family25	151	Family25
+12	13	layer 0 ray W0	layer 0 ray P0	DT.Tiles25.k12a13_ok	Cloud21Z25	16	Cloud21Z25
+12	14	layer 0 ray W0	layer 0 ray R0	DT.Tiles25.k12a14_ok	Cloud24Z25	260	Cloud24Z25
+12	15	layer 0 ray W0	layer 0 extra	DT.Tiles25.k12a15_ok	Family25	157	Family25
+12	16	layer 0 ray W0	layer 1 turn	DT.Tiles25.k12a16_ok	Cloud20Z25	60	Cloud20Z25
+12	17	layer 0 ray W0	layer 1 apex	DT.Tiles25.k12a17_ok	Cloud24Z25	264	Cloud24Z25
+12	18	layer 0 ray W0	layer 1 upper copy	DT.Tiles25.k12a18_ok	Cloud24Z25	268	Cloud24Z25
+12	19	layer 0 ray W0	layer 1 lower copy	DT.Tiles25.k12a19_ok	Cloud20Z25	8	Cloud20Z25
+12	20	layer 0 ray W0	layer 1 ray W0	DT.Tiles25.k12a20_ok	Cloud24Z25	272	Cloud24Z25
+12	21	layer 0 ray W0	layer 1 ray P0	DT.Tiles25.k12a21_ok	Cloud24Z25	276	Cloud24Z25
+12	22	layer 0 ray W0	layer 1 ray R0	DT.Tiles25.k12a22_ok	Cloud24Z25	280	Cloud24Z25
+12	23	layer 0 ray W0	layer 1 extra	DT.Tiles25.k12a23_ok	Cloud24Z25	284	Cloud24Z25
+12	24	layer 0 ray W0	layer 2 turn	DT.Tiles25.k12a24_ok	Cloud21Z25	156	Cloud21Z25
+12	25	layer 0 ray W0	layer 2 apex	DT.Tiles25.k12a25_ok	Cloud24Z25	288	Cloud24Z25
+12	26	layer 0 ray W0	layer 2 upper copy	DT.Tiles25.k12a26_ok	Cloud24Z25	292	Cloud24Z25
+12	27	layer 0 ray W0	layer 2 lower copy	DT.Tiles25.k12a27_ok	Cloud24Z25	296	Cloud24Z25
+12	28	layer 0 ray W0	layer 2 ray W0	DT.Tiles25.k12a28_ok	Cloud24Z25	300	Cloud24Z25
+12	29	layer 0 ray W0	layer 2 ray P0	DT.Tiles25.k12a29_ok	Cloud24Z25	304	Cloud24Z25
+12	30	layer 0 ray W0	layer 2 ray R0	DT.Tiles25.k12a30_ok	Cloud24Z25	308	Cloud24Z25
+12	31	layer 0 ray W0	layer 2 extra	DT.Tiles25.k12a31_ok	Cloud24Z25	312	Cloud24Z25
+12	32	layer 0 ray W0	layer 3 turn	DT.Tiles25.k12a32_ok	Cloud24Z25	316	Cloud24Z25
+12	33	layer 0 ray W0	layer 3 apex	DT.Tiles25.k12a33_ok	Cloud24Z25	320	Cloud24Z25
+12	34	layer 0 ray W0	layer 3 upper copy	DT.Tiles25.k12a34_ok	Cloud24Z25	324	Cloud24Z25
+12	35	layer 0 ray W0	layer 3 lower copy	DT.Tiles25.k12a35_ok	Cloud24Z25	328	Cloud24Z25
+12	36	layer 0 ray W0	layer 3 ray W0	DT.Tiles25.k12a36_ok	Cloud24Z25	332	Cloud24Z25
+12	37	layer 0 ray W0	layer 3 ray P0	DT.Tiles25.k12a37_ok	Cloud24Z25	336	Cloud24Z25
+12	38	layer 0 ray W0	layer 3 ray R0	DT.Tiles25.k12a38_ok	Cloud24Z25	340	Cloud24Z25
+12	39	layer 0 ray W0	layer 3 extra	DT.Tiles25.k12a39_ok	Cloud24Z25	344	Cloud24Z25
+12	40	layer 0 ray W0	layer 4 turn	DT.Tiles25.k12a40_ok	Cloud25Z25	8	Cloud25Z25
+12	41	layer 0 ray W0	layer 4 apex	DT.Tiles25.k12a41_ok	Cloud25Z25	12	Cloud25Z25
+12	42	layer 0 ray W0	layer 4 upper copy	DT.Tiles25.k12a42_ok	Cloud25Z25	16	Cloud25Z25
+12	43	layer 0 ray W0	layer 4 lower copy	DT.Tiles25.k12a43_ok	Cloud25Z25	20	Cloud25Z25
+12	44	layer 0 ray W0	layer 4 ray W0	DT.Tiles25.k12a44_ok	Cloud25Z25	24	Cloud25Z25
+12	45	layer 0 ray W0	layer 4 ray P0	DT.Tiles25.k12a45_ok	Cloud25Z25	28	Cloud25Z25
+12	46	layer 0 ray W0	layer 4 ray R0	DT.Tiles25.k12a46_ok	Cloud25Z25	32	Cloud25Z25
+12	47	layer 0 ray W0	layer 4 extra	DT.Tiles25.k12a47_ok	Cloud25Z25	36	Cloud25Z25
+13	13	layer 0 ray P0	layer 0 ray P0	DT.Tiles25.k13a13_ok	Family25	163	Family25
+13	14	layer 0 ray P0	layer 0 ray R0	DT.Tiles25.k13a14_ok	Cloud14Z25	24	Cloud14Z25
+13	15	layer 0 ray P0	layer 0 extra	DT.Tiles25.k13a15_ok	Family25	169	Family25
+13	16	layer 0 ray P0	layer 1 turn	DT.Tiles25.k13a16_ok	Saturate25	96	Saturate25
+13	17	layer 0 ray P0	layer 1 apex	DT.Tiles25.k13a17_ok	Family25	233	Family25
+13	18	layer 0 ray P0	layer 1 upper copy	DT.Tiles25.k13a18_ok	Merge25	55	Merge25
+13	19	layer 0 ray P0	layer 1 lower copy	DT.Tiles25.k13a19_ok	Edge19R13M25	58	Edge19R13M25
+13	20	layer 0 ray P0	layer 1 ray W0	DT.Tiles25.k13a20_ok	Saturate25	45	Saturate25
+13	21	layer 0 ray P0	layer 1 ray P0	DT.Tiles25.k13a21_ok	Cloud18Z25	64	Cloud18Z25
+13	22	layer 0 ray P0	layer 1 ray R0	DT.Tiles25.k13a22_ok	Cloud25Z25	40	Cloud25Z25
+13	23	layer 0 ray P0	layer 1 extra	DT.Tiles25.k13a23_ok	Cloud22Z25	112	Cloud22Z25
+13	24	layer 0 ray P0	layer 2 turn	DT.Tiles25.k13a24_ok	Cloud04Z25	20	Cloud04Z25
+13	25	layer 0 ray P0	layer 2 apex	DT.Tiles25.k13a25_ok	Cloud21Z25	160	Cloud21Z25
+13	26	layer 0 ray P0	layer 2 upper copy	DT.Tiles25.k13a26_ok	Cloud22Z25	116	Cloud22Z25
+13	27	layer 0 ray P0	layer 2 lower copy	DT.Tiles25.k13a27_ok	Cloud18Z25	28	Cloud18Z25
+13	28	layer 0 ray P0	layer 2 ray W0	DT.Tiles25.k13a28_ok	Cloud22Z25	260	Cloud22Z25
+13	29	layer 0 ray P0	layer 2 ray P0	DT.Tiles25.k13a29_ok	Cloud25Z25	44	Cloud25Z25
+13	30	layer 0 ray P0	layer 2 ray R0	DT.Tiles25.k13a30_ok	Cloud25Z25	48	Cloud25Z25
+13	31	layer 0 ray P0	layer 2 extra	DT.Tiles25.k13a31_ok	Cloud22Z25	120	Cloud22Z25
+13	32	layer 0 ray P0	layer 3 turn	DT.Tiles25.k13a32_ok	Cloud18Z25	48	Cloud18Z25
+13	33	layer 0 ray P0	layer 3 apex	DT.Tiles25.k13a33_ok	Cloud25Z25	52	Cloud25Z25
+13	34	layer 0 ray P0	layer 3 upper copy	DT.Tiles25.k13a34_ok	Cloud25Z25	56	Cloud25Z25
+13	35	layer 0 ray P0	layer 3 lower copy	DT.Tiles25.k13a35_ok	Cloud25Z25	60	Cloud25Z25
+13	36	layer 0 ray P0	layer 3 ray W0	DT.Tiles25.k13a36_ok	Cloud25Z25	64	Cloud25Z25
+13	37	layer 0 ray P0	layer 3 ray P0	DT.Tiles25.k13a37_ok	Cloud25Z25	68	Cloud25Z25
+13	38	layer 0 ray P0	layer 3 ray R0	DT.Tiles25.k13a38_ok	Cloud25Z25	72	Cloud25Z25
+13	39	layer 0 ray P0	layer 3 extra	DT.Tiles25.k13a39_ok	Cloud25Z25	76	Cloud25Z25
+13	40	layer 0 ray P0	layer 4 turn	DT.Tiles25.k13a40_ok	Cloud22Z25	264	Cloud22Z25
+13	41	layer 0 ray P0	layer 4 apex	DT.Tiles25.k13a41_ok	Cloud25Z25	80	Cloud25Z25
+13	42	layer 0 ray P0	layer 4 upper copy	DT.Tiles25.k13a42_ok	Cloud25Z25	84	Cloud25Z25
+13	43	layer 0 ray P0	layer 4 lower copy	DT.Tiles25.k13a43_ok	Cloud25Z25	88	Cloud25Z25
+13	44	layer 0 ray P0	layer 4 ray W0	DT.Tiles25.k13a44_ok	Cloud25Z25	92	Cloud25Z25
+13	45	layer 0 ray P0	layer 4 ray P0	DT.Tiles25.k13a45_ok	Cloud25Z25	96	Cloud25Z25
+13	46	layer 0 ray P0	layer 4 ray R0	DT.Tiles25.k13a46_ok	Cloud25Z25	100	Cloud25Z25
+13	47	layer 0 ray P0	layer 4 extra	DT.Tiles25.k13a47_ok	Cloud25Z25	104	Cloud25Z25
+14	14	layer 0 ray R0	layer 0 ray R0	DT.Tiles25.k14a14_ok	Family25	175	Family25
+14	15	layer 0 ray R0	layer 0 extra	DT.Tiles25.k14a15_ok	Family25	181	Family25
+14	16	layer 0 ray R0	layer 1 turn	DT.Tiles25.k14a16_ok	Cloud22Z25	124	Cloud22Z25
+14	17	layer 0 ray R0	layer 1 apex	DT.Tiles25.k14a17_ok	Cloud25Z25	108	Cloud25Z25
+14	18	layer 0 ray R0	layer 1 upper copy	DT.Tiles25.k14a18_ok	Saturate25	87	Saturate25
+14	19	layer 0 ray R0	layer 1 lower copy	DT.Tiles25.k14a19_ok	Fold25	31	Fold25
+14	20	layer 0 ray R0	layer 1 ray W0	DT.Tiles25.k14a20_ok	Cloud25Z25	112	Cloud25Z25
+14	21	layer 0 ray R0	layer 1 ray P0	DT.Tiles25.k14a21_ok	Saturate25	55	Saturate25
+14	22	layer 0 ray R0	layer 1 ray R0	DT.Tiles25.k14a22_ok	Cloud25Z25	116	Cloud25Z25
+14	23	layer 0 ray R0	layer 1 extra	DT.Tiles25.k14a23_ok	Cloud25Z25	120	Cloud25Z25
+14	24	layer 0 ray R0	layer 2 turn	DT.Tiles25.k14a24_ok	Slots25	32	Slots25
+14	25	layer 0 ray R0	layer 2 apex	DT.Tiles25.k14a25_ok	Saturate25	73	Saturate25
+14	26	layer 0 ray R0	layer 2 upper copy	DT.Tiles25.k14a26_ok	Flying25	34	Flying25
+14	27	layer 0 ray R0	layer 2 lower copy	DT.Tiles25.k14a27_ok	Merge25	58	Merge25
+14	28	layer 0 ray R0	layer 2 ray W0	DT.Tiles25.k14a28_ok	Flying25	37	Flying25
+14	29	layer 0 ray R0	layer 2 ray P0	DT.Tiles25.k14a29_ok	Cloud25Z25	124	Cloud25Z25
+14	30	layer 0 ray R0	layer 2 ray R0	DT.Tiles25.k14a30_ok	Cloud25Z25	128	Cloud25Z25
+14	31	layer 0 ray R0	layer 2 extra	DT.Tiles25.k14a31_ok	Cloud21Z25	20	Cloud21Z25
+14	32	layer 0 ray R0	layer 3 turn	DT.Tiles25.k14a32_ok	Cloud18Z25	32	Cloud18Z25
+14	33	layer 0 ray R0	layer 3 apex	DT.Tiles25.k14a33_ok	Cloud25Z25	132	Cloud25Z25
+14	34	layer 0 ray R0	layer 3 upper copy	DT.Tiles25.k14a34_ok	Cloud25Z25	136	Cloud25Z25
+14	35	layer 0 ray R0	layer 3 lower copy	DT.Tiles25.k14a35_ok	Cloud25Z25	140	Cloud25Z25
+14	36	layer 0 ray R0	layer 3 ray W0	DT.Tiles25.k14a36_ok	Cloud25Z25	144	Cloud25Z25
+14	37	layer 0 ray R0	layer 3 ray P0	DT.Tiles25.k14a37_ok	Cloud25Z25	148	Cloud25Z25
+14	38	layer 0 ray R0	layer 3 ray R0	DT.Tiles25.k14a38_ok	Cloud25Z25	152	Cloud25Z25
+14	39	layer 0 ray R0	layer 3 extra	DT.Tiles25.k14a39_ok	Cloud25Z25	156	Cloud25Z25
+14	40	layer 0 ray R0	layer 4 turn	DT.Tiles25.k14a40_ok	Cloud25Z25	160	Cloud25Z25
+14	41	layer 0 ray R0	layer 4 apex	DT.Tiles25.k14a41_ok	Cloud25Z25	164	Cloud25Z25
+14	42	layer 0 ray R0	layer 4 upper copy	DT.Tiles25.k14a42_ok	Cloud25Z25	168	Cloud25Z25
+14	43	layer 0 ray R0	layer 4 lower copy	DT.Tiles25.k14a43_ok	Cloud25Z25	172	Cloud25Z25
+14	44	layer 0 ray R0	layer 4 ray W0	DT.Tiles25.k14a44_ok	Cloud25Z25	176	Cloud25Z25
+14	45	layer 0 ray R0	layer 4 ray P0	DT.Tiles25.k14a45_ok	Cloud25Z25	180	Cloud25Z25
+14	46	layer 0 ray R0	layer 4 ray R0	DT.Tiles25.k14a46_ok	Cloud25Z25	184	Cloud25Z25
+14	47	layer 0 ray R0	layer 4 extra	DT.Tiles25.k14a47_ok	Cloud25Z25	188	Cloud25Z25
+15	15	layer 0 extra	layer 0 extra	DT.Tiles25.k15a15_ok	Family25	187	Family25
+15	16	layer 0 extra	layer 1 turn	DT.Tiles25.k15a16_ok	Cloud17Z25	56	Cloud17Z25
+15	17	layer 0 extra	layer 1 apex	DT.Tiles25.k15a17_ok	Cloud21Z25	164	Cloud21Z25
+15	18	layer 0 extra	layer 1 upper copy	DT.Tiles25.k15a18_ok	Cloud21Z25	168	Cloud21Z25
+15	19	layer 0 extra	layer 1 lower copy	DT.Tiles25.k15a19_ok	Cloud20Z25	64	Cloud20Z25
+15	20	layer 0 extra	layer 1 ray W0	DT.Tiles25.k15a20_ok	Cloud22Z25	268	Cloud22Z25
+15	21	layer 0 extra	layer 1 ray P0	DT.Tiles25.k15a21_ok	Cloud22Z25	8	Cloud22Z25
+15	22	layer 0 extra	layer 1 ray R0	DT.Tiles25.k15a22_ok	Cloud22Z25	12	Cloud22Z25
+15	23	layer 0 extra	layer 1 extra	DT.Tiles25.k15a23_ok	Cloud21Z25	24	Cloud21Z25
+15	24	layer 0 extra	layer 2 turn	DT.Tiles25.k15a24_ok	Cloud14Z25	40	Cloud14Z25
+15	25	layer 0 extra	layer 2 apex	DT.Tiles25.k15a25_ok	Cloud22Z25	128	Cloud22Z25
+15	26	layer 0 extra	layer 2 upper copy	DT.Tiles25.k15a26_ok	Cloud22Z25	132	Cloud22Z25
+15	27	layer 0 extra	layer 2 lower copy	DT.Tiles25.k15a27_ok	Cloud22Z25	16	Cloud22Z25
+15	28	layer 0 extra	layer 2 ray W0	DT.Tiles25.k15a28_ok	Cloud22Z25	136	Cloud22Z25
+15	29	layer 0 extra	layer 2 ray P0	DT.Tiles25.k15a29_ok	Cloud22Z25	272	Cloud22Z25
+15	30	layer 0 extra	layer 2 ray R0	DT.Tiles25.k15a30_ok	Cloud25Z25	192	Cloud25Z25
+15	31	layer 0 extra	layer 2 extra	DT.Tiles25.k15a31_ok	Cloud21Z25	96	Cloud21Z25
+15	32	layer 0 extra	layer 3 turn	DT.Tiles25.k15a32_ok	Cloud21Z25	100	Cloud21Z25
+15	33	layer 0 extra	layer 3 apex	DT.Tiles25.k15a33_ok	Cloud25Z25	196	Cloud25Z25
+15	34	layer 0 extra	layer 3 upper copy	DT.Tiles25.k15a34_ok	Cloud22Z25	140	Cloud22Z25
+15	35	layer 0 extra	layer 3 lower copy	DT.Tiles25.k15a35_ok	Cloud22Z25	276	Cloud22Z25
+15	36	layer 0 extra	layer 3 ray W0	DT.Tiles25.k15a36_ok	Cloud25Z25	200	Cloud25Z25
+15	37	layer 0 extra	layer 3 ray P0	DT.Tiles25.k15a37_ok	Cloud22Z25	144	Cloud22Z25
+15	38	layer 0 extra	layer 3 ray R0	DT.Tiles25.k15a38_ok	Cloud22Z25	148	Cloud22Z25
+15	39	layer 0 extra	layer 3 extra	DT.Tiles25.k15a39_ok	Cloud22Z25	152	Cloud22Z25
+15	40	layer 0 extra	layer 4 turn	DT.Tiles25.k15a40_ok	Cloud22Z25	156	Cloud22Z25
+15	41	layer 0 extra	layer 4 apex	DT.Tiles25.k15a41_ok	Cloud22Z25	280	Cloud22Z25
+15	42	layer 0 extra	layer 4 upper copy	DT.Tiles25.k15a42_ok	Cloud22Z25	160	Cloud22Z25
+15	43	layer 0 extra	layer 4 lower copy	DT.Tiles25.k15a43_ok	Cloud22Z25	164	Cloud22Z25
+15	44	layer 0 extra	layer 4 ray W0	DT.Tiles25.k15a44_ok	Cloud25Z25	204	Cloud25Z25
+15	45	layer 0 extra	layer 4 ray P0	DT.Tiles25.k15a45_ok	Cloud25Z25	208	Cloud25Z25
+15	46	layer 0 extra	layer 4 ray R0	DT.Tiles25.k15a46_ok	Cloud25Z25	212	Cloud25Z25
+15	47	layer 0 extra	layer 4 extra	DT.Tiles25.k15a47_ok	Cloud22Z25	168	Cloud22Z25

@@ -1,0 +1,16 @@
+'DT.DiskChain.span_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.gate_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.of_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.DiskChain.sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.DiskChain.sharpness :
+  ratios.Nonempty ∧
+    IsLUB ratios (sSup (Paper.ratios fun x => True)) ∧
+      sSup ratios = sSup (Paper.ratios fun x => True) ∧
+        Article.ZeroMinimum (sSup ratios) ∧
+          ∀ (v : ℝ),
+            (∀ (L R : ℝ) (xs : List Step), Chain L R xs → distance xs ≤ v * (R - L)) ↔
+              v ∈ upperBounds (Paper.ratios fun x => True)

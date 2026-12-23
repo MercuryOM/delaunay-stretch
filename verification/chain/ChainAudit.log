@@ -1,0 +1,9 @@
+Nonattainment.olean: 13 declarations
+DiskChain.olean: 70 declarations
+Replayed 83 fresh declarations over the base. No new axioms.
+DT.DiskChain.upper: 56523 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+DT.DiskChain.above: 68818 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+DT.DiskChain.minimum: 19309 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+DT.DiskChain.sharpness: 70656 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+DT.DiskChain.gate_geometry: 19302 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+Disk-chain replay and dependency checks passed.

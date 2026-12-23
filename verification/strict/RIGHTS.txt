@@ -1,0 +1,5 @@
+Copyright 2026 MercuryOM. All rights reserved.
+
+The manuscript and the original research materials in this package are made available for reading and verification. No additional open licence is granted. Applicable law, third-party rights and the terms of dependencies remain unaffected.
+
+The Lean and Mathlib dependencies are separate open-source works. A kernel export includes declarations from those dependencies. See the pinned versions in the verification guide and the respective project notices. The original v3 archive retains its own notice.

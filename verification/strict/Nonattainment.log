@@ -1,0 +1,10 @@
+'DT.Nonattainment.local_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.measured_price_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.crossed_discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.strict_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.strict_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DT.Nonattainment.supremum_not_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+DT.Nonattainment.strict_ratio {U : ℝ} (e : Article.ZeroMinimum U) {S : Finset Plane} {G : SimpleGraph Plane}
+  (d : Delaunay S G) {x y : Plane} (hx : x ∈ S) (hy : y ∈ S) (hne : x ≠ y) : pathDist G x y / dist x y < U
+DT.Nonattainment.supremum_not_attained : sSup (ratios fun x => True) ∉ ratios fun x => True

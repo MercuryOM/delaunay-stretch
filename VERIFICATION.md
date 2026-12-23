@@ -2,6 +2,8 @@
 
 [Paper](v4/Delaunay.pdf) · [Nonattainment note](v4.1/Nonattainment/Note.pdf) · [Interactive proof atlas](https://mercuryom.github.io/delaunay-stretch/) · [Archived sources and papers](https://doi.org/10.5281/zenodo.25481249)
 
+**For the disk-chain extension and the complete source bundle, use [Verification files 1.0](verification/README.md).**
+
 This guide covers the public v4 paper and v4.1 supplement. Start with the statement even if you plan to run the checker. The main proof export and the supplement have different scopes.
 
 ## 1. Check the mathematical statement

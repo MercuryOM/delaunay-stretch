@@ -1,0 +1,8 @@
+Replayed 13 fresh declarations over the v4 imports. No new axioms.
+DT.Nonattainment.measured_price_le: 56457 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+No mesh, route, graph distance or universal stretch bound in the price proof.
+DT.Nonattainment.crossed_discount: 20134 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+Geometric discount does not depend on the analytic condition or the price bound.
+DT.Nonattainment.strict_ratio: 57054 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+DT.Nonattainment.supremum_not_attained: 69042 reachable constants, axioms [Classical.choice, Quot.sound, propext]
+Price, strict discount, and graph dependency checks passed.
