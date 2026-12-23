@@ -1,39 +1,19 @@
 # The exact stretch factor of planar Delaunay triangulations
 
-**Yutong Ai (MercuryOM)** · Research preprint · Not peer reviewed
+**[Yutong Ai](https://orcid.org/0009-0007-3324-959X) (MercuryOM)** · Research preprint · Not peer reviewed
 
-**We determine the exact worst-case stretch factor of planar Euclidean Delaunay triangulations.** Its value is approximately **1.59349860184618149762**. The upper and lower bounds agree, including in general position.
+How long can a shortest path along Delaunay edges be compared with the straight segment between its endpoints? The preprint gives matching upper and lower bounds. The sharp ratio is approximately **1.59349860184618**. Every finite instance falls strictly below it.
 
-[Interactive Proof Atlas](https://mercuryom.github.io/delaunay-stretch/) · [Interactive example](https://mercuryom.github.io/delaunay-stretch/network.html) · [Read the 46-page paper](v4/Delaunay.pdf) · [Inspect the theorem](v4/proof/DelaunayGraph.lean#L293) · [Check the replay log](v4/proof/records/graph-kernel.log) · [Download v4](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4)
+[Read the paper](v4/Delaunay.pdf) · [Read the one-page addendum](v4.1/Nonattainment/Note.pdf) · [Explore the proof atlas](https://mercuryom.github.io/delaunay-stretch/) · [Verify the proofs](VERIFICATION.md)
 
-**Public versions.** The 46-page v4 paper presents the exact bound. The [v4.1 supplement](https://doi.org/10.5281/zenodo.25481249) treats nonattainment separately.
+## Public results
 
-> **Lean 4 verification of the main theorem · v4**
->
-> The Lean kernel accepted the exported proof of [DT.Paper.main](v4/proof/DelaunayGraph.lean#L293), including the universal upper bound and the matching lower bound in general position. [Kernel log](v4/proof/records/graph-kernel.log) · [Exit code 0](v4/proof/records/graph-kernel.status) · [Reproduction instructions](v4/proof/records/BUILD.md)
->
-> The v4.1 nonattainment supplement passed a separate incremental check using v4 imports.
+| Result | Mathematical argument | Formal statement and evidence |
+|---|---|---|
+| Exact supremum, including general position | [v4 paper · 46 pages](v4/Delaunay.pdf) | [DT.Paper.main](v4/proof/DelaunayGraph.lean#L293-L307) · [Kernel record](v4/proof/records/BUILD.md) |
+| Strict inequality for every finite instance | [v4.1 addendum](v4.1/Nonattainment/Note.pdf) | [Strict ratio and nonattainment](v4.1/Nonattainment/Nonattainment.lean) · [Incremental replay](v4.1/Nonattainment/Verification.log) |
 
-## Proof Atlas · visual guide
-
-The **stretch factor** of a Euclidean Delaunay triangulation is also called its **spanning ratio** or **geometric dilation**. For each pair of sites, compare the shortest path along edges with the straight-line distance. We ask for the sharp bound across all finite planar point sets and all legal triangulations, including cocircular ties.
-
-- [Proof overview](https://mercuryom.github.io/delaunay-stretch/) · [Nine geometric animations](https://mercuryom.github.io/delaunay-stretch/#tour/1) · [One-page review guide](https://mercuryom.github.io/delaunay-stretch/Review-guide.pdf)
-- [Explore the Lean dependency graph](https://mercuryom.github.io/delaunay-stretch/#lean/DT.Paper.main) · [Audit the formal statement](https://mercuryom.github.io/delaunay-stretch/#audit) · [Preprint and addendum on Zenodo](https://doi.org/10.5281/zenodo.25481249)
-
-The v4 paper proves matching bounds using a disk-chain potential and a calibrated limiting construction. The visual guide illustrates the proof. The formal trace records actual Lean references. This research preprint has not been peer reviewed.
-
-**Keywords** · Delaunay triangulation, Euclidean Delaunay graph, geometric spanners, stretch factor, spanning ratio, dilation, computational geometry, Lean 4, Mathlib.
-
-**中文摘要**　二维欧氏德劳内三角剖分（Delaunay triangulation）的精确伸展因子，也称伸缩因子或绕行率，约为 1.59349860184618。预印本给出匹配的上下界、Lean 4 形式化证明和内核重放材料。交互式证明图谱按上界与下界两条路径讲解主要思路。
-
-## Finite nonattainment · v4.1
-
-**The first question in Section 10 is resolved.** Every individual ratio is strictly below U, even when the Delaunay triangulation is nonunique. Whether there is a uniform gap for each fixed number of sites is a separate question.
-
-[One-page addendum](v4.1/Nonattainment/Note.pdf) · [Proof and reproduction](v4.1/Nonattainment/README.md) · [Lean source](v4.1/Nonattainment/Nonattainment.lean) · [Incremental replay](v4.1/Nonattainment/Verification.log) · [Zenodo v4.1](https://doi.org/10.5281/zenodo.25481249)
-
-The v4 paper and original kernel stream remain unchanged. The extension was checked locally against the v4 imports. OpenAI Codex developed the additional argument, code and text. No external peer review.
+The addendum answers the first question in Section 10 of v4. A uniform gap for each fixed number of sites is a separate question. The v4 paper and kernel export are unchanged.
 
 ## The theorem
 
@@ -47,24 +27,37 @@ A [differential equation and a zero-minimum condition](v4/proof/Article.lean#L39
 1.59349860184618149760 < U < 1.59349860184618149764
 ```
 
+## Proof Atlas · visual guide
+
+The stretch factor is also called the spanning ratio or geometric dilation. The atlas follows the upper bound through a disk-chain potential and the lower bound through a limiting construction. Its illustrations explain the geometry. Use the source links to check exact statements.
+
+- [Proof overview](https://mercuryom.github.io/delaunay-stretch/) · [Nine geometric animations](https://mercuryom.github.io/delaunay-stretch/#tour/1) · [One-page review guide](https://mercuryom.github.io/delaunay-stretch/Review-guide.pdf)
+- [Explore the Lean dependency graph](https://mercuryom.github.io/delaunay-stretch/#lean/DT.Paper.main) · [Audit the formal statement](https://mercuryom.github.io/delaunay-stretch/#audit) · [Preprint and addendum on Zenodo](https://doi.org/10.5281/zenodo.25481249)
+
+[Explore a finite triangulation](https://mercuryom.github.io/delaunay-stretch/network.html) · [Read the finite certificate](docs/FINITE.md)
+
 ## Verify the proof
 
-| Check | Evidence |
+The [verification guide](VERIFICATION.md) gives four entry points. You can read the definitions or run selected Python checks without installing Lean.
+
+- **Inspect the statement.** Compare the [geometric definitions](v4/proof/DelaunayGraph.lean#L15-L44), [analytic condition](v4/proof/Article.lean#L39) and [printed theorem](v4/proof/DelaunayGraph.log).
+- **Build from source.** Get Delaunay-Verification.zip from [Zenodo](https://doi.org/10.5281/zenodo.25481249). To check nonattainment, build the base first and follow the [extension instructions](v4.1/Nonattainment/README.md).
+- **Replay the main theorem only.** The optional [kernel export](https://github.com/MercuryOM/delaunay-stretch/releases/download/v4/Delaunay-Kernel.zip) is 214 MB. It does not cover the addendum. See the [release checksums](v4/SHA256SUMS), [kernel log](v4/proof/records/graph-kernel.log) and [exit status](v4/proof/records/graph-kernel.status).
+
+## Cite the version you use
+
+| Archive | Contents |
 |---|---|
-| Geometric definitions and shortest paths | [Mathlib graph formulation](v4/proof/DelaunayGraph.lean#L14) |
-| Exact statement and axiom dependencies | [DT.Paper.main](v4/proof/DelaunayGraph.log) · `propext`, `Classical.choice`, `Quot.sound` |
-| Source build | [649 base modules](v4/proof/records/base-build.tsv) and two interfaces, [Article](v4/proof/Article.lean) and [DelaunayGraph](v4/proof/DelaunayGraph.lean) |
-| Kernel replay | [Lean 4.38.0-rc1](v4/proof/records/BUILD.md) · [exit code 0](v4/proof/records/graph-kernel.status) |
-| Coverage | [All 584 local comparisons in the export](v4/proof/records/kernel-final-inspect.log) |
-
-For a source rebuild, download [Delaunay-Submission.zip](https://github.com/MercuryOM/delaunay-stretch/releases/download/v4/Delaunay-Submission.zip) and follow `verification/README.md`. The archive includes the article, LaTeX, Lean sources and an offline navigator. For direct replay, check the [SHA-256 digests](v4/SHA256SUMS), extract [Delaunay-Kernel.zip](https://github.com/MercuryOM/delaunay-stretch/releases/download/v4/Delaunay-Kernel.zip) and run the following with the [pinned checker](v4/proof/records/BUILD.md).
-
-```sh
-leanchecker-paranoid --from-export DelaunayGraph.jsonl
-```
+| [v4.1 · Zenodo](https://doi.org/10.5281/zenodo.25481249) | Paper and separate nonattainment supplement |
+| [v4 · Zenodo](https://doi.org/10.5281/zenodo.25453688) | Exact bound, paper and verification package |
+| [v3 · Zenodo](https://doi.org/10.5281/zenodo.25449824) | Original Lean sources |
 
 ## Version history
 
 **v4** presents the proof in standard graph terminology and includes the manuscript and replay materials. [v3](README-v3.md) established the matching bounds in Lean. [v2](README-v2.md) documented the upper bound. [v1](README-v1.md) preserved the initial conjectured value and finite certificate. Early drafts and logs describe the state of the proof at that time.
 
-Research preprint by MercuryOM. The Lean kernel checks the formal statement. The manuscript has not been peer reviewed. OpenAI Codex and Google Gemini contributed substantially to the mathematics, formal proofs, software and writing. See the disclosure on page 31. All rights reserved, subject to third-party notices.
+## Authorship and scope
+
+Yutong Ai publishes this project under the username MercuryOM. OpenAI Codex and Google Gemini contributed substantially to the mathematics, formal proofs, software and writing. See the disclosure on page 31 of the v4 paper. The Lean kernel checks the formal statements. Their interpretation and the written argument remain open to review. [Rights and third-party notices](RIGHTS.txt).
+
+**中文摘要**　平面欧氏德劳内三角剖分的最坏伸展比约为 1.59349860184618。v4 预印本给出匹配的上下界，v4.1 补遗证明任何有限实例都不能取到这个上确界。两项结果的验证入口见[验证指南](VERIFICATION.md)。

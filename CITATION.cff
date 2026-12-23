@@ -1,8 +1,12 @@
 cff-version: 1.2.0
-message: "Please identify the verification release used."
+message: "Cite v4.1 for the preprint with its nonattainment supplement. See README.md for earlier versions."
 title: "The exact stretch factor of planar Delaunay triangulations"
 authors:
-  - name: "MercuryOM"
-version: "4.0.0"
-date-released: 2026-12-20
-url: "https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4"
+  - family-names: "Ai"
+    given-names: "Yutong"
+    orcid: "https://orcid.org/0009-0007-3324-959X"
+version: "v4.1"
+date-released: 2026-12-21
+doi: "10.5281/zenodo.25481249"
+repository-code: "https://github.com/MercuryOM/delaunay-stretch"
+url: "https://zenodo.org/records/25481249"
