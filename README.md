@@ -1,14 +1,18 @@
 # The exact stretch factor of planar Delaunay triangulations
 
-> **✓ End-to-end Lean 4 verification passed · v4**
->
-> The Lean kernel accepted the exported proof of [DT.Paper.main](v4/proof/DelaunayGraph.lean#L293), including the universal upper bound and the matching lower bound in general position. [Kernel log](v4/proof/records/graph-kernel.log) · [Exit code 0](v4/proof/records/graph-kernel.status) · [Reproduction instructions](v4/proof/records/BUILD.md)
->
-> The v4.1 nonattainment supplement passed a separate incremental check using v4 imports. The preprint has not been peer reviewed.
+**Yutong Ai (MercuryOM)** · Research preprint · Not peer reviewed
 
 **We determine the exact worst-case stretch factor of planar Euclidean Delaunay triangulations.** Its value is approximately **1.59349860184618149762**. The upper and lower bounds agree, including in general position.
 
 [Interactive Proof Atlas](https://mercuryom.github.io/delaunay-stretch/) · [Interactive example](https://mercuryom.github.io/delaunay-stretch/network.html) · [Read the 46-page paper](v4/Delaunay.pdf) · [Inspect the theorem](v4/proof/DelaunayGraph.lean#L293) · [Check the replay log](v4/proof/records/graph-kernel.log) · [Download v4](https://github.com/MercuryOM/delaunay-stretch/releases/tag/v4)
+
+**Public versions.** The 46-page v4 paper presents the exact bound. The [v4.1 supplement](https://doi.org/10.5281/zenodo.25481249) treats nonattainment separately.
+
+> **Lean 4 verification of the main theorem · v4**
+>
+> The Lean kernel accepted the exported proof of [DT.Paper.main](v4/proof/DelaunayGraph.lean#L293), including the universal upper bound and the matching lower bound in general position. [Kernel log](v4/proof/records/graph-kernel.log) · [Exit code 0](v4/proof/records/graph-kernel.status) · [Reproduction instructions](v4/proof/records/BUILD.md)
+>
+> The v4.1 nonattainment supplement passed a separate incremental check using v4 imports.
 
 ## Proof Atlas · visual guide
 
